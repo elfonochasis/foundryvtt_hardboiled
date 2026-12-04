@@ -1,0 +1,33 @@
+{
+ "_id": "1PmoLnLHVhWVCGWX",
+ "name": "Granada de mano",
+ "type": "explosivo",
+ "img": "systems/hardboiled/icons/explosivo-granada.svg",
+ "system": {
+  "radioPrincipal": 2,
+  "suerteMod": 20,
+  "danioPrincipal": "1d10",
+  "radioSecundario": 3,
+  "danioSecundario": "1d10",
+  "suerteSecundario": false,
+  "arrojadizo": true,
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0.2,
+  "notas": "Control de Suerte +20% o muerte; 1d10 si se supera. Radio secundario: 1d10.",
+  "descripcion": "<p>Control de Suerte +20% o muerte; 1d10 si se supera. Radio secundario: 1d10.</p><p>Arrojar un explosivo es arrojar un objeto que hace parábola: alcance (Vigor + Destreza) ÷ 10 metros. Este tipo de armamento es muy difícil de conseguir y manipular.</p>"
+ },
+ "folder": "nubHj5vbhlBD3Ve3",
+ "sort": 3,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!1PmoLnLHVhWVCGWX"
+}

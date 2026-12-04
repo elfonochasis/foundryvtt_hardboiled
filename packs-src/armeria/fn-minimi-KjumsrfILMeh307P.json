@@ -1,0 +1,50 @@
+{
+ "_id": "KjumsrfILMeh307P",
+ "name": "FN Minimi",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "moderna",
+  "danio": "4d10+3",
+  "bocajarro": 3,
+  "alcance": 1000,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 200,
+   "max": 200,
+   "texto": "200 o cinta de balas externa"
+  },
+  "cdf": {
+   "corta": 4,
+   "media": 40,
+   "vaciar": 80
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "3300",
+  "peso": 7.5,
+  "anio": "1975",
+  "notas": "ametralladora",
+  "descripcion": ""
+ },
+ "folder": "cBSOf9QgbJ1p8OXK",
+ "sort": 153,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!KjumsrfILMeh307P"
+}

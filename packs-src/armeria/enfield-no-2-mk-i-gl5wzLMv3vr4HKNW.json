@@ -1,0 +1,50 @@
+{
+ "_id": "gl5wzLMv3vr4HKNW",
+ "name": "Enfield No. 2 Mk I",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "2d10+5",
+  "bocajarro": 10,
+  "alcance": 75,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "450",
+  "peso": 0.7,
+  "anio": "1927",
+  "notas": "",
+  "descripcion": "<p>El Enfield No. 2 era un revólver británico de doble acción única que empleaba el cartucho .38/200 (9,2 mm), fabricado desde 1932 hasta 1957. Fue el arma auxiliar estándar británica y de la Commonwealth en la Segunda Guerra Mundial, junto al Webley Mk IV y los S&amp;W Victory Model calibrados para el mismo</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 32,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!gl5wzLMv3vr4HKNW"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "WeU2PRJxIlS05A1F",
+ "name": "Bengala",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-bengala.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.1,
+  "coste": "0,5",
+  "notas": "Ilumina 5 metros de radio durante media hora.",
+  "descripcion": "<p>Ilumina 5 metros de radio durante media hora.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 2,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!WeU2PRJxIlS05A1F"
+}

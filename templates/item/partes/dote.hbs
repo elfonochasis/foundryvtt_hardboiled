@@ -1,0 +1,28 @@
+<div class="hb-bloque">
+  <h3 class="hb-rotulo">Habilidades afectadas <span class="hb-rotulo-nota">El personaje debe tener alguna para usar la Dote</span></h3>
+  <div class="hb-casillas">
+    {{#each habilidadesDote}}
+    <label class="hb-casilla"><input type="checkbox" data-lista="habilidades" value="{{key}}" {{checked sel}} {{#unless @root.editable}}disabled{{/unless}}> {{label}}</label>
+    {{/each}}
+  </div>
+</div>
+<div class="hb-bloque">
+  <h3 class="hb-rotulo">Resistir en conflictos sociales <span class="hb-rotulo-nota">En lugar de Carisma</span></h3>
+  <div class="hb-casillas">
+    {{#each habilidadesDote}}
+    <label class="hb-casilla"><input type="checkbox" data-lista="resiste" value="{{key}}" {{checked res}} {{#unless @root.editable}}disabled{{/unless}}> {{label}}</label>
+    {{/each}}
+  </div>
+</div>
+<div class="hb-renglones">
+  <div class="hb-renglon">
+    <label>Acción especial</label>
+    <select name="system.accion">{{selectOptions acciones selected=system.accion}}</select>
+  </div>
+  {{#if (hbIgual system.accion "idiomas")}}
+  <div class="hb-renglon hb-renglon-ancho">
+    <label>Idiomas</label>
+    <input type="text" name="system.idiomas" value="{{system.idiomas}}" placeholder="Uno por cada 15% en Humanidades o Persuasión">
+  </div>
+  {{/if}}
+</div>

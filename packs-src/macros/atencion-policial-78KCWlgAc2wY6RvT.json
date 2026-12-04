@@ -1,0 +1,21 @@
+{
+ "_id": "78KCWlgAc2wY6RvT",
+ "name": "Atención policial",
+ "type": "script",
+ "img": "systems/hardboiled/icons/prof-policia.svg",
+ "command": "game.hardboiled.abrirAtencion();",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "author": null,
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!macros!78KCWlgAc2wY6RvT"
+}

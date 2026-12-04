@@ -1,0 +1,50 @@
+{
+ "_id": "VwFhzSCgWn5Mz6Og",
+ "name": "Trocaola British Army",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+2",
+  "bocajarro": 5,
+  "alcance": 75,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "450",
+  "peso": 1.0,
+  "anio": "1915",
+  "notas": "",
+  "descripcion": "<p>Al inicio de la Primera Guerra Mundial, el fabricante de armas español Trocaola Aranzabal comenzaría a fabricar revólveres basándose en el diseño y mecanismo de revólver Smith &amp; Wesson Russian. Durante la Gran Guerra, tanto el ejército británico como el francés tuvieron que enfrentarse a la endémica escasez de armas de mano para la tropa, y es por ello que ordenaron la compra de lotes del revólver Trocaola español, que se demostró como un arma fiable y duradera que empleaba el calibre .45 en su tambor de seis cartuchos y apertura vertical.</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 39,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!VwFhzSCgWn5Mz6Og"
+}

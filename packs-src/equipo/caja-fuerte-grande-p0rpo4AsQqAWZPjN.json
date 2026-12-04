@@ -1,0 +1,27 @@
+{
+ "_id": "p0rpo4AsQqAWZPjN",
+ "name": "Caja fuerte grande",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-caja-fuerte.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 70.0,
+  "coste": "100",
+  "notas": "Aguanta 100 puntos de daño. Cerradura de combinación incluida.",
+  "descripcion": "<p>Aguanta 100 puntos de daño. Cerradura de combinación incluida.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 9,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!p0rpo4AsQqAWZPjN"
+}

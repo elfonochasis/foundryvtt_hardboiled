@@ -1,0 +1,285 @@
+{
+ "_id": "aliEiDpU13kHYZ1l",
+ "name": "Brigid O'Shaughnessy",
+ "type": "pnj",
+ "img": "systems/hardboiled/icons/actor-pnj.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 45
+   },
+   "destreza": {
+    "value": 62
+   },
+   "perspicacia": {
+    "value": 76
+   },
+   "carisma": {
+    "value": 93
+   },
+   "suerte": {
+    "value": 24
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 0,
+    "tipo": ""
+   },
+   "pelear": {
+    "value": 0,
+    "tipo": ""
+   },
+   "primerosAuxilios": {
+    "value": 0,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "negociar": {
+    "value": 62,
+    "tipo": ""
+   },
+   "disparar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "juego": {
+    "value": 0,
+    "tipo": ""
+   },
+   "liderazgo": {
+    "value": 0,
+    "tipo": ""
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "humanidades": {
+    "value": 0,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 62,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 89,
+    "tipo": ""
+   },
+   "hurtar": {
+    "value": 43,
+    "tipo": ""
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 66,
+    "tipo": ""
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 0,
+    "tipo": ""
+   },
+   "infiltracion": {
+    "value": 47,
+    "tipo": ""
+   },
+   "cienciaNatural": {
+    "value": 0,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 80,
+    "tipo": ""
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "<p>Mujer fatal. Está en esto por el dinero; prefiere otras armas a la violencia.</p>",
+  "tipo": "antagonista",
+  "profesionNombre": "",
+  "nivel": 0,
+  "pv": {
+   "value": 43,
+   "max": 43
+  },
+  "equipoTexto": ""
+ },
+ "items": [
+  {
+   "_id": "SoH4WwWvTKVibjOQ",
+   "name": "Detección de Mentiras",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-mentiras.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>El personaje puede notar cuándo miente la gente. Normalmente debe interactuar con el mentiroso, u observarlo de cerca, pero a veces también es posible detectar a un embustero por televisión. Desafortunadamente, casi todo el mundo miente, especialmente cuando se enfrentan a posibles problemas con las autoridades. A veces el personaje podrá deducir por qué están mintiendo, pero lo más habitual es que resulte complejo discernir el motivo o determinar qué parte se está inventando para ocultar la verdad. Esta Dote no le dice al personaje sobre qué están mintiendo específicamente ni le permite ver la verdad que se oculta tras las mentiras.</p><p>No todas las mentiras son verbales. Es posible notar también cuándo una persona está intentando proyectar una falsa impresión a través de su lenguaje corporal.</p><p>Algunos individuos pueden ser tan expertos mintiendo que nunca hacen saltar el detector de mentiras del personaje, o simplemente se creen sus propias mentiras. Aquellos con personalidad psicopática mienten de manera reflexiva y sin avergonzarse, privándote de los tics y gestos delatores que alguien con esta Dote usa para saber cuándo una persona le está engañando. A veces será necesaria alguna ventaja adicional para sacarles la información a esa clase de personajes: a este respecto volver a hablar con sospechosos a la luz de nuevas pruebas es un clásico del género.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!aliEiDpU13kHYZ1l.SoH4WwWvTKVibjOQ"
+  },
+  {
+   "_id": "JJ1zvKxpuoBksSn1",
+   "name": "Adulación",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-adulacion.svg",
+   "system": {
+    "habilidades": [
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión.</em></p><p>El investigador es bueno consiguiendo que la gente le ayude, y logra esto a base de halagarlos, algo que pueden hacer de forma muy sutil o muy descarada, según interpretación. Gracias al uso de esta Dote podemos conseguir que:</p><ul><li>Nos revelen información.</li><li>Nos hagan pequeños favores.</li><li>Nos vean como alguien de fiar o como alguien simpático.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!aliEiDpU13kHYZ1l.JJ1zvKxpuoBksSn1"
+  },
+  {
+   "_id": "uoHBx6gjRFB7GlwL",
+   "name": "Flirtear",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-flirtear.svg",
+   "system": {
+    "habilidades": [
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Presencia.</em></p><p>El personaje con esta Dote, incluso si no tiene una elevada Presencia o Carisma, es considerablemente capaz a la hora de conseguir que las personas le encuentren sexualmente atractivo, y lo que es más, puede lograr con facilidad que cooperen con él. Un uso adecuado permite conseguir:</p><ul><li>Que le revelen información.</li><li>Que le ayuden en pequeñas cosas.</li><li>Que el objetivo del flirteo acceda a tener una cita con el personaje.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!aliEiDpU13kHYZ1l.uoHBx6gjRFB7GlwL"
+  },
+  {
+   "_id": "jVivAMEzSOvKc1T3",
+   "name": "Lengua de Plata",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-lengua-plata.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "presencia"
+    ],
+    "resiste": [
+     "persuasion",
+     "presencia"
+    ],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje es capaz de usar su labia y aprovecharse de su magnetismo personal para salir de muchas situaciones. Permite usar Persuasión y/o Presencia en lugar de Carisma para resistir a intentos de ser convencido por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!aliEiDpU13kHYZ1l.jVivAMEzSOvKc1T3"
+  }
+ ],
+ "effects": [],
+ "folder": "ja908DCXhUjaYZQT",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Brigid O'Shaughnessy",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-pnj.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": false
+  }
+ },
+ "_key": "!actors!aliEiDpU13kHYZ1l"
+}

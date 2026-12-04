@@ -1,0 +1,50 @@
+{
+ "_id": "lbmw2Qi6nXi5s9SH",
+ "name": "FN Browning HP",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+5",
+  "bocajarro": 10,
+  "alcance": 50,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 13,
+   "max": 13,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "680",
+  "peso": 1.0,
+  "anio": "1935",
+  "notas": "",
+  "descripcion": "<p>La Browning HP o GP-35 es una pistola semiautomática de acción simple. Está basada en un diseño iniciado por el inventor de armas de fuego estadounidense John Browning y completado por Dieudonne Saivede la Fabrique Nationale (FN) de Herstal, Bélgica. Browning falleció en 1926, varios años antes de que el diseño fuera finalizado. La Hi-Power es una de la pistolas militares más ampliamente utilizadas de todos los tiempos, habiendo sido usada por las fuerzas armadas de más de 50 países. Junto con la M1911, han sido los modelos más imitados de la historia.</p><p>El nombre GP-35 viene por las iniciales en francés, “Grande Puissance”, es decir, “Gran Potencia”, destacando por su cargador de 13 cartuchos de 9 mm Parabellum dispuestos en doble hilera, casi el doble que diseños contemporáneos como la Luger P08 o la Mauser 1910. La pistola también suele ser llamada HP (de “Hi-Power” o “High-Power”) o también P-35, que es la designación que recibió la Hi-Power cuando entró en servicio en 1935. También es conocida como BAP (Browning Automatic Pistol), especialmente en Irlanda. No obstante, el nombre más común es “Hi-Power”, incluso en Bélgica.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 61,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!lbmw2Qi6nXi5s9SH"
+}

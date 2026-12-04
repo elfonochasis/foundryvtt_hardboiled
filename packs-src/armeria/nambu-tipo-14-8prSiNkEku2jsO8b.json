@@ -1,0 +1,50 @@
+{
+ "_id": "8prSiNkEku2jsO8b",
+ "name": "Nambu Tipo 14",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+2",
+  "bocajarro": 5,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 7,
+   "max": 7,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "400",
+  "peso": 0.8,
+  "anio": "1926",
+  "notas": "",
+  "descripcion": "<p>La Nambu Tipo 14 es una pistola semiautomática ampliamente utilizada por el Ejército Imperial Japonés y la Armada Imperial Japonesa antes y durante la Segunda Guerra Mundial.</p><p>Los orígenes de esta pistola se remontan a un diseño de Kijirō Nambu de 1902, Nambu fue un prolífico diseñador de armas. Aunque sus líneas tienen un ligero parecido con la Luger P08 alemana, no está basada en dicho diseño. La Luger emplea un mecanismo de retroceso con corredera interna articulada, mientras que la Nambu emplea un mecanismo de retroceso mediante resorte.</p><p>La Nambu 14 nunca fue oficialmente adoptada por las Fuerzas Armadas japonesas, ya que se esperaba que los oficiales compraran sus propias pistolas. La pistola estuvo disponible para los oficiales a través de la Asociación de Oficiales, donde la mayoría compraba su equipo. Fue la pistola más común de las Fuerzas Armadas japonesas, pero varios oficiales compraron pistolas occidentales más fiables.</p><p>La mayoría de las pistolas fueron producidas por el arsenal de Tokio, mientras que una pequeña cantidad fue producida por la Compañía de Gas y Electricidad de Tokio. La producción a gran escala empezó en 1906 y continuó hasta que fue reemplazada por la Tipo 14 en 1925. La producción de la Tipo 14 continuó hasta el final de la Segunda Guerra Mundial en 1945. La producción total ha sido estimada en menos de 200.000 pistolas para todas las variantes. La mayor parte de los registros de producción se perdieron durante la</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 79,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!8prSiNkEku2jsO8b"
+}

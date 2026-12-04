@@ -1,0 +1,50 @@
+{
+ "_id": "c1i25iP6Q1tH5R0f",
+ "name": "Breda M30",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+3",
+  "bocajarro": 3,
+  "alcance": 1000,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 20,
+   "max": 20,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 10,
+   "vaciar": 20
+  },
+  "encasquilla": 90,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "2000",
+  "peso": 11.0,
+  "anio": "1930",
+  "notas": "Puede ser recargada por otra persona mientras el portador dispara. Se encasquilla con 90-100",
+  "descripcion": "<p>La Breda M30 era una ametralladora ligera, alimentada desde el lado derecho mediante un cargador. El cargador era plegable y estaba unido al arma mediante una bisagra. Este era alimentado mediante peines de fusil Carcano con munición del calibre 6,5 x 52 mm Carcano, y tenía una capacidad de 4 peines. Una de las ventajas de este sistema era que cualquier soldado podía proveer munición para la ametralladora, manteniendo el cargador lleno en todo momento.</p><p>Era accionada por retroceso de masas y disparaba a cerrojo cerrado. Tenía una culata de madera y un bípode plegable bajo el cañón.</p>"
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 127,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!c1i25iP6Q1tH5R0f"
+}

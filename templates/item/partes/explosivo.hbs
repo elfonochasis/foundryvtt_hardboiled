@@ -1,0 +1,46 @@
+<div class="hb-renglones">
+  <div class="hb-renglon">
+    <label>Radio principal (m)</label>
+    <input type="number" name="system.radioPrincipal" value="{{system.radioPrincipal}}" min="0">
+  </div>
+  <div class="hb-renglon">
+    <label>Suerte</label>
+    <input type="number" name="system.suerteMod" value="{{system.suerteMod}}" title="Modificador al control de Suerte para no morir">
+  </div>
+  <div class="hb-renglon">
+    <label>Daño si supera</label>
+    <input type="text" name="system.danioPrincipal" value="{{system.danioPrincipal}}">
+  </div>
+  <div class="hb-renglon">
+    <label>Radio secundario (m)</label>
+    <input type="number" name="system.radioSecundario" value="{{system.radioSecundario}}" min="0">
+  </div>
+  <div class="hb-renglon">
+    <label>Daño secundario</label>
+    <input type="text" name="system.danioSecundario" value="{{system.danioSecundario}}">
+  </div>
+  <div class="hb-renglon">
+    <label>Suerte en secundario</label>
+    <input type="checkbox" name="system.suerteSecundario" {{checked system.suerteSecundario}}>
+  </div>
+  <div class="hb-renglon">
+    <label>Arrojadizo</label>
+    <input type="checkbox" name="system.arrojadizo" {{checked system.arrojadizo}}>
+  </div>
+  <div class="hb-renglon">
+    <label>Cantidad</label>
+    <input type="number" name="system.cantidad" value="{{system.cantidad}}" min="0">
+  </div>
+  <div class="hb-renglon">
+    <label>Coste ($)</label>
+    <input type="text" name="system.coste" value="{{system.coste}}">
+  </div>
+  <div class="hb-renglon">
+    <label>Peso (kg)</label>
+    <input type="number" name="system.peso" value="{{system.peso}}" min="0" step="0.05">
+  </div>
+  <div class="hb-renglon hb-renglon-ancho">
+    <label>Notas</label>
+    <input type="text" name="system.notas" value="{{system.notas}}">
+  </div>
+</div>

@@ -1,0 +1,50 @@
+{
+ "_id": "jK7gQ2RLaqx0ZNho",
+ "name": "Webley-Fosbery",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "2d10+6",
+  "bocajarro": 3,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "350",
+  "peso": 1.4,
+  "anio": "1901",
+  "notas": "",
+  "descripcion": "<p>El Webley-Fosbery fue un inusual revólver automático accionado por retroceso diseñado por el teniente coronel George Vincent Fosbery y producido por la compañía Webley &amp; Scott desde 1901 hasta 1924. El arma es fácilmente reconocible por las estrías en zig-zag del tambor, que podía acoger hasta 8 cartuchos del calibre .38, aunque también hubo una variante para el calibre .45 ACP en un tambor especial que acomodaba</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 43,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!jK7gQ2RLaqx0ZNho"
+}

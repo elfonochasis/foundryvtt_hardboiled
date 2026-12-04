@@ -1,0 +1,418 @@
+{
+ "_id": "0pgjX1T66MDJVkWa",
+ "name": "Enzo Amore",
+ "type": "investigador",
+ "img": "systems/hardboiled/icons/actor-investigador.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 49
+   },
+   "destreza": {
+    "value": 75
+   },
+   "perspicacia": {
+    "value": 84
+   },
+   "carisma": {
+    "value": 72
+   },
+   "suerte": {
+    "value": 50
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 33,
+    "tipo": "secundaria"
+   },
+   "pelear": {
+    "value": 79,
+    "tipo": "principal"
+   },
+   "primerosAuxilios": {
+    "value": 0,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 65,
+    "tipo": "secundaria"
+   },
+   "negociar": {
+    "value": 27,
+    "tipo": "secundaria"
+   },
+   "disparar": {
+    "value": 41,
+    "tipo": "secundaria"
+   },
+   "juego": {
+    "value": 26,
+    "tipo": "secundaria"
+   },
+   "liderazgo": {
+    "value": 69,
+    "tipo": "principal"
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 79,
+    "tipo": "principal"
+   },
+   "humanidades": {
+    "value": 0,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 55,
+    "tipo": "secundaria"
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 48,
+    "tipo": "secundaria"
+   },
+   "hurtar": {
+    "value": 62,
+    "tipo": "secundaria"
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 69,
+    "tipo": "secundaria"
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 0,
+    "tipo": ""
+   },
+   "infiltracion": {
+    "value": 65,
+    "tipo": "principal"
+   },
+   "cienciaNatural": {
+    "value": 0,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 77,
+    "tipo": "secundaria"
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 40,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "",
+  "pv": {
+   "value": 49,
+   "tirada": 9,
+   "dados": 1,
+   "ajuste": 0
+  },
+  "px": {
+   "total": 0,
+   "gastado": 0
+  },
+  "edad": "adulto",
+  "detalles": {
+   "edad": "",
+   "altura": "",
+   "peso": "",
+   "origen": "",
+   "epoca": "",
+   "apariencia": ""
+  },
+  "dinero": {
+   "ahorros": 0,
+   "efectivo": 0,
+   "posesiones": 0
+  },
+  "biografia": ""
+ },
+ "items": [
+  {
+   "_id": "dU0Syp36AxBUlb8P",
+   "name": "Criminal",
+   "type": "profesion",
+   "img": "systems/hardboiled/icons/prof-criminal.svg",
+   "system": {
+    "requisito": "",
+    "edad": "adulto",
+    "habilidades": {
+     "conducir": "secundaria",
+     "pelear": "principal",
+     "primerosAuxilios": "",
+     "ocultar": "secundaria",
+     "negociar": "secundaria",
+     "disparar": "secundaria",
+     "juego": "secundaria",
+     "liderazgo": "principal",
+     "supervivencia": "",
+     "vigilancia": "principal",
+     "humanidades": "",
+     "explosivos": "secundaria",
+     "disfraz": "",
+     "mantenimiento": "",
+     "presencia": "secundaria",
+     "hurtar": "secundaria",
+     "pilotar": "",
+     "montar": "",
+     "percepcion": "secundaria",
+     "conocimientoAcademico": "",
+     "preparacion": "",
+     "infiltracion": "principal",
+     "cienciaNatural": "",
+     "persuasion": "secundaria"
+    },
+    "eleccion": "",
+    "dotes": "Adulación, Balística, Callejeo, Detección de Mentiras, Fotografía, Huellas Dactilares, Interrogatorio, Intimidación, Jerga Policial, Lengua de Plata, Negociador Innato, Recogida de Pruebas, Robar Coches, Vigilancia Electrónica",
+    "dotesFijas": "",
+    "numDotes": 6,
+    "ahorros": "2d10*500",
+    "posesiones": "2d10*2000",
+    "sueldo": "2500",
+    "descripcion": "<p>Qué duda cabe que, desde que el hombre es hombre, siempre han existido delincuentes y criminales sin escrúpulos. Aunque en el período que nos ocupa en este juego, desde 1920 hasta la década de los años cincuenta, un acontecimiento decisivo acarrearía funestas consecuencias, impredecibles en su día, que condicionarían la vida de miles de personas. Nos referimos a la conocida como Ley Seca. En 1917, el Congreso aprobó una resolución a favor de una enmienda a la Constitución de los Estados Unidos que prohibía la venta, importación, exportación, fabricación y transporte de bebidas alcohólicas en todo el territorio de Estados Unidos. En enero de 1919 la enmienda fue ratificada por 36 de los 48 estados de la Unión, siendo susceptible de imponerse como ley federal y, por tanto, aplicable a todos los estados. En octubre del mismo año se aprobó finalmente la ley Volstead, que implementaba la prohibición dictaminada por la Enmienda XVIII, que entró finalmente en vigor el 17 de enero de 1920, prolongándose hasta el 5 de diciembre de 1933. Durante estos “años secos” se produciría en el país una explosión de la criminalidad, pues comenzaron a organizarse bandas dispuestas a proveer de alcohol ilegal a una nación sedienta. Proliferaron cientos, sino miles, de locales clandestinos, y se produjo una brutal violencia entre diversas facciones, bandas y grupos organizados por el control del mercado negro del alcohol de contrabando.</p><p>Podríamos incluir un largo listado, incluyendo algunos de los más notables gánsteres de la historia como Capone o Luciano, Frank Costello, “Big Paul” Castellano, Carmine Galante, Tony Accardo, George Moran, los hermanos Kray, Vito Genovese, Carlo Gambino, Meyer Lansky, Bugsy Siegel, Jack Diamond, Tom Devaney, James “Irishman” Burke, Jacques Mesrine, James Whitey Bulger, John Dillinger, Bonnie y Clyde (y Clyde Chestnut Barrow), Arnold Rothstein, Enoch Johnson, “Baby Face Nelson” Gillis, “Mad Dog” Coll, Carlos Marcello, Dutch Schultz, Greg “The Grim Reaper” Scarpa, Pablo Escobar, Anthony Anastacio, Carmine “The Snake” Persico, “Machinegun” Kelly, Anthony Casso, John Gotti, Frank Nitti, “Mad Sam” DeStefano, Joseph Valachi, Sam Giancana, Bonanno, Santo Trafficante, Tommy Lucchese, Roy DeMeo, Jimmy Hoffa y “Lepke” Buchalter y los infames chicos de Murder Inc.</p><p>Todos los anteriores son personajes históricos, y hay cientos más, pero la literatura y el cine nos han legado miles de ejemplos en la ficción, aunque nos limitaremos a citar dos personajes palmarios, para no alargar esto en exceso. De una parte, el expeditivo Peter Clemenza, caporegime de la familia Corleone en la renombrada novela de Mario Puzo, El Padrino, que dirigía a los soldados encargados de golpear a los enemigos de la familia, matones como Willi Cicci, Al Neri, Rocco Lampone, Paulie Gatto, Frank Pentangeli, Carmine Rosato, Anthony Rosato y Joey Zasa, y unos pocos más.</p><p>De otra parte, no podríamos dejar de citar al gran Tom Ripley de Patricia Highsmith, que si bien no es un gánster al uso, es un amoral e inteligente estafador, un criminal, ladrón y asesino ocasional que ha protagonizado algunas de las novelas más importantes del género negro, como El Talento de Ripley o el Juego de Ripley. Por cierto, si no han leído estas obras, les animamos a que lo hagan sin perder tiempo.</p><p>Siguiendo la estela de Ripley, podríamos mencionar a algunos ladrones profesionales que ha protagonizado muchas novelas de ficción y, si bien algunos de ellos podrían considerarse “ladrones buenos”, hemos decidido colocarlos en esta clase de personaje, que engloba a todos los tipos de criminales y no solo a los gánsteres. Hablamos de personajes como Arsenio Lupin (Maurice Leblanc); Simon Templar “El Santo” (Leslie Charteris); y John A. Dortmunder, de Donald E. Westlake, protagonista de un puñado de novelas, algunas de las cuales han sido trasladadas a la gran pantalla, como Un Diamante al Rojo Vivo, dirigida por Peter Yates y protagonizada por Robert Redford (película entre las favoritas de Pedro Gil, uno de los autores de estas líneas). ¡Ay!, habría que poner a un hampón de la televisión: ¿valen Tony Soprano o Walter White? Nosotros creemos que sí.</p><p>Por otra parte, si bien como individuos representativos de esta clase de personaje hemos priorizado a los gánsteres tradicionales, miembros de organizaciones criminales como Cosa Nostra (Mafia italiana) o similares, este apartado también podría acoger a cualquier tipo de delincuentes y facinerosos de todo pelaje, en especial los asesinos en serie, siniestros individuos que han protagonizado miles de películas y novelas de ficción policíaca o detectivesca con sujetos tan infames como Hannibal Lecter o Michael Myers.</p><p>Pero como la realidad siempre supera a la ficción, podremos encontrar muchos ejemplos de malhechores diabólicos en la triste historia del crimen, sujetos como Son of Sam (David Berkowitz), Zodiac (El Asesino del Zodíaco, jamás capturado), Edmund Kemper (The Co-Ed Killer), Albert Fish (El Hombre Lobo de Wysteria, o también conocido como El Hombre Gris), Ted Bundy, Dennis Rader (BTK Killer), Donald H. “Pee Wee” Gaskins, Ed Gein, John George Haigh (The Acid Bath Murderer), Richard Chase (El Vampiro de Sacramento), Peter Sutcliffe (El Destripador de Yorkshire), Jack el Destripador, Richard Ramírez (The Night Stalker), Jeffrey Dahmer (El Caníbal de Milwaukee), John Wayne Gacy (Pogo, el payaso), Andrei Chikatilo (El Carnicero de Rostov), Tommy Lynn Sells (El Asesino de Costa a Costa), Gary Ridgway (The Green River Killer), Daniel Camargo Barbosa (El Monstruo de los Manglares), Dennis Nilson (El Asesino de Muswel Hill), el infame doctor muerte Harold Shipman, Pedro Alonso López (El Monstruo de los Andes), Joachim Kroll (El Caníbal del Ruhr), Luis Garavito (La Bestia o también conocido como Tribilín), Albert DeSalvo (El Estrangulador de Boston), el español José A. Rodríguez Vega “El Mataviejas”, el doctor H. H. Holmes y su siniestro “castillo” del horror, o Peter Kürten (El Vampiro de Düsseldorf) y Enriqueta Martí (La Bruja del Raval), que se dice fabricaba pociones con el saín que extraía de los niños que secuestraba y asesinaba. Y hay muchos más tipejos de estos, como el también español Manuel Delgado Villegas “El Arropiero” o el círculo de envenenadoras húngaras conocidas como Las Hacedoras de Ángeles de Nagyrév. En fin, ya ven que tienen donde elegir, y esto es solo la punta del iceberg, porque la maldad humana no conoce límites.</p>"
+   },
+   "folder": null,
+   "sort": 7,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!0pgjX1T66MDJVkWa.dU0Syp36AxBUlb8P"
+  },
+  {
+   "_id": "UDBSGST8hfyCM0lW",
+   "name": "Adulación",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-adulacion.svg",
+   "system": {
+    "habilidades": [
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión.</em></p><p>El investigador es bueno consiguiendo que la gente le ayude, y logra esto a base de halagarlos, algo que pueden hacer de forma muy sutil o muy descarada, según interpretación. Gracias al uso de esta Dote podemos conseguir que:</p><ul><li>Nos revelen información.</li><li>Nos hagan pequeños favores.</li><li>Nos vean como alguien de fiar o como alguien simpático.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!0pgjX1T66MDJVkWa.UDBSGST8hfyCM0lW"
+  },
+  {
+   "_id": "cet3OucCCy0NCRjB",
+   "name": "Callejeo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-callejeo.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje que tenga esta Dote Investigativa sabe cómo comportarse entre timadores, prostitutas, chaperos, pandilleros, borrachos, adictos a sustancias estupefacientes y otros individuos habituales de los bajos fondos. Los personajes que la posean pueden:</p><ul><li>Hacer uso de sus conocimientos de la calle para desenvolverse sin generar problemas, evitando peleas y conflictos.</li><li>Identificar localizaciones poco seguras y gente peligrosa.</li><li>Recibir rumores del submundo o buscar información sobre alguien conocido entre criminales.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!0pgjX1T66MDJVkWa.cet3OucCCy0NCRjB"
+  },
+  {
+   "_id": "ubuFqopwnG5GMHRO",
+   "name": "Detección de Mentiras",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-mentiras.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>El personaje puede notar cuándo miente la gente. Normalmente debe interactuar con el mentiroso, u observarlo de cerca, pero a veces también es posible detectar a un embustero por televisión. Desafortunadamente, casi todo el mundo miente, especialmente cuando se enfrentan a posibles problemas con las autoridades. A veces el personaje podrá deducir por qué están mintiendo, pero lo más habitual es que resulte complejo discernir el motivo o determinar qué parte se está inventando para ocultar la verdad. Esta Dote no le dice al personaje sobre qué están mintiendo específicamente ni le permite ver la verdad que se oculta tras las mentiras.</p><p>No todas las mentiras son verbales. Es posible notar también cuándo una persona está intentando proyectar una falsa impresión a través de su lenguaje corporal.</p><p>Algunos individuos pueden ser tan expertos mintiendo que nunca hacen saltar el detector de mentiras del personaje, o simplemente se creen sus propias mentiras. Aquellos con personalidad psicopática mienten de manera reflexiva y sin avergonzarse, privándote de los tics y gestos delatores que alguien con esta Dote usa para saber cuándo una persona le está engañando. A veces será necesaria alguna ventaja adicional para sacarles la información a esa clase de personajes: a este respecto volver a hablar con sospechosos a la luz de nuevas pruebas es un clásico del género.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!0pgjX1T66MDJVkWa.ubuFqopwnG5GMHRO"
+  },
+  {
+   "_id": "bvYNYNQTRQlOuIZx",
+   "name": "Interrogatorio",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-interrogatorio.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo",
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Persuasión.</em></p><p>Aquel que tenga esta Dote ha sido entrenado para extraer información de sospechosos y testigos en el contexto de un interrogatorio formal de estilo policial. Dicho interrogatorio debe tener lugar en un lugar oficial, o por lo menos en una situación en la que el sujeto esté confinado o se sienta amenazado con estarlo y reconozca la autoridad del interrogador, sea real o no.</p><p>Tener esta Dote Investigativa no asegura el éxito en todos los interrogatorios, ya que el DJ probablemente querrá tener algunos personajes capaces de resistirlo. Dependiendo del tono de la partida quizás incluso quiera darles la oportunidad de sacar información de esos personajes que resisten los interrogatorios aunque conseguir esa información provoque su muerte, cosa que sin duda debería traer otra clase de problemas a los personajes.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!0pgjX1T66MDJVkWa.bvYNYNQTRQlOuIZx"
+  },
+  {
+   "_id": "8DMuUXvDFP88Bc2i",
+   "name": "Lengua de Plata",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-lengua-plata.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "presencia"
+    ],
+    "resiste": [
+     "persuasion",
+     "presencia"
+    ],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje es capaz de usar su labia y aprovecharse de su magnetismo personal para salir de muchas situaciones. Permite usar Persuasión y/o Presencia en lugar de Carisma para resistir a intentos de ser convencido por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!0pgjX1T66MDJVkWa.8DMuUXvDFP88Bc2i"
+  },
+  {
+   "_id": "YFOcAf8VJCREqCMc",
+   "name": "Robar Coches",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-robar-coches.svg",
+   "system": {
+    "habilidades": [
+     "infiltracion",
+     "mantenimiento"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Infiltración y Mantenimiento.</em></p><p>Los que tengan esta Dote tienen una gran pericia y conocimientos en el ilegal “arte” de robar vehículos. Permite acceder al interior de un coche y forzar su mecanismo de arranque para encender el motor superando un control de Infiltración o Mantenimiento. Un fallo en la tirada implica que el personaje ha sido incapaz de poner en marcha el coche y podrá repetirla cada 15 segundos, pero como esta clase de acciones llama la atención, dedicarle mucho tiempo no suele ser práctico.</p><p>Sin esta Dote es posible robar un coche, pero requiere un par de controles de Mantenimiento (no de Infiltración), y fallar suele indicar que se ha dañado el vehículo de manera evidente (no se puede ocultar que es un coche robado) o imposibilita de alguna manera su uso.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!0pgjX1T66MDJVkWa.YFOcAf8VJCREqCMc"
+  }
+ ],
+ "effects": [],
+ "folder": "00oOkX3bfXniUxdp",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Enzo Amore",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-investigador.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": true
+  }
+ },
+ "_key": "!actors!0pgjX1T66MDJVkWa"
+}

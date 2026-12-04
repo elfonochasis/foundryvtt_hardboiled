@@ -1,0 +1,50 @@
+{
+ "_id": "X2jW0ln9i63ejxra",
+ "name": "FN Browning Modelo Baby",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+3",
+  "bocajarro": 8,
+  "alcance": 40,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 10,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "400",
+  "peso": 0.6,
+  "anio": "1922",
+  "notas": "+10% Ocultar",
+  "descripcion": "<p>Esta pequeña pistola compacta semiautomática, también fue conocida como M1906, VP (Vest Pistol, o pistola de bolsillo), o modelo de Baby. El arma empleaba el pequeño cartucho calibre 6.35 x 16mm en un cargador de seis cartuchos. Destacaba por su tamaño compacto, característica que mejoraba ostensiblemente su ocultamiento.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 60,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!X2jW0ln9i63ejxra"
+}

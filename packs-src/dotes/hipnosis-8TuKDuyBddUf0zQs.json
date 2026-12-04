@@ -1,0 +1,28 @@
+{
+ "_id": "8TuKDuyBddUf0zQs",
+ "name": "Hipnosis",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-hipnosis.svg",
+ "system": {
+  "habilidades": [
+   "persuasion"
+  ],
+  "resiste": [],
+  "accion": "hipnosis",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Persuasión.</em></p><p>Esta Dote representa la hipnosis médica tal y como se muestra en las fuentes del género pulp; no es mesmerismo psíquico o control mental al estilo del Dr. Caligari, ya que solo es posible hipnotizar a un sujeto voluntario, y solo a un sujeto cada vez. Utilizar Hipnosis precisa superar un control de Persuasión, pese a ser una Dote Investigativa.</p><ul><li>Estado hipnótico sencillo: Para poner a un paciente en trance hipnótico, es necesario superar un control de Persuasión. Durante este trance, se encontrará en calma y sereno.</li><li>Desarrollar compenetración analítica: Una vez que se haya hipnotizado con éxito a un paciente, la reserva de Persuasión del personaje se incrementa en +10% para cualquier uso futuro de Hipnosis sobre esa persona. La puntuación de Hipnosis debe ser de al menos 60% para obtener este beneficio.</li><li>Recuperar recuerdos: Los recuerdos fragmentados o enterrados del paciente, tales como sueños o traumas, pueden ser traídos de vuelta a la superficie y “revividos”. Esto requiere un control de la Habilidad Persuasión muy difícil (-20% a su valor de Persuasión). El DJ es libre de proporcionar falsos recueros si cree que se trata de “empujar al testigo”.</li><li>Sugestión posthipnótica: Tras salir del trance, es posible hacer que un paciente lleve a cabo una única acción sin pensar en ella. Puede requerir una “palabra clave” o simplemente especificar un instante: “Cuando llegues a casa, dejarás el libro sobre el escritorio”. No es posible inducir mediante hipnosis actividades complejas ni es posible imponer sugestiones contrarias a la conducta habitual del paciente. Se trata de un control de Habilidad dificilísimo (-30% a su valor de Persuasión).</li><li>Aliviar dolor: Puede aliviar el dolor sintomático de un paciente. Esto elimina las penalizaciones de estar herido grave hasta que el paciente sea herido de nuevo (reciba daño de algún tipo). Se trata de un control de Habilidad Persuasión muy difícil, aunque el DJ puede incrementar la dificultad dependiendo de lo agudo del dolor. Esto no funciona en mitad de un combate.</li><li>Falsos recuerdos: Se puede implantar intencionadamente falsos recuerdos en el paciente o enterrar recuerdos reales. Esto es extremadamente poco ético si no tiene un beneficio terapéutico directo (como aliviar el trauma de un recuerdo).</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!8TuKDuyBddUf0zQs"
+}

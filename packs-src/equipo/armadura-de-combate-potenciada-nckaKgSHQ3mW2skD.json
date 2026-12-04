@@ -1,0 +1,26 @@
+{
+ "_id": "nckaKgSHQ3mW2skD",
+ "name": "Armadura de combate potenciada",
+ "type": "armadura",
+ "img": "systems/hardboiled/icons/item-armadura.svg",
+ "system": {
+  "rd": 5,
+  "equipada": false,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>RD 5. Armadura de combate potenciada futurista.</p><p>Cada punto de RD resta 1d10 al daño, pero nunca anula los bonificadores numéricos ni la Pegada.</p>"
+ },
+ "folder": "nRtXq83mgKeEHPty",
+ "sort": 4,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!nckaKgSHQ3mW2skD"
+}

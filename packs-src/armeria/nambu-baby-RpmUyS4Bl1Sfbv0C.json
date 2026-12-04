@@ -1,0 +1,50 @@
+{
+ "_id": "RpmUyS4Bl1Sfbv0C",
+ "name": "Nambu Baby",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+1",
+  "bocajarro": 4,
+  "alcance": 40,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 7,
+   "max": 7,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 20,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "300",
+  "peso": 0.4,
+  "anio": "1920",
+  "notas": "+20% Ocultar",
+  "descripcion": "<p>Se trata de una derivación del Tipo 14 original, con el cañón ligeramente acortado y un acabado más esmerado. Es una pistola más compacta que emplea cartuchos del calibre 7 mm Nambu y dispone de un cargador de aluminio. Se fabricaron muy pocas y están muy cotizadas.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 78,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!RpmUyS4Bl1Sfbv0C"
+}

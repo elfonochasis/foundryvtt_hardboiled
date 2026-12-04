@@ -1,0 +1,21 @@
+{
+ "_id": "8cpe5vii63NKqpQX",
+ "name": "Carreras y persecuciones",
+ "type": "script",
+ "img": "systems/hardboiled/icons/item-vehiculo.svg",
+ "command": "game.hardboiled.abrirPersecucion();",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "author": null,
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!macros!8cpe5vii63NKqpQX"
+}

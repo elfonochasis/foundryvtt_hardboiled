@@ -1,0 +1,50 @@
+{
+ "_id": "8hNMN3V1jpPBo1eo",
+ "name": "Sai",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-sai.svg",
+ "system": {
+  "tipo": "cuerpo",
+  "danio": "1d10",
+  "bocajarro": 0,
+  "alcance": 0,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 101,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "25",
+  "peso": 0.6,
+  "anio": "",
+  "notas": "El precio es debido a que se trata de un arma exótica que debe ser importada.",
+  "descripcion": "<p>El precio es debido a que se trata de un arma exótica que debe ser importada.</p>"
+ },
+ "folder": "wRGYoZ9pU9SIFBVR",
+ "sort": 22,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!8hNMN3V1jpPBo1eo"
+}

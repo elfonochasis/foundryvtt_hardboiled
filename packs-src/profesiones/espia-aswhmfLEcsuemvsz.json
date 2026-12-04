@@ -1,0 +1,57 @@
+{
+ "_id": "aswhmfLEcsuemvsz",
+ "name": "Espía",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-espia.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "secundaria",
+   "negociar": "",
+   "disparar": "principal",
+   "juego": "secundaria",
+   "liderazgo": "secundaria",
+   "supervivencia": "secundaria",
+   "vigilancia": "secundaria",
+   "humanidades": "",
+   "explosivos": "secundaria",
+   "disfraz": "secundaria",
+   "mantenimiento": "secundaria",
+   "presencia": "secundaria",
+   "hurtar": "secundaria",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "",
+   "preparacion": "",
+   "infiltracion": "principal",
+   "cienciaNatural": "",
+   "persuasion": "principal"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Balística, Burocracia, Callejeo, Cerrajería, Demoliciones, Derecho, Detección de Mentiras, Espionaje, Flirtear, Fotografía, Idiomas, Imitar, Interrogatorio, Intimidación, Jerga Militar, Jerga Policial, Lengua de Plata, Líder Innato, Mecánica de Vehículos, Robar Coches, Vigilancia Electrónica",
+  "dotesFijas": "",
+  "numDotes": 5,
+  "ahorros": "2d10*1000",
+  "posesiones": "2d10*4000",
+  "sueldo": "5000",
+  "descripcion": "<p>Casi a la par que los detectives privados, el espía es otro de los pilares del género negro y ha aportado personajes legendarios, afamados como pocos. Dentro de esta categoría cabría añadir varios protagonistas bien diversos, desde el ciudadano normal y corriente (que por avatares del destino se ve envuelto en una conjura internacional) obligado a defender a su país realizando todo tipo de peligrosos cometidos aún sin estar preparado para ello, hasta el rudo profesional bien entrenado en las técnicas adecuadas y enfrentado a las más duras misiones.</p><p>No podría dejar de nombrar al que es, sin atisbo de duda, el más famoso de todos ellos: James Bond (creación de Ian Fleming). Pero hay otros muchos, como el George Smiley de John le Carré, o el Johnny Fedora que creara Shaun Lloyd McCarthy, incluso la expeditiva Modesty Blaise, de pasado oscuro, obra de Peter O&#x27;Donell.</p><p>También podríamos incluir a Jason Bourne, de Ludlum; a sir Richard Hannay, protagonista de la novela de John Buchan, Los 39 Escalones, y de la película homónima dirigida por Alfred Hitchcock. Mencionar la obra de Len Deighton, con su protagonista, en un primer ciclo de novelas, cuyo nombre no se nos desvelará nunca (aunque en las adaptaciones cinematográficas adoptará el de Harry Palmer). Más tarde escribiría otra serie de obras, ya protagonizadas por el agente Bernard Samson.</p><p>Y seguimos con el espía y asesino Matt Helm, de Donald Hamilton. El Jack Ryan de Tom Clancy, en novelas y películas como La Caza del Octubre Rojo. El agente Paul Christopher, creado por el novelista estadounidense Charles McCarry. Y no nos olvidamos de Liam Devlin, otro personaje recurrente en la obra de Jack Higgins, y del reciente protagonista de la última novela de Pérez-Reverte, Falcó.</p>"
+ },
+ "folder": null,
+ "sort": 13,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!aswhmfLEcsuemvsz"
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "n23UEOKg1dt4OAle",
+ "name": "Cerrajería",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-cerrajeria.svg",
+ "system": {
+  "habilidades": [
+   "infiltracion",
+   "mantenimiento"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Infiltración y Mantenimiento.</em></p><p>El personaje con esta Dote puede abrir toda clase de cerraduras y desactivar alarmas sin necesidad de llave. Puede encontrar ventanas para entrar en urinarios o accesos a sótanos que sabe cómo forzar, si fuera necesario. Es preciso indicar que forzar muchas cerraduras requiere equipo especializado, cuya posesión sin una licencia de cerrajero es ilegal en la mayoría de lugares.</p><p>Usar Cerrajería es, por así decirlo, una forma de obtener pruebas. Una cerradura que no se abre es como un testigo que no quiere hablar o una mancha de sangre que no puedes encontrar: antitéticas respecto al diseño de las aventuras orientadas a la resolución de misterios. Solo las cajas fuertes, bóvedas de bancos y cosas por el estilo (cerraduras que existen para proporcionar tensión a la historia o conflicto más que para ocultar pruebas) pueden ser planteadas por el DJ como tiradas de la Habilidad Mantenimiento, aunque, aun así, esta Dote podría proporcionar un bonificador a la hora de superar una prueba de este tipo.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!n23UEOKg1dt4OAle"
+}

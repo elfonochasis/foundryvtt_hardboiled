@@ -1,0 +1,57 @@
+{
+ "_id": "0Z4CoSOrRzeBBWz7",
+ "name": "Artista",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-artista.svg",
+ "system": {
+  "requisito": "Perspicacia 50",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "secundaria",
+   "primerosAuxilios": "",
+   "ocultar": "secundaria",
+   "negociar": "secundaria",
+   "disparar": "",
+   "juego": "secundaria",
+   "liderazgo": "secundaria",
+   "supervivencia": "",
+   "vigilancia": "",
+   "humanidades": "principal",
+   "explosivos": "",
+   "disfraz": "principal",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "secundaria",
+   "preparacion": "",
+   "infiltracion": "",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Análisis de Textos, Antropología, Callejeo, Consuelo, Criptografía, Fabricar, Flirtear, Fotografía, Historia del Arte, Historia Oral, Idiomas, Imitar, Investigar, Lingüística, Ocultismo, Religión Comparada, Tozudo, Trivialidades",
+  "dotesFijas": "",
+  "numDotes": 7,
+  "ahorros": "1d10*200",
+  "posesiones": "2d10*1000",
+  "sueldo": "3d10*100",
+  "descripcion": "<p>Consideraremos un artista a todo hombre o mujer con una acentuada faceta creativa que ejerza de manera profesional en cualquier campo de las bellas artes. De manera general, se trata de personas sensibles, cultivadas e inteligentes, aunque en ocasiones pueden mostrar un carácter hosco, o cierta tendencia a la introspección, o incluso la locura. Ya saben aquello de que el genio y la locura se tocan en sus extremos.</p><p>En la vida ha habido grandes ejemplos de artistas de renombre, colosales en su creatividad, pero no exentos de matices, y problemas personales. Un buen ejemplo sería el de John Held Junior, famoso ilustrador, que ayudó a popularizar la cultura flapper de los rabiosos años 20.</p><p>Seguimos con algunos ejemplos más, como el que encontramos en las novelas protagonizadas por Peter Duluth, un exitoso pero atormentado empresario teatral creación de Patrick Quentin, y presente en media docena de novelas, algunas relacionadas con el mundo del espectáculo.</p><p>Nanette Hayes es una saxofonista neoyorquina que se ve envuelta en los más insólitos casos, que resolverá haciendo gala de una fina inteligencia. Nanette es creación de Charlotte Carter.</p>"
+ },
+ "folder": null,
+ "sort": 4,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!0Z4CoSOrRzeBBWz7"
+}

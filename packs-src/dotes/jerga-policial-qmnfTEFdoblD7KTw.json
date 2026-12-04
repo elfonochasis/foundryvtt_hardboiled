@@ -1,0 +1,28 @@
+{
+ "_id": "qmnfTEFdoblD7KTw",
+ "name": "Jerga Policial",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-policial.svg",
+ "system": {
+  "habilidades": [
+   "liderazgo"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Liderazgo.</em></p><p>Esta Dote Investigativa implica que el personaje sabe hablar la jerga de los oficiales de policía y sabe hacerles sentir relajados y confiados en su presencia. Puede que en realidad sea un antiguo policía o simplemente el tipo de persona que identifican inmediatamente como un ciudadano recto y digno de confianza. El personaje puede:</p><ul><li>Pedir información confidencial a los policías.</li><li>Ser disculpado por infracciones menores.</li><li>Sugerir que eres un colega autorizado a colaborar en sus casos.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!qmnfTEFdoblD7KTw"
+}

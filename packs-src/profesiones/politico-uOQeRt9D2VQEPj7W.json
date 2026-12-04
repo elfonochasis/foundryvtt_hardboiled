@@ -1,0 +1,57 @@
+{
+ "_id": "uOQeRt9D2VQEPj7W",
+ "name": "Político",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-politico.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "",
+   "primerosAuxilios": "",
+   "ocultar": "",
+   "negociar": "principal",
+   "disparar": "secundaria",
+   "juego": "secundaria",
+   "liderazgo": "principal",
+   "supervivencia": "",
+   "vigilancia": "",
+   "humanidades": "secundaria",
+   "explosivos": "",
+   "disfraz": "secundaria",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "secundaria",
+   "preparacion": "",
+   "infiltracion": "",
+   "cienciaNatural": "secundaria",
+   "persuasion": "principal"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Burocracia, Contabilidad Forense, Consuelo, Derecho, Detección de Mentiras, Espionaje, Flirtear, Historia Oral, Idiomas, Imitar, Lengua de Plata, Líder Innato, Negociación, Negociador Innato, Trivialidades",
+  "dotesFijas": "",
+  "numDotes": 7,
+  "ahorros": "3d10*1000",
+  "posesiones": "2d10*4000",
+  "sueldo": "8000",
+  "descripcion": "<p>En toda buena intriga que se precie siempre aparece el político de turno, ya sea como adalid y defensor de su comunidad, o todo lo contrario, como un amoral y corrupto tipejo vendido al mejor postor. De una forma u otra, resulta un arquetipo de personaje interesante que da mucho juego en cualquier buena historia detectivesca.</p><p>Hay muchos ejemplos interesantes que podríamos explorar. Sin ir más lejos, tenemos la interesante trilogía de novelas de House of Cards (House of Cards, To Play de King y The Final Cut), escrita por el autor británico Michael Dobbs, que nos relata las andanzas del ambicioso y amoral Francis Urquhart empeñado en convertirse en Primer Ministro, recurriendo al engaño y hasta el asesinato para lograr sus propósitos. La serie sería adaptada a la televisión primero por la BBC, y más tarde por la multinacional del entretenimiento Netflix, protagonizada por Kevin Spacey, como Frank Underwood.</p><p>En verdad, hay un buen puñado de buenas historias que se desarrollan en torno a conspiraciones políticas, como la magnífica novela de Frederick Forsyth, El Día del Chacal, que nos cuenta la historia tras un experto asesino mercenario, conocido como El Chacal, contratado por la OAS para acabar con la vida del presidente francés Charles de Gaulle.</p><p>Hay cientos de novelas protagonizadas por personajes en la política o con la política como telón de fondo, como las siguientes: El Americano Impasible (Graham Greene); The Manchurian Candidate, que en España se tradujo como El Mensajero del Miedo (Richard Condon); All the King&#x27;s Men o El Político en España (Robert Penn Warren); La Cuarta K (Mario Puzo); Siete Días de Mayo (novela escrita por Fletcher Knebel y Charles W. Bailey); El Poder en la Sombra (Robert Harris); la novela de David Baldacci Poder Absoluto, que además cuenta con una genial adaptación cinematográfica, como Tempestad sobre Washington, de Alle Drury, dirigida en la gran pantalla por Otto Preminger... Y muchas otras.</p>"
+ },
+ "folder": null,
+ "sort": 20,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!uOQeRt9D2VQEPj7W"
+}

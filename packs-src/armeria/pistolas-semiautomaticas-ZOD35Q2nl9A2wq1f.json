@@ -1,0 +1,12 @@
+{
+ "_id": "ZOD35Q2nl9A2wq1f",
+ "name": "Pistolas semiautomáticas",
+ "type": "Item",
+ "sorting": "a",
+ "sort": 3000,
+ "color": "#1d1b18",
+ "folder": null,
+ "description": "",
+ "flags": {},
+ "_key": "!folders!ZOD35Q2nl9A2wq1f"
+}

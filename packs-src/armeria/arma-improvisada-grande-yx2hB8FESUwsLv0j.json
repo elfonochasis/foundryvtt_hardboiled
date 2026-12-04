@@ -1,0 +1,50 @@
+{
+ "_id": "yx2hB8FESUwsLv0j",
+ "name": "Arma improvisada grande",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-garrote.svg",
+ "system": {
+  "tipo": "cuerpoDos",
+  "danio": "1d10+5",
+  "bocajarro": 0,
+  "alcance": 0,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 101,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "",
+  "peso": 0,
+  "anio": "",
+  "notas": "Una pata de mesa, una tubería metálica, una silla, una cadena gruesa.",
+  "descripcion": "<p>Una pata de mesa, una tubería metálica, una silla, una cadena gruesa.</p>"
+ },
+ "folder": "XDTnrs5Ie3CzxtXR",
+ "sort": 23,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!yx2hB8FESUwsLv0j"
+}

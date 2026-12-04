@@ -1,0 +1,27 @@
+{
+ "_id": "qtP5t5H4DNYfaCmQ",
+ "name": "Sombrero (mujer)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/ropa-sombrero-mujer.svg",
+ "system": {
+  "categoria": "ropa",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "3",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "59S01neSGHydgH0X",
+ "sort": 27,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!qtP5t5H4DNYfaCmQ"
+}

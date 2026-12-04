@@ -1,0 +1,50 @@
+{
+ "_id": "KDOVJp16yCkRwhF0",
+ "name": "Lewis Mk I",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10",
+  "bocajarro": 3,
+  "alcance": 800,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 47,
+   "max": 47,
+   "texto": "47 o 96"
+  },
+  "cdf": {
+   "corta": 2,
+   "media": 20,
+   "vaciar": 40
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "2900",
+  "peso": 13.0,
+  "anio": "1911",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 133,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!KDOVJp16yCkRwhF0"
+}

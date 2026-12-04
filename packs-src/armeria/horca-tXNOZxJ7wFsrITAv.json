@@ -1,0 +1,50 @@
+{
+ "_id": "tXNOZxJ7wFsrITAv",
+ "name": "Horca",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-horca.svg",
+ "system": {
+  "tipo": "cuerpoDos",
+  "danio": "3d10",
+  "bocajarro": 0,
+  "alcance": 0,
+  "alcanceCuerpo": 2,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 101,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "2",
+  "peso": 2.0,
+  "anio": "",
+  "notas": "Puede atacar a enemigos que están a 2 metros.",
+  "descripcion": "<p>Puede atacar a enemigos que están a 2 metros.</p>"
+ },
+ "folder": "XDTnrs5Ie3CzxtXR",
+ "sort": 26,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!tXNOZxJ7wFsrITAv"
+}

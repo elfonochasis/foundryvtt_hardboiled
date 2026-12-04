@@ -1,0 +1,27 @@
+{
+ "_id": "EZTTcmcI18nRCWrY",
+ "name": "Dispositivo de escucha telefónica",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-escucha.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 2.0,
+  "coste": "25",
+  "notas": "Transmite las conversaciones del teléfono intervenido hasta 500 m.",
+  "descripcion": "<p>Transmite las conversaciones del teléfono intervenido hasta 500 m.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 33,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!EZTTcmcI18nRCWrY"
+}

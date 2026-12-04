@@ -1,0 +1,32 @@
+{
+ "_id": "UFi6LKknYkyPdlT6",
+ "name": "Líder Innato",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-lider.svg",
+ "system": {
+  "habilidades": [
+   "liderazgo",
+   "negociar"
+  ],
+  "resiste": [
+   "liderazgo",
+   "negociar"
+  ],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Negociar.</em></p><p>El personaje tiene un magnetismo personal muy fuerte y la gente que le intenta convencer de algo tiene problemas para superar ese magnetismo y/u ofenderle, pues quieren caerle en gracia. Permite usar Liderazgo y/o Negociar en lugar de Carisma para resistir intentos de ser convencido por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!UFi6LKknYkyPdlT6"
+}

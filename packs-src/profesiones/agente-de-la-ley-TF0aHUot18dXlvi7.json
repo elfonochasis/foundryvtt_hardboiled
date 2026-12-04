@@ -1,0 +1,57 @@
+{
+ "_id": "TF0aHUot18dXlvi7",
+ "name": "Agente de la ley",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-agente.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "secundaria",
+   "primerosAuxilios": "",
+   "ocultar": "secundaria",
+   "negociar": "secundaria",
+   "disparar": "principal",
+   "juego": "secundaria",
+   "liderazgo": "principal",
+   "supervivencia": "",
+   "vigilancia": "principal",
+   "humanidades": "",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "secundaria",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "",
+   "preparacion": "secundaria",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "secundaria",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Antropología Forense, Balística, Burocracia, Callejeo, Consuelo, Contabilidad Forense, Detección de Mentiras, Entomología Forense, Espionaje, Huellas Dactilares, Interrogatorio, Intimidación, Investigar, Líder Innato, Negociación, Jerga Policial, Recogida de Pruebas, Robar Coches, Tozudo, Vigilancia Electrónica",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "2d10*500",
+  "posesiones": "2d10*2000",
+  "sueldo": "2000",
+  "descripcion": "<p>Entenderemos dentro de esta categoría a todo profesional empleado por alguna agencia policial o de seguridad estatal de alto nivel, como el FBI o cualquier institución similar estadounidense o de otro país, incluyendo a los agentes que trabajan para el Departamento de Justicia o del Tesoro y el ministerio fiscal o fiscales generales en EE.UU. Los miembros de estas organizaciones están sometidos a unos estándares de admisión algo más elevados. Por este motivo hemos querido desgajar la función policial en tres clases de personaje diferentes: esta misma de agente de la ley, la propia de policía (que podrán encontrar más adelante) y la de sheriff.</p><p>Uno de los más renombrados personajes que podríamos situar en esta categoría, de entre los cientos relevantes que nos proporciona la historia, vendría a ser Elliot Ness, agente del Tesoro, afamado por sus esfuerzos para detener a Al Capone al frente de un equipo especial conocido como Los Intocables. Pero ha habido incontables ejemplos literarios que podrían ser, de igual modo, magníficos ejemplos tanto en los Estados Unidos como en otros países.</p><p>Se nos viene a la memoria el tozudo investigador del MGB (Departamento de Seguridad del Estado) Leo Demidov, ideado por Tom Rob Smith, y que ha protagonizado una novela tan interesante como El Niño 44, dando lugar incluso a una película del mismo nombre. Sin abandonar el país, si bien más actual, tenemos a Arkady Renko, investigador principal de homicidios de la Militsiya del MVD (Ministerio del Interior) en Moscú, personaje del autor estadounidense Martin Cruz Smith.</p><p>Y qué decir de la agente del FBI Clarice Starling, protagonista de las oscuras pero apasionantes novelas de Thomas Harris, El Silencio de los Corderos y Hannibal. También, como agente especial del FBI, contamos con Aloysius X. L. Pendergast, de Douglas Preston y Lincoln Child, con más de una docena de novelas muy interesantes, aunque con un componente preternatural que no podemos obviar.</p><p>Ngaio Marsh escribiría más de treinta obras entre 1934 y 1982 protagonizadas por Roderick “Rory” Alleyn, superintendente del Departamento de Investigación Criminal de Scotland Yard. O nuestro querido Adam Dalgliesh, comandante de la Brigada Especial de Homicidios de la Policía Metropolitana también en Scotland Yard, el más interesante y agudo personaje de P.D. James, otra de las grandes damas de la novela policíaca.</p><p>Y aún hay muchos más, como el irreverente Antoine San-Antonio, comisario de los servicios secretos franceses, creación de Frédéric Dard, con docenas de obras publicadas, que se ha convertido en un personaje muy popular en su país.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!TF0aHUot18dXlvi7"
+}

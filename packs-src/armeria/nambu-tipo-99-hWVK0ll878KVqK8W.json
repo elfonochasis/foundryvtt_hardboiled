@@ -1,0 +1,50 @@
+{
+ "_id": "hWVK0ll878KVqK8W",
+ "name": "Nambu Tipo 99",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+3",
+  "bocajarro": 3,
+  "alcance": 400,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 30,
+   "max": 30,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 15,
+   "vaciar": 30
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "2000",
+  "peso": 10.4,
+  "anio": "1939",
+  "notas": "",
+  "descripcion": "<p>La Tipo 96, una mejora sobre la anterior Tipo 11, fue introducida en combate en 1936 y rápidamente demostró ser un arma versátil al proveer fuego de apoyo para facilitar el avance de la infantería. Tanto la Tipo 11 como la Tipo 96 empleaban la misma munición que el fusil Tipo 38 (6,5 x 50 Arisaka). Este sistema tenía la ventaja de que cualquier miembro del escuadrón podía suministrar munición para la ametralladora ligera; pero como el Ejército Imperial Japonés estaba reemplazando al fusil Tipo 38 con el Tipo 99, que empleaba munición 7,70 x 58 Arisaka, era necesario desarrollar una nueva versión de la ametralladora ligera Tipo 96 que también fuera capaz de emplear cartuchos de este calibre.</p><p>Vickers Mk. I La Vickers es una ametralladora de calibre 7,70 mm enfriada por agua y producida por la compañía Vickers, fabricada originalmente para el Ejército Británico a comienzos del siglo XX. Estuvo en servicio desde antes de la Primera Guerra Mundial hasta la década de 1960. Se usaron algunas versiones enfriadas por aire en aviones de caza de los aliados durante la Primera Guerra Mundial.</p><p>AMETRALLADORAS - CDF /12 /24 /200 Alcanc Modelo         Daño                     CdF       Munición         Coste      Peso              Año e</p>"
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 139,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!hWVK0ll878KVqK8W"
+}

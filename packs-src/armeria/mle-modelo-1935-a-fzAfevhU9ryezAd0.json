@@ -1,0 +1,50 @@
+{
+ "_id": "fzAfevhU9ryezAd0",
+ "name": "Mle Modelo 1935 A",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+4",
+  "bocajarro": 8,
+  "alcance": 80,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "380",
+  "peso": 0.9,
+  "anio": "1935",
+  "notas": "",
+  "descripcion": "<p>La conocida oficialmente como Pistolet Automatique modèle 1935A (pistola automática Modelo 1935a) o Modèle MLE 1935 A, es una arma semiautomática calibrada para el cartucho 7,65 mm Longue. Fue desarrollada por el suizo Charles Petter, ingeniero de la empresa francesa Société Alsacienne de Constructions Mécaniques (SACM) y utilizada por el Ejército Francés en varias guerras. La producción inicial comenzó en 1937, llegando a las tropas durante 1939, con un total de unas 10.700 pistolas construidas antes de la ocupación de la fábrica SACM en el verano de 1940 por las tropas nazis. Los alemanes continuaron la producción de la 1935A, ahora designada como Pistole 625, con cerca de 23.850 pistolas manufacturadas. Tras el fin de la ocupación alemana de Francia en 1944, SACM reanudó la producción de la 1935A para el Ejército Francés.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 73,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!fzAfevhU9ryezAd0"
+}

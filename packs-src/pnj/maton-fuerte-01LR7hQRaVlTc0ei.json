@@ -1,0 +1,168 @@
+{
+ "_id": "01LR7hQRaVlTc0ei",
+ "name": "Matón Fuerte",
+ "type": "pnj",
+ "img": "systems/hardboiled/icons/actor-pnj.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 86
+   },
+   "destreza": {
+    "value": 55
+   },
+   "perspicacia": {
+    "value": 39
+   },
+   "carisma": {
+    "value": 52
+   },
+   "suerte": {
+    "value": 18
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 23,
+    "tipo": ""
+   },
+   "pelear": {
+    "value": 80,
+    "tipo": ""
+   },
+   "primerosAuxilios": {
+    "value": 0,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 50,
+    "tipo": ""
+   },
+   "negociar": {
+    "value": 25,
+    "tipo": ""
+   },
+   "disparar": {
+    "value": 45,
+    "tipo": ""
+   },
+   "juego": {
+    "value": 36,
+    "tipo": ""
+   },
+   "liderazgo": {
+    "value": 59,
+    "tipo": ""
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 50,
+    "tipo": ""
+   },
+   "humanidades": {
+    "value": 0,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 20,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 40,
+    "tipo": ""
+   },
+   "hurtar": {
+    "value": 52,
+    "tipo": ""
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 55,
+    "tipo": ""
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 0,
+    "tipo": ""
+   },
+   "infiltracion": {
+    "value": 40,
+    "tipo": ""
+   },
+   "cienciaNatural": {
+    "value": 0,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 42,
+    "tipo": ""
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "<p>Matón fuerte del manual: pocas luces y puños como mazas.</p>",
+  "tipo": "secundario",
+  "profesionNombre": "",
+  "nivel": 0,
+  "pv": {
+   "value": 70,
+   "max": 70
+  },
+  "equipoTexto": ""
+ },
+ "items": [],
+ "effects": [],
+ "folder": "AjSGfe4BfoVZXfex",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Matón Fuerte",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-pnj.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": false
+  }
+ },
+ "_key": "!actors!01LR7hQRaVlTc0ei"
+}

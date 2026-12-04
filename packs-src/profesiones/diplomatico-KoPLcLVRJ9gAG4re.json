@@ -1,0 +1,57 @@
+{
+ "_id": "KoPLcLVRJ9gAG4re",
+ "name": "Diplomático",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-diplomatico.svg",
+ "system": {
+  "requisito": "Perspicacia 50",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "",
+   "pelear": "secundaria",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "",
+   "negociar": "principal",
+   "disparar": "secundaria",
+   "juego": "secundaria",
+   "liderazgo": "principal",
+   "supervivencia": "secundaria",
+   "vigilancia": "",
+   "humanidades": "secundaria",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "secundaria",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "secundaria",
+   "preparacion": "secundaria",
+   "infiltracion": "",
+   "cienciaNatural": "",
+   "persuasion": "principal"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Análisis de Datos, Análisis de Documentos, Análisis de Textos, Antropología, Arqueología, Burocracia, Contabilidad Forense, Criptografía, Derecho, Detección de Mentiras, Espionaje, Flirtear, Fotografía, Historia, Historia del Arte, Idiomas, Imitar, Interrogatorio, Intimidación, Lengua de Plata, Líder Innato, Negociación, Negociador Innato, Trivialidades",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "2d10*1000",
+  "posesiones": "2d10*4000",
+  "sueldo": "5000",
+  "descripcion": "<p>Los diplomáticos son funcionarios de alto nivel que desempeñan importantes funciones como representantes de sus naciones y gobiernos al frente de sus respectivas legaciones. Bien puede tratarse de un embajador plenipotenciario, un cónsul o un encargado de negocios. Estos individuos, generalmente bien formados y con un bagaje cultural considerable, pueden verse envueltos en muchos embrollos, incluyendo intrigas palaciegas, conspiraciones y espionaje de alto nivel. Esto es debido a que suelen estar destacados en los más peligrosos destinos a lo largo y ancho del mundo.</p><p>No es estrictamente hablando un personaje literario, pero sin duda, la vida de Joseph P. Kennedy tiene todos los ingredientes necesarios para convertirse en un relato extraordinario. Y entre sus muchos logros y actividades, se cuenta su período como embajador en el Reino Unido de 1938 a 1940, unos años convulsos y decisivos. Un personaje con claroscuros, contradictorio a veces, pero apasionante y apasionado siempre. Hay otros personajes de ficción en este campo que pueden resultar útiles, como el señor Dryden en Lawrence de Arabia, la película. También el cónsul británico retirado protagonista de la novela de Malcolm Lowry Bajo el Volcán; o el personaje del embajador “Lucky” Lou Sears en la novela El Americano Feo de Eugene Burdick y William Lederer. Asimismo el diplomático Stanfford Nye en el relato de Agatha Christie Pasajero a Frankfurt. La siguiente novela que nos podría resultar de inspiración es Un Buen Hombre en África (William Boyd), que fue adaptada a la gran pantalla y cuyo protagonista fue interpretado por Sean Connery.</p>"
+ },
+ "folder": null,
+ "sort": 11,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!KoPLcLVRJ9gAG4re"
+}

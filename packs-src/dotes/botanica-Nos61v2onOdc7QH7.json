@@ -1,0 +1,29 @@
+{
+ "_id": "Nos61v2onOdc7QH7",
+ "name": "Botánica",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-botanica.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural",
+   "supervivencia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural y Supervivencia.</em></p><p>El personaje con esta Dote ha estudiado en profundidad las características, propiedades y relaciones de los vegetales, lo que le permite:</p><ul><li>Identificar el entorno en el que probablemente crecería una planta.</li><li>Identificar plantas que podrían ser tóxicas, carnívoras o peligrosas de alguna otra forma, y en general averiguar cuáles son las propiedades de una planta (para lo que necesitará tiempo ya acceso a equipo científico).</li><li>Detectar síntomas de venenos de origen vegetal.</li><li>Detectar si una persona ha muerto envenenada.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Nos61v2onOdc7QH7"
+}

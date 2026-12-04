@@ -1,0 +1,28 @@
+{
+ "_id": "cNo8ZZ105OqWMS0u",
+ "name": "Criptografía",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-criptografia.svg",
+ "system": {
+  "habilidades": [
+   "conocimientoAcademico"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Conocimiento Académico.</em></p><p>El personaje con esta Dote Investigativa es experto en crear y descifrar códigos, desde los sencillos códigos de cifras de los viejos espías a los más complejos algoritmos, siempre que tenga tiempo y acceso a ordenadores a medida que la tecnología y la complejidad de los códigos avanzan.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!cNo8ZZ105OqWMS0u"
+}

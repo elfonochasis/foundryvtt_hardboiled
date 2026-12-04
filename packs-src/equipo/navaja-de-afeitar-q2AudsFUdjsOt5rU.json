@@ -1,0 +1,27 @@
+{
+ "_id": "q2AudsFUdjsOt5rU",
+ "name": "Navaja de afeitar",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-navaja-afeitar.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.1,
+  "coste": "1,5",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 53,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!q2AudsFUdjsOt5rU"
+}

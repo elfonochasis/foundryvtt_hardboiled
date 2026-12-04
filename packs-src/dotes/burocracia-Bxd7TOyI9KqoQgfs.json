@@ -1,0 +1,28 @@
+{
+ "_id": "Bxd7TOyI9KqoQgfs",
+ "name": "Burocracia",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-burocracia.svg",
+ "system": {
+  "habilidades": [
+   "persuasion"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Persuasión.</em></p><p>El personaje es capaz de manipular el sistema para conseguir lo que quiera. Sabe cómo hacerlo de manera diligente y sin apenas despeinarse, pudiendo entre otros:</p><ul><li>Convencer a oficiales de que le proporcionen información sensible.</li><li>Obtener credenciales con falsos pretextos.</li><li>Encontrar a la persona que de verdad sabe lo que está pasando dentro de una organización.</li><li>En qué momento usar un soborno y la cantidad indicada de dinero a emplear para ello.</li><li>Encontrar oficinas y archivos.</li><li>Pedir prestado equipamiento o suministros.</li></ul><p>Burocracia no es una Habilidad multiusos para obtener información. Los burócratas desean mantener la apariencia de que están ocupados y agobiados, aunque no lo estén en realidad. La mayoría obtienen un profundo y secreto placer en desviar las preguntas a otro lugar, o por lo menos eso parece en las novelas de género negro. Cuando los jugadores intentan usar Burocracia para obtener información que sería más fácilmente accesible con otras Dotes o Habilidades, sus contactos les aconsejarán sarcásticamente que hagan su jodido trabajo de documentación.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Bxd7TOyI9KqoQgfs"
+}

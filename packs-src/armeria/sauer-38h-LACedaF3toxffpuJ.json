@@ -1,0 +1,50 @@
+{
+ "_id": "LACedaF3toxffpuJ",
+ "name": "Sauer 38H",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+5",
+  "bocajarro": 8,
+  "alcance": 80,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "400",
+  "peso": 0.7,
+  "anio": "1938",
+  "notas": "",
+  "descripcion": "<p>La Sauer 38H es una pequeña pistola semiautomática fabricada en Alemania desde 1938 hasta el final de la Segunda Guerra Mundial por J. P. Sauer &amp; Sohn, que en aquel entonces tenía su sede en Suhl. La “H” del número del modelo indica que la pistola empleaba un martillo interno. El arma usaba el cartucho de 7,65 mm y disponía de un cargador para ocho proyectiles. La mayoría de estas pistolas fueron destinadas a diversas agencias policiales alemanas.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 83,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!LACedaF3toxffpuJ"
+}

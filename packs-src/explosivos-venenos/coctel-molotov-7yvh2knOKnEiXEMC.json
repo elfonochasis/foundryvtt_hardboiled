@@ -1,0 +1,33 @@
+{
+ "_id": "7yvh2knOKnEiXEMC",
+ "name": "Cóctel molotov",
+ "type": "explosivo",
+ "img": "systems/hardboiled/icons/explosivo-molotov.svg",
+ "system": {
+  "radioPrincipal": 1,
+  "suerteMod": 20,
+  "danioPrincipal": "1d10",
+  "radioSecundario": 0,
+  "danioSecundario": "",
+  "suerteSecundario": false,
+  "arrojadizo": true,
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0.2,
+  "notas": "Control de Suerte +20% o 3d10; 1d10 si se supera.",
+  "descripcion": "<p>Control de Suerte +20% o 3d10; 1d10 si se supera.</p><p>Arrojar un explosivo es arrojar un objeto que hace parábola: alcance (Vigor + Destreza) ÷ 10 metros. Este tipo de armamento es muy difícil de conseguir y manipular.</p>"
+ },
+ "folder": "nubHj5vbhlBD3Ve3",
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!7yvh2knOKnEiXEMC"
+}

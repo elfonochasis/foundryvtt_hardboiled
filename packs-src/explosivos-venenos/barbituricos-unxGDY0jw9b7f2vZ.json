@@ -1,0 +1,30 @@
+{
+ "_id": "unxGDY0jw9b7f2vZ",
+ "name": "Barbitúricos",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-pastillas.svg",
+ "system": {
+  "modVigor": -10,
+  "efectoSupera": "−10% a la acción.",
+  "danioSupera": "",
+  "efectoFalla": "Control de Suerte a +20% para evitar caer dormido 1d10 horas. −20% a la acción por somnolencia si se supera.",
+  "danioFalla": "",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor (-10%).</p><p><strong>Si lo supera:</strong> −10% a la acción.</p><p><strong>Si falla:</strong> Control de Suerte a +20% para evitar caer dormido 1d10 horas. −20% a la acción por somnolencia si se supera.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 2,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!unxGDY0jw9b7f2vZ"
+}

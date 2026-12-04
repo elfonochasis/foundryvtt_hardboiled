@@ -1,0 +1,30 @@
+{
+ "_id": "5xzc6QbIdKqq0str",
+ "name": "Espionaje",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-espionaje.svg",
+ "system": {
+  "habilidades": [
+   "infiltracion",
+   "persuasion",
+   "presencia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Infiltración, Persuasión y Presencia.</em></p><p>El personaje que posea esta Dote sabe cómo utilizar las técnicas convencionales de los espías y cómo hablar con ellos si tiene que mantener un encuentro. Gracias a ese conocimiento puede:</p><ul><li>Preparar y revisar un correo secreto.</li><li>Detectar o realizar un intercambio en persona o coche.</li><li>Determinar qué agencia ha entrenado a un operativo examinando su trabajo, su modo de supervivencia, etc.</li><li>Identificar buenos lugares para pasarse contraseñas, para hacer cacheos, etc.</li><li>Recordar episodios famosos o relevantes de espionaje, operaciones encubiertas, etc.</li><li>Reunir rumores del mundo de las operaciones encubiertas.</li><li>Contactar con operativos sin asustarlos.</li><li>Transmitir información o amenazas de forma implícita sin poner sobre aviso a fisgones.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!5xzc6QbIdKqq0str"
+}

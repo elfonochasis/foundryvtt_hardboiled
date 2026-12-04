@@ -1,0 +1,57 @@
+{
+ "_id": "UQFdf1wuJFUwWeEY",
+ "name": "Joven",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-joven.svg",
+ "system": {
+  "requisito": "",
+  "edad": "joven",
+  "habilidades": {
+   "conducir": "",
+   "pelear": "secundaria",
+   "primerosAuxilios": "",
+   "ocultar": "secundaria",
+   "negociar": "",
+   "disparar": "",
+   "juego": "secundaria",
+   "liderazgo": "",
+   "supervivencia": "secundaria",
+   "vigilancia": "",
+   "humanidades": "principal",
+   "explosivos": "",
+   "disfraz": "secundaria",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "secundaria",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "",
+   "preparacion": "",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "principal",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Análisis de Textos, Biología, Botánica, Consuelo, Detección de Mentiras, Geología, Historia, Historia del Arte, Historia Oral, Idiomas, Imitar, Interrogatorio, Investigar, Lengua de Plata, Negociador Innato, Química, Recogida de Pruebas, Tozudo, Trivialidades",
+  "dotesFijas": "",
+  "numDotes": 4,
+  "ahorros": "0",
+  "posesiones": "0",
+  "sueldo": "0",
+  "descripcion": "<p>Profesión para personajes juveniles (13 a 17 años, regla opcional). Atributos con la tabla para jóvenes; Suerte: D100 ÷ 2 + 15.</p>"
+ },
+ "folder": null,
+ "sort": 90,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!UQFdf1wuJFUwWeEY"
+}

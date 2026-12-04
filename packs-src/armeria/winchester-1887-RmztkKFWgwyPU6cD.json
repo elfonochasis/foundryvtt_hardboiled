@@ -1,0 +1,50 @@
+{
+ "_id": "RmztkKFWgwyPU6cD",
+ "name": "Winchester 1887",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-escopeta.svg",
+ "system": {
+  "tipo": "escopeta",
+  "danio": "4d10",
+  "bocajarro": 10,
+  "alcance": 20,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 7,
+   "max": 7,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 10,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "160",
+  "peso": 3.8,
+  "anio": "1887",
+  "notas": "El daño disminuye en 1d10 cada 10 metros de alcance",
+  "descripcion": "<p>La Modelo 1887 fue la primera escopeta de repetición exitosa. Su diseño con acción de palanca fue elegido por la Winchester Repeating Arms Company, reconocida entonces por fabricar armas de palanca como el fusil Winchester Modelo 1873. John Moses Browning sugirió que la acción de bombeo sería mucho más apropiada para una escopeta de repetición, pero la Winchester fabricaba armas de palanca y creyó que su nueva escopeta también debía ser de palanca para ser fácilmente identificable con su marca. Sin embargo, más tarde introdujeron al mercado una escopeta de corredera diseñada por Browning con la denominación Winchester Modelo 1893 (una primera versión de la Modelo 1897) tras la introducción de la pólvora sin humo.</p>"
+ },
+ "folder": "12QUeIiruQ8VVCnO",
+ "sort": 145,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!RmztkKFWgwyPU6cD"
+}

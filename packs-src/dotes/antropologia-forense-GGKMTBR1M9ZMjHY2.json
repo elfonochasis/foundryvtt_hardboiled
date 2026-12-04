@@ -1,0 +1,28 @@
+{
+ "_id": "GGKMTBR1M9ZMjHY2",
+ "name": "Antropología Forense",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-forense.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural.</em></p><p>El personaje con esta Dote es capaz de realizar autopsias de individuos fallecidos para determinar la causa de su muerte. En el caso de muertes en circunstancias poco claras, un examen forense puede identificar:</p><ul><li>La naturaleza del arma o armas utilizadas.</li><li>La presencia de venenos u otras sustancias extrañas en el flujo sanguíneo.</li><li>El contenido de la última comida de la víctima.</li></ul><p>En muchos casos, el uso de esta Dote (a veces en conjunción con otras) permitirá reconstruir la secuencia de eventos que llevaron a la muerte de una víctima a partir del conjunto de heridas encontradas en el cuerpo.</p><p>También permite realizar análisis de ADN a partir de muestras encontradas en las escenas del crimen y compararlas con las proporcionadas por los sospechosos.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!GGKMTBR1M9ZMjHY2"
+}

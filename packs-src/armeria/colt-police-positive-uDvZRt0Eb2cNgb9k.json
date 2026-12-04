@@ -1,0 +1,50 @@
+{
+ "_id": "uDvZRt0Eb2cNgb9k",
+ "name": "Colt Police Positive",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+3",
+  "bocajarro": 5,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "500",
+  "peso": 1.0,
+  "anio": "1907",
+  "notas": "",
+  "descripcion": "<p>Al destacar por su marco pequeño y compacto, este revólver de doble acción con un cilindro de seis cartuchos, bien en calibre .32 o .38, fue diseñado e introducido en 1907 por Colt principalmente para su venta a fuerzas del orden locales, estatales y federales.</p><p>El arma gozó de gran popularidad y fue empleada por numerosos cuerpos de policía. Quizás el más notorio usuario no fue otro que el infame Al Capone, que siempre llevaba consigo un Police Positive con acabado de níquel de calibre .38 con empuñaduras de madera de nogal y un cañón de 4 pulgadas.</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 30,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!uDvZRt0Eb2cNgb9k"
+}

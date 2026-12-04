@@ -1,0 +1,32 @@
+{
+ "_id": "KnSANEimHpbDvkPx",
+ "name": "Lengua de Plata",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-lengua-plata.svg",
+ "system": {
+  "habilidades": [
+   "persuasion",
+   "presencia"
+  ],
+  "resiste": [
+   "persuasion",
+   "presencia"
+  ],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje es capaz de usar su labia y aprovecharse de su magnetismo personal para salir de muchas situaciones. Permite usar Persuasión y/o Presencia en lugar de Carisma para resistir a intentos de ser convencido por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!KnSANEimHpbDvkPx"
+}

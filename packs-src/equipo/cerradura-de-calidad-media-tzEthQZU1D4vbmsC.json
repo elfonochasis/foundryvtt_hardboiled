@@ -1,0 +1,27 @@
+{
+ "_id": "tzEthQZU1D4vbmsC",
+ "name": "Cerradura de calidad media",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-cerradura.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 3.0,
+  "coste": "12",
+  "notas": "Impone −10% a Infiltración (si no se tiene la Dote Cerrajería).",
+  "descripcion": "<p>Impone −10% a Infiltración (si no se tiene la Dote Cerrajería).</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 16,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!tzEthQZU1D4vbmsC"
+}

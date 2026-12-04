@@ -1,0 +1,168 @@
+{
+ "_id": "d5K5xyIWRSjzaGBP",
+ "name": "Matón ágil",
+ "type": "pnj",
+ "img": "systems/hardboiled/icons/actor-pnj.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 56
+   },
+   "destreza": {
+    "value": 85
+   },
+   "perspicacia": {
+    "value": 56
+   },
+   "carisma": {
+    "value": 59
+   },
+   "suerte": {
+    "value": 22
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 50,
+    "tipo": ""
+   },
+   "pelear": {
+    "value": 66,
+    "tipo": ""
+   },
+   "primerosAuxilios": {
+    "value": 0,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 65,
+    "tipo": ""
+   },
+   "negociar": {
+    "value": 42,
+    "tipo": ""
+   },
+   "disparar": {
+    "value": 60,
+    "tipo": ""
+   },
+   "juego": {
+    "value": 40,
+    "tipo": ""
+   },
+   "liderazgo": {
+    "value": 48,
+    "tipo": ""
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 56,
+    "tipo": ""
+   },
+   "humanidades": {
+    "value": 0,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 30,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 50,
+    "tipo": ""
+   },
+   "hurtar": {
+    "value": 66,
+    "tipo": ""
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 53,
+    "tipo": ""
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 0,
+    "tipo": ""
+   },
+   "infiltracion": {
+    "value": 64,
+    "tipo": ""
+   },
+   "cienciaNatural": {
+    "value": 0,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 57,
+    "tipo": ""
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "<p>Matón ágil del manual: rápido, escurridizo y con buena puntería.</p>",
+  "tipo": "secundario",
+  "profesionNombre": "",
+  "nivel": 0,
+  "pv": {
+   "value": 55,
+   "max": 55
+  },
+  "equipoTexto": ""
+ },
+ "items": [],
+ "effects": [],
+ "folder": "AjSGfe4BfoVZXfex",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Matón ágil",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-pnj.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": false
+  }
+ },
+ "_key": "!actors!d5K5xyIWRSjzaGBP"
+}

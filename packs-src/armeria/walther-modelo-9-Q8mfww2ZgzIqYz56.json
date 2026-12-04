@@ -1,0 +1,50 @@
+{
+ "_id": "Q8mfww2ZgzIqYz56",
+ "name": "Walther Modelo 9",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+3",
+  "bocajarro": 8,
+  "alcance": 80,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 10,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "325",
+  "peso": 0.6,
+  "anio": "1921",
+  "notas": "+10% Ocultar",
+  "descripcion": "<p>Se trata de una pistola compacta alemana basada en el Modelo 8, aunque, a diferencia de su hermana mayor, emplea también calibre el 6,35 mm en un cargador de 6 balas. Esta pistola fue fabricada desde 1921 hasta 1945.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 89,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Q8mfww2ZgzIqYz56"
+}

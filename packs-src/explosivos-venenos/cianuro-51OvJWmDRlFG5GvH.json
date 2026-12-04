@@ -1,0 +1,30 @@
+{
+ "_id": "51OvJWmDRlFG5GvH",
+ "name": "Cianuro",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-cianuro.svg",
+ "system": {
+  "modVigor": -30,
+  "efectoSupera": "Sin efectos.",
+  "danioSupera": "",
+  "efectoFalla": "3d10 por dosis consumida.",
+  "danioFalla": "3d10",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor (-30%).</p><p><strong>Si lo supera:</strong> Sin efectos.</p><p><strong>Si falla:</strong> 3d10 por dosis consumida.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 4,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!51OvJWmDRlFG5GvH"
+}

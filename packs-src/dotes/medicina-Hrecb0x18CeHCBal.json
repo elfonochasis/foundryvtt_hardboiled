@@ -1,0 +1,28 @@
+{
+ "_id": "Hrecb0x18CeHCBal",
+ "name": "Medicina",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-medicina.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural"
+  ],
+  "resiste": [],
+  "accion": "medicina",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural.</em></p><p>Aquellos que tengan esta Dote han recibido formación médica (sin que necesariamente implique haber acabado medicina, pues también pueden tenerla estudiantes o incluso personas que han recibido formación como médico de combate) y gracias a ella están capacitados para llevar a cabo exámenes médicos y realizar diagnósticos en base a sus hallazgos, pudiendo:</p><ul><li>Diagnosticar las posibles causas de una enfermedad o herida (lo que puede requerir acceso a un laboratorio).</li><li>Identificar la gravedad y causa de la lesión de una persona inconsciente.</li><li>Detectar cuándo una persona está sufriendo de una condición debilitante como la adicción a las drogas, el embarazo o la malnutrición.</li><li>Determinar el estado de salud general de una persona.</li><li>Identificar anomalías médicas.</li><li>Siempre que tenga éxito en un control de Ciencia Natural puede curar 2d10+5 heridas. Se puede hacer una tirada al día. Esto supone que tiene acceso como mínimo a un botiquín médico de algún tipo. Si no es el caso solo puede curar 1d10+5 PV.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Hrecb0x18CeHCBal"
+}

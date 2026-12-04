@@ -1,0 +1,27 @@
+{
+ "_id": "dnkrCFlJxyrGCMP6",
+ "name": "Equipo de escalada moderno (1975)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-escalada.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 20.0,
+  "coste": "60",
+  "notas": "Arnés, ascendedor, 100 m de cuerda, garfio… +30% a Vigor para escalar.",
+  "descripcion": "<p>Arnés, ascendedor, 100 m de cuerda, garfio… +30% a Vigor para escalar.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 36,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!dnkrCFlJxyrGCMP6"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "yA699lyiZA6hDso9",
+ "name": "Bombonas de oxígeno",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-oxigeno.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 8.0,
+  "coste": "15",
+  "notas": "Tienen oxígeno para 1 hora.",
+  "descripcion": "<p>Tienen oxígeno para 1 hora.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 5,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!yA699lyiZA6hDso9"
+}

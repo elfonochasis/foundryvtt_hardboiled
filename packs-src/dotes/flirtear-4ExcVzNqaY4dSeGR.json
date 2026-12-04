@@ -1,0 +1,28 @@
+{
+ "_id": "4ExcVzNqaY4dSeGR",
+ "name": "Flirtear",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-flirtear.svg",
+ "system": {
+  "habilidades": [
+   "presencia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Presencia.</em></p><p>El personaje con esta Dote, incluso si no tiene una elevada Presencia o Carisma, es considerablemente capaz a la hora de conseguir que las personas le encuentren sexualmente atractivo, y lo que es más, puede lograr con facilidad que cooperen con él. Un uso adecuado permite conseguir:</p><ul><li>Que le revelen información.</li><li>Que le ayuden en pequeñas cosas.</li><li>Que el objetivo del flirteo acceda a tener una cita con el personaje.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!4ExcVzNqaY4dSeGR"
+}

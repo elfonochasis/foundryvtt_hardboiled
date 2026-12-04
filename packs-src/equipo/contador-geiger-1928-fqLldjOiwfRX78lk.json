@@ -1,0 +1,27 @@
+{
+ "_id": "fqLldjOiwfRX78lk",
+ "name": "Contador Geiger (1928)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-geiger.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 1.2,
+  "coste": "100",
+  "notas": "Mide la radioactividad en un cono de 2 metros y 90 grados.",
+  "descripcion": "<p>Mide la radioactividad en un cono de 2 metros y 90 grados.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 19,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!fqLldjOiwfRX78lk"
+}

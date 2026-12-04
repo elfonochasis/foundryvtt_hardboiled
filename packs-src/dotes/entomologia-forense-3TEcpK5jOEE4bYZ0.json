@@ -1,0 +1,29 @@
+{
+ "_id": "3TEcpK5jOEE4bYZ0",
+ "name": "Entomología Forense",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-entomologia.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural",
+   "percepcion"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural y Percepción.</em></p><p>El personaje posee conocimiento especializado sobre la relación existente entre los cadáveres y las legiones de insectos que se alimentan de ellos. Estudiando lo huevos y larvas de un cadáver en descomposición puede:</p><ul><li>Determinar la hora aproximada de la muerte.</li><li>Identificar la escena del crimen en caso de que el cuerpo haya sido desplazado.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!3TEcpK5jOEE4bYZ0"
+}

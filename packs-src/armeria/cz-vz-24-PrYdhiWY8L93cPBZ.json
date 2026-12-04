@@ -1,0 +1,50 @@
+{
+ "_id": "PrYdhiWY8L93cPBZ",
+ "name": "ČZ vz. 24",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+5",
+  "bocajarro": 8,
+  "alcance": 50,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "550",
+  "peso": 0.8,
+  "anio": "1924",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 53,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!PrYdhiWY8L93cPBZ"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "SU9rUHfl18GfNpGJ",
+ "name": "Cámara fotográfica de placas",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-camara.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 6.0,
+  "coste": "100",
+  "notas": "1 imagen por placa. Cada placa y sus productos químicos cuestan 1 $.",
+  "descripcion": "<p>1 imagen por placa. Cada placa y sus productos químicos cuestan 1 $.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 25,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!SU9rUHfl18GfNpGJ"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "QQlPZ06Awr8HQ3p7",
+ "name": "Soplete",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-soplete.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 1.5,
+  "coste": "10",
+  "notas": "Botes de gas de 4 horas a 20 $ cada uno.",
+  "descripcion": "<p>Botes de gas de 4 horas a 20 $ cada uno.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 63,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!QQlPZ06Awr8HQ3p7"
+}

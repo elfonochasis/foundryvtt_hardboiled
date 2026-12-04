@@ -1,0 +1,29 @@
+{
+ "_id": "ybzMWuhbGhT42KiZ",
+ "name": "Alta Sociedad",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-alta-sociedad.svg",
+ "system": {
+  "habilidades": [
+   "liderazgo",
+   "presencia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Presencia.</em></p><p>Aquellos investigadores que tengan esta Dote saben cómo codearse con los ricos y famosos, y cómo charlar con ellos sin levantar sospechas. Los yates y restaurantes de postín parecen ser el hábitat natural del personaje. Al usar esta Dote con Presencia o con Liderazgo se puede:</p><ul><li>Vestir apropiadamente para cualquier ocasión.</li><li>Pasar más allá del cordón en clubes y fiestas exclusivas, o burlar al conserje de un hotel de cuatro estrellas.</li><li>Dejar caer nombres de marcas, hacer alusiones a tendencias actuales y, en general, lograr integrarse culturalmente con todo tipo de ricos de moda.</li><li>Identificar los mejores vinos, licores, comidas, joyas y otros bienes de lujo.</li><li>Conseguir que nos presenten a alguna celebridad, político o financiero (que esté o vaya a estar presente en la fiesta o reunión en la que se encuentre el personaje).</li><li>Recordar cotilleos específicos o relevantes sobre los nuevos gustos, estilo de vida o comportamientos sórdidos de una persona rica o famosa.</li><li>Saber dónde y cuándo van a tener lugar las mejores fiestas, los estrenos culturales más importantes y otros acontecimientos de gala de una ciudad.</li><li>Conseguir drogas o encontrar el lado sórdido (si lo tiene) de los actos de la alta sociedad, clubes nocturnos de moda, etc.</li><li>Interactuar con los ricos y famosos, y ser aceptado como un igual.</li></ul><p>Tendremos que tener en cuenta que esto no implica necesariamente que disfrutemos de fama o fortuna, sino que sabemos codearnos entre quienes la disfrutan. El Director puede, si lo desea, permitir a un investigador utilizar conexiones familiares o el fondo de dinero no declarado de una empresa para justificar que sepa moverse en este mundo, aunque se pueden encontrar muchos motivos, como que el personaje se haya ganado una reputación como el “detective de los famosos”, haya sido agente de la ley en un barrio rico o simplemente sea un abogado que defiende a los potentados.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!ybzMWuhbGhT42KiZ"
+}

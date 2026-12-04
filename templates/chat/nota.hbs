@@ -1,0 +1,24 @@
+<article class="hb-tarjeta hb-nota hb-estilo-{{estilo}}">
+  <header class="hb-t-membrete">
+    <span>{{#if (hbIgual estilo "telegrama")}}Telegrama{{else if (hbIgual estilo "policia")}}Jefatura de policía{{else if (hbIgual estilo "persecucion")}}Parte de tráfico{{else if (hbIgual estilo "explosion")}}Artefacto{{else}}Expediente{{/if}}</span>
+    {{#if actor}}<span>{{actor.nombre}}</span>{{/if}}
+  </header>
+  <div class="hb-nota-titulo">
+    {{#if img}}<img src="{{img}}" alt="">{{/if}}
+    <h3 class="hb-t-titulo">{{titulo}}</h3>
+  </div>
+  {{#if tabla}}
+  <table class="hb-t-tabla">
+    <thead><tr>{{#each tabla.cabecera}}<th>{{this}}</th>{{/each}}</tr></thead>
+    <tbody>{{#each tabla.filas}}<tr>{{#each this}}<td>{{this}}</td>{{/each}}</tr>{{/each}}</tbody>
+  </table>
+  {{/if}}
+  {{#if cuerpo}}<div class="hb-t-texto">{{{cuerpo}}}</div>{{/if}}
+  {{#if botones.length}}
+  <div class="hb-acciones">
+    {{#each botones}}
+    <button type="button" class="hb-boton-chat" data-action="{{accion}}" {{#each datos}}data-{{@key}}="{{this}}" {{/each}}>{{label}}</button>
+    {{/each}}
+  </div>
+  {{/if}}
+</article>

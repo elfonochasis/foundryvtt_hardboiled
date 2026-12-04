@@ -1,0 +1,33 @@
+{
+ "_id": "uqPO6axNKJSFnlvM",
+ "name": "TNT (bloque de 200 g)",
+ "type": "explosivo",
+ "img": "systems/hardboiled/icons/explosivo-tnt.svg",
+ "system": {
+  "radioPrincipal": 3,
+  "suerteMod": 0,
+  "danioPrincipal": "3d10",
+  "radioSecundario": 3,
+  "danioSecundario": "3d10",
+  "suerteSecundario": false,
+  "arrojadizo": true,
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0.2,
+  "notas": "Control de Suerte o muerte; 3d10 si se supera. Radio secundario: 3d10.",
+  "descripcion": "<p>Control de Suerte o muerte; 3d10 si se supera. Radio secundario: 3d10.</p><p>Arrojar un explosivo es arrojar un objeto que hace parábola: alcance (Vigor + Destreza) ÷ 10 metros. Este tipo de armamento es muy difícil de conseguir y manipular.</p>"
+ },
+ "folder": "nubHj5vbhlBD3Ve3",
+ "sort": 5,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!uqPO6axNKJSFnlvM"
+}

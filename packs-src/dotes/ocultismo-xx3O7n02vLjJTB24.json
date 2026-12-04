@@ -1,0 +1,28 @@
+{
+ "_id": "xx3O7n02vLjJTB24",
+ "name": "Ocultismo",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-ocultismo.svg",
+ "system": {
+  "habilidades": [
+   "humanidades"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades.</em></p><p>Esta Dote la poseen los expertos en el estudio histórico de la magia, la superstición y las prácticas herméticas desde la Prehistoria hasta el presente. El personaje tiene conocimientos sobre fechas, lugares, controversias y anécdotas reveladoras sin que ello implique que crea que funcionen. De hecho, lo más normal es que no crea en estos temas y se muestre distante o desdeñoso respecto a la magia y lo oculto. Ese conocimiento le permite:</p><ul><li>Identificar las tradiciones culturales que conforman un ritual tras examinar sus restos físicos.</li><li>Proporcionar datos históricos referidos a diversas tradiciones del ocultismo.</li><li>Suponer el efecto buscado con un ritual a partir de sus restos físicos.</li><li>Identificar si las actividades ocultistas son el trabajo de practicantes instruidos, o simplemente bromistas o jóvenes borrachos.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!xx3O7n02vLjJTB24"
+}

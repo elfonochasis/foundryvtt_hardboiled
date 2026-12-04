@@ -1,0 +1,57 @@
+{
+ "_id": "CeslvX0gfwjam6Qa",
+ "name": "Científico",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-cientifico.svg",
+ "system": {
+  "requisito": "Perspicacia 60",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "",
+   "primerosAuxilios": "principal",
+   "ocultar": "secundaria",
+   "negociar": "secundaria",
+   "disparar": "",
+   "juego": "",
+   "liderazgo": "",
+   "supervivencia": "",
+   "vigilancia": "",
+   "humanidades": "secundaria",
+   "explosivos": "secundaria",
+   "disfraz": "",
+   "mantenimiento": "principal",
+   "presencia": "",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "principal",
+   "preparacion": "secundaria",
+   "infiltracion": "",
+   "cienciaNatural": "principal",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Análisis de Datos, Análisis de Documentos, Análisis de Textos, Antropología, Antropología Forense, Arqueología, Arquitectura, Astronomía, Balística, Biología, Botánica, Burocracia, Criptografía, Demoliciones, Entomología Forense, Fabricar, Fotografía, Geología, Idiomas, Investigar, Medicina, Química",
+  "dotesFijas": "",
+  "numDotes": 7,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*2500",
+  "sueldo": "3000",
+  "descripcion": "<p>Desde el albor de los tiempos, el hombre ha sentido una innata curiosidad por conocer el funcionamiento y razón de ser de todo lo que le rodea. Los científicos son individuos inquietos que anhelan una comprensión más completa de nuestra realidad y las fuerzas que la dominan y se especializan en un campo determinado, dispuestos a desentrañar sus secretos con el fin de avanzar en el conocimiento, para bien o para mal, según se apliquen sus descubrimientos.</p><p>Nuestros personajes podrán especializarse en diversas ramas de la ciencia y serán poseedores de profundos conocimientos que sin duda resultarán de gran ayuda en el juego. Estos personajes tienen el potencial para convertirse en protagonistas de nuestras aventuras, pues sus especiales características, erudición, competencia y estudios serán poco menos que esenciales.</p><p>Hay muchos científicos que podemos reconocer en la ficción criminal, incluyendo no pocos de los adscritos a la policía científica. Sin ir más lejos, tenemos al célebre biólogo y entomólogo Gil Grissom en la serie de televisión C.S.I: Las Vegas.</p>"
+ },
+ "folder": null,
+ "sort": 6,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!CeslvX0gfwjam6Qa"
+}

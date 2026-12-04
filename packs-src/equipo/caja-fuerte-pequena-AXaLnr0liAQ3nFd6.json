@@ -1,0 +1,27 @@
+{
+ "_id": "AXaLnr0liAQ3nFd6",
+ "name": "Caja fuerte pequeña",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-caja-fuerte.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 35.0,
+  "coste": "50",
+  "notas": "Aguanta 50 puntos de daño. Cerradura de combinación incluida.",
+  "descripcion": "<p>Aguanta 50 puntos de daño. Cerradura de combinación incluida.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 10,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!AXaLnr0liAQ3nFd6"
+}

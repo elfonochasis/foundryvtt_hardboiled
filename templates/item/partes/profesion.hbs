@@ -1,0 +1,53 @@
+<div class="hb-renglones">
+  <div class="hb-renglon">
+    <label>Requisito</label>
+    <input type="text" name="system.requisito" value="{{system.requisito}}" placeholder="Perspicacia 60">
+  </div>
+  <div class="hb-renglon">
+    <label>Edad</label>
+    <select name="system.edad">{{selectOptions config.edades selected=system.edad}}</select>
+  </div>
+  <div class="hb-renglon">
+    <label>Ahorros</label>
+    <input type="text" name="system.ahorros" value="{{system.ahorros}}">
+  </div>
+  <div class="hb-renglon">
+    <label>Posesiones</label>
+    <input type="text" name="system.posesiones" value="{{system.posesiones}}">
+  </div>
+  <div class="hb-renglon">
+    <label>Sueldo</label>
+    <input type="text" name="system.sueldo" value="{{system.sueldo}}">
+  </div>
+  <div class="hb-renglon">
+    <label>Nº de Dotes</label>
+    <input type="number" name="system.numDotes" value="{{system.numDotes}}" min="0">
+  </div>
+</div>
+
+<div class="hb-bloque">
+  <h3 class="hb-rotulo">Habilidades de la profesión</h3>
+  <p class="hb-resumen"><strong>Principales:</strong> {{principales}}<br><strong>Secundarias:</strong> {{secundarias}}</p>
+  <div class="hb-asignacion">
+    {{#each asignacion}}
+    <label class="hb-asignacion-fila">
+      <span>{{label}}</span>
+      <select name="system.habilidades.{{key}}">{{selectOptions @root.config.tiposHabilidad selected=valor}}</select>
+    </label>
+    {{/each}}
+  </div>
+</div>
+
+<div class="hb-bloque">
+  <h3 class="hb-rotulo">Elección especial</h3>
+  <textarea name="system.eleccion" rows="2" placeholder="Instrucciones para escoger Habilidades o Dotes">{{system.eleccion}}</textarea>
+</div>
+
+<div class="hb-bloque">
+  <h3 class="hb-rotulo">Dotes Investigativas disponibles <span class="hb-rotulo-nota">separadas por comas</span></h3>
+  <textarea name="system.dotes" rows="4">{{system.dotes}}</textarea>
+  <div class="hb-renglon hb-renglon-solo">
+    <label>Dotes fijas</label>
+    <input type="text" name="system.dotesFijas" value="{{system.dotesFijas}}" placeholder="Se añaden automáticamente">
+  </div>
+</div>

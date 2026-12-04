@@ -1,0 +1,15 @@
+<div class="hb-dialogo-cuerpo">
+  <p class="hb-dialogo-texto">{{atacante}} — {{titulo}}</p>
+  {{#if unica}}
+  <input type="hidden" name="opcion" value="{{opciones.0.id}}">
+  <div class="hb-dialogo-cabecera">
+    <span class="hb-dialogo-rasgo">{{opciones.0.label}}</span>
+  </div>
+  {{else}}
+  <label class="hb-campo">
+    <span>Responder con</span>
+    <select name="opcion">{{#each opciones}}<option value="{{id}}">{{label}}</option>{{/each}}</select>
+  </label>
+  {{/if}}
+  {{> "systems/hardboiled/templates/dialog/parcial-mods.hbs"}}
+</div>

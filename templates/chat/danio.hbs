@@ -1,0 +1,38 @@
+<article class="hb-tarjeta hb-lesiones {{#if critico}}critico{{/if}}">
+  <header class="hb-t-membrete">
+    <span>Parte de lesiones</span>
+    <span>{{titulo}}</span>
+  </header>
+  <div class="hb-t-danio">
+    <span class="hb-t-danio-total">{{total}}</span>
+    <div class="hb-t-danio-detalle">
+      <span class="hb-t-etiqueta">Puntos de Vida</span>
+      {{#if formula}}<span>{{formula}}</span>{{/if}}
+      <span class="hb-t-danio-dados">Dados: {{dadosTexto}}</span>
+      {{#each desglose}}<span>{{this}}</span>{{/each}}
+    </div>
+    {{#if critico}}<span class="hb-sello rojo doble">Crítico</span>{{/if}}
+  </div>
+  {{#if notas.length}}<ul class="hb-t-notas">{{#each notas}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+  {{#if ko}}<p class="hb-t-aviso">El objetivo debe superar un control de Suerte o caerá inconsciente.</p>{{/if}}
+
+  {{#if objetivos.length}}
+  <ul class="hb-t-objetivos">
+    {{#each objetivos}}
+    <li class="{{#if aplicado}}aplicado{{/if}}">
+      <img src="{{img}}" alt="">
+      <span class="hb-t-rival-nombre">{{nombre}}</span>
+      <span class="hb-t-cantidad">{{cantidad}}{{#if rd}} <small>(RD {{rd}})</small>{{/if}}</span>
+      {{#if aplicado}}<span class="hb-sello mini negro">Anotado</span>
+      {{else}}<button type="button" class="hb-boton-chat rojo" data-action="hb-aplicar" data-indice="{{@index}}">Aplicar</button>{{/if}}
+    </li>
+    {{/each}}
+  </ul>
+  {{/if}}
+  <div class="hb-acciones hb-acciones-sel">
+    <span class="hb-t-etiqueta">Seleccionados:</span>
+    <button type="button" class="hb-boton-chat secundario" data-action="hb-aplicar-sel" data-factor="1" title="Aplicar a los tokens seleccionados">×1</button>
+    <button type="button" class="hb-boton-chat secundario" data-action="hb-aplicar-sel" data-factor="0.5" title="Mitad (fuego de cobertura)">×½</button>
+    <button type="button" class="hb-boton-chat secundario" data-action="hb-aplicar-sel" data-factor="-1" title="Curar esa cantidad">Curar</button>
+  </div>
+</article>

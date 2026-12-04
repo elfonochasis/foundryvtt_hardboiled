@@ -1,0 +1,57 @@
+{
+ "_id": "xXV0CDpJZT3tn8Ov",
+ "name": "Criminal",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-criminal.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "principal",
+   "primerosAuxilios": "",
+   "ocultar": "secundaria",
+   "negociar": "secundaria",
+   "disparar": "secundaria",
+   "juego": "secundaria",
+   "liderazgo": "principal",
+   "supervivencia": "",
+   "vigilancia": "principal",
+   "humanidades": "",
+   "explosivos": "secundaria",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "secundaria",
+   "hurtar": "secundaria",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "",
+   "preparacion": "",
+   "infiltracion": "principal",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Balística, Callejeo, Detección de Mentiras, Fotografía, Huellas Dactilares, Interrogatorio, Intimidación, Jerga Policial, Lengua de Plata, Negociador Innato, Recogida de Pruebas, Robar Coches, Vigilancia Electrónica",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "2d10*500",
+  "posesiones": "2d10*2000",
+  "sueldo": "2500",
+  "descripcion": "<p>Qué duda cabe que, desde que el hombre es hombre, siempre han existido delincuentes y criminales sin escrúpulos. Aunque en el período que nos ocupa en este juego, desde 1920 hasta la década de los años cincuenta, un acontecimiento decisivo acarrearía funestas consecuencias, impredecibles en su día, que condicionarían la vida de miles de personas. Nos referimos a la conocida como Ley Seca. En 1917, el Congreso aprobó una resolución a favor de una enmienda a la Constitución de los Estados Unidos que prohibía la venta, importación, exportación, fabricación y transporte de bebidas alcohólicas en todo el territorio de Estados Unidos. En enero de 1919 la enmienda fue ratificada por 36 de los 48 estados de la Unión, siendo susceptible de imponerse como ley federal y, por tanto, aplicable a todos los estados. En octubre del mismo año se aprobó finalmente la ley Volstead, que implementaba la prohibición dictaminada por la Enmienda XVIII, que entró finalmente en vigor el 17 de enero de 1920, prolongándose hasta el 5 de diciembre de 1933. Durante estos “años secos” se produciría en el país una explosión de la criminalidad, pues comenzaron a organizarse bandas dispuestas a proveer de alcohol ilegal a una nación sedienta. Proliferaron cientos, sino miles, de locales clandestinos, y se produjo una brutal violencia entre diversas facciones, bandas y grupos organizados por el control del mercado negro del alcohol de contrabando.</p><p>Podríamos incluir un largo listado, incluyendo algunos de los más notables gánsteres de la historia como Capone o Luciano, Frank Costello, “Big Paul” Castellano, Carmine Galante, Tony Accardo, George Moran, los hermanos Kray, Vito Genovese, Carlo Gambino, Meyer Lansky, Bugsy Siegel, Jack Diamond, Tom Devaney, James “Irishman” Burke, Jacques Mesrine, James Whitey Bulger, John Dillinger, Bonnie y Clyde (y Clyde Chestnut Barrow), Arnold Rothstein, Enoch Johnson, “Baby Face Nelson” Gillis, “Mad Dog” Coll, Carlos Marcello, Dutch Schultz, Greg “The Grim Reaper” Scarpa, Pablo Escobar, Anthony Anastacio, Carmine “The Snake” Persico, “Machinegun” Kelly, Anthony Casso, John Gotti, Frank Nitti, “Mad Sam” DeStefano, Joseph Valachi, Sam Giancana, Bonanno, Santo Trafficante, Tommy Lucchese, Roy DeMeo, Jimmy Hoffa y “Lepke” Buchalter y los infames chicos de Murder Inc.</p><p>Todos los anteriores son personajes históricos, y hay cientos más, pero la literatura y el cine nos han legado miles de ejemplos en la ficción, aunque nos limitaremos a citar dos personajes palmarios, para no alargar esto en exceso. De una parte, el expeditivo Peter Clemenza, caporegime de la familia Corleone en la renombrada novela de Mario Puzo, El Padrino, que dirigía a los soldados encargados de golpear a los enemigos de la familia, matones como Willi Cicci, Al Neri, Rocco Lampone, Paulie Gatto, Frank Pentangeli, Carmine Rosato, Anthony Rosato y Joey Zasa, y unos pocos más.</p><p>De otra parte, no podríamos dejar de citar al gran Tom Ripley de Patricia Highsmith, que si bien no es un gánster al uso, es un amoral e inteligente estafador, un criminal, ladrón y asesino ocasional que ha protagonizado algunas de las novelas más importantes del género negro, como El Talento de Ripley o el Juego de Ripley. Por cierto, si no han leído estas obras, les animamos a que lo hagan sin perder tiempo.</p><p>Siguiendo la estela de Ripley, podríamos mencionar a algunos ladrones profesionales que ha protagonizado muchas novelas de ficción y, si bien algunos de ellos podrían considerarse “ladrones buenos”, hemos decidido colocarlos en esta clase de personaje, que engloba a todos los tipos de criminales y no solo a los gánsteres. Hablamos de personajes como Arsenio Lupin (Maurice Leblanc); Simon Templar “El Santo” (Leslie Charteris); y John A. Dortmunder, de Donald E. Westlake, protagonista de un puñado de novelas, algunas de las cuales han sido trasladadas a la gran pantalla, como Un Diamante al Rojo Vivo, dirigida por Peter Yates y protagonizada por Robert Redford (película entre las favoritas de Pedro Gil, uno de los autores de estas líneas). ¡Ay!, habría que poner a un hampón de la televisión: ¿valen Tony Soprano o Walter White? Nosotros creemos que sí.</p><p>Por otra parte, si bien como individuos representativos de esta clase de personaje hemos priorizado a los gánsteres tradicionales, miembros de organizaciones criminales como Cosa Nostra (Mafia italiana) o similares, este apartado también podría acoger a cualquier tipo de delincuentes y facinerosos de todo pelaje, en especial los asesinos en serie, siniestros individuos que han protagonizado miles de películas y novelas de ficción policíaca o detectivesca con sujetos tan infames como Hannibal Lecter o Michael Myers.</p><p>Pero como la realidad siempre supera a la ficción, podremos encontrar muchos ejemplos de malhechores diabólicos en la triste historia del crimen, sujetos como Son of Sam (David Berkowitz), Zodiac (El Asesino del Zodíaco, jamás capturado), Edmund Kemper (The Co-Ed Killer), Albert Fish (El Hombre Lobo de Wysteria, o también conocido como El Hombre Gris), Ted Bundy, Dennis Rader (BTK Killer), Donald H. “Pee Wee” Gaskins, Ed Gein, John George Haigh (The Acid Bath Murderer), Richard Chase (El Vampiro de Sacramento), Peter Sutcliffe (El Destripador de Yorkshire), Jack el Destripador, Richard Ramírez (The Night Stalker), Jeffrey Dahmer (El Caníbal de Milwaukee), John Wayne Gacy (Pogo, el payaso), Andrei Chikatilo (El Carnicero de Rostov), Tommy Lynn Sells (El Asesino de Costa a Costa), Gary Ridgway (The Green River Killer), Daniel Camargo Barbosa (El Monstruo de los Manglares), Dennis Nilson (El Asesino de Muswel Hill), el infame doctor muerte Harold Shipman, Pedro Alonso López (El Monstruo de los Andes), Joachim Kroll (El Caníbal del Ruhr), Luis Garavito (La Bestia o también conocido como Tribilín), Albert DeSalvo (El Estrangulador de Boston), el español José A. Rodríguez Vega “El Mataviejas”, el doctor H. H. Holmes y su siniestro “castillo” del horror, o Peter Kürten (El Vampiro de Düsseldorf) y Enriqueta Martí (La Bruja del Raval), que se dice fabricaba pociones con el saín que extraía de los niños que secuestraba y asesinaba. Y hay muchos más tipejos de estos, como el también español Manuel Delgado Villegas “El Arropiero” o el círculo de envenenadoras húngaras conocidas como Las Hacedoras de Ángeles de Nagyrév. En fin, ya ven que tienen donde elegir, y esto es solo la punta del iceberg, porque la maldad humana no conoce límites.</p>"
+ },
+ "folder": null,
+ "sort": 7,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!xXV0CDpJZT3tn8Ov"
+}

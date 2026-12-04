@@ -1,0 +1,27 @@
+{
+ "_id": "kp52ZhxFDtKmCpLH",
+ "name": "Brújula",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-brujula.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.2,
+  "coste": "2,5",
+  "notas": "Permite saber dónde está el norte y da +20% a Supervivencia para orientarse.",
+  "descripcion": "<p>Permite saber dónde está el norte y da +20% a Supervivencia para orientarse.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 8,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!kp52ZhxFDtKmCpLH"
+}

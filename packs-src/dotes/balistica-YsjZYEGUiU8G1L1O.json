@@ -1,0 +1,30 @@
+{
+ "_id": "YsjZYEGUiU8G1L1O",
+ "name": "Balística",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-balistica.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural",
+   "disparar",
+   "percepcion"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural, Disparar y Percepción.</em></p><p>Representa desde la capacidad para encontrar casquillos de bala en lugares donde se ha disparado, identificar todo tipo de municiones, hasta cómo procesar toda clase de pruebas forenses relacionadas con el uso de armas de fuego. Alguien con esta Dote puede:</p><ul><li>Encontrar proyectiles en lugares donde se han cometido crímenes.</li><li>Identificar el calibre y tipo de bala o cartucho encontrado en la escena de un crimen.</li><li>Identificar un arma que escuche disparar.</li><li>Determinar si una pistola concreta ha disparado una bala en particular.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!YsjZYEGUiU8G1L1O"
+}

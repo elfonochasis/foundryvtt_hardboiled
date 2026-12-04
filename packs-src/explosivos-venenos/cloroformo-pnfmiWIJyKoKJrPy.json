@@ -1,0 +1,30 @@
+{
+ "_id": "pnfmiWIJyKoKJrPy",
+ "name": "Cloroformo",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-cloroformo.svg",
+ "system": {
+  "modVigor": 0,
+  "efectoSupera": "−10% a la acción.",
+  "danioSupera": "",
+  "efectoFalla": "Control de Suerte para evitar caer dormido 1d10 horas. −30% a la acción si se supera.",
+  "danioFalla": "",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor.</p><p><strong>Si lo supera:</strong> −10% a la acción.</p><p><strong>Si falla:</strong> Control de Suerte para evitar caer dormido 1d10 horas. −30% a la acción si se supera.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 5,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!pnfmiWIJyKoKJrPy"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "MMQZRRuhfwQ6KyAs",
+ "name": "Barco, segunda clase (por 1500 km)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/trans-barco.svg",
+ "system": {
+  "categoria": "transporte",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "250",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "b0uDVjFVOcfVeZMT",
+ "sort": 24,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!MMQZRRuhfwQ6KyAs"
+}

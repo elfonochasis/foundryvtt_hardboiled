@@ -1,0 +1,27 @@
+{
+ "_id": "S423tdb8ijY2uz9u",
+ "name": "Casa grande en ciudad",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/casa.svg",
+ "system": {
+  "categoria": "vivienda",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "33000",
+  "notas": "5 habitaciones, comedor, salón, cocina, despensa y 2 baños. Alquiler: 200 $/semana, 600 $/mes, 6000 $/año.",
+  "descripcion": "<p>5 habitaciones, comedor, salón, cocina, despensa y 2 baños. Alquiler: 200 $/semana, 600 $/mes, 6000 $/año.</p>"
+ },
+ "folder": "B9sHsphFmX8euTe7",
+ "sort": 29,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!S423tdb8ijY2uz9u"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "Wwwxx0B52lch6qA2",
+ "name": "Tienda de campaña",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-tienda.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 18.0,
+  "coste": "15",
+  "notas": "Para 2 personas. +5 kg y 10 $ por persona adicional.",
+  "descripcion": "<p>Para 2 personas. +5 kg y 10 $ por persona adicional.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 65,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Wwwxx0B52lch6qA2"
+}

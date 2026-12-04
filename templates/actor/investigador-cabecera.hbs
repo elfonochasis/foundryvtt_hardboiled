@@ -1,0 +1,86 @@
+<header class="hb-cabecera">
+  <figure class="hb-resena">
+    <div class="hb-regla" aria-hidden="true">
+      <span style="--h:0">1,90</span><span style="--h:1">1,80</span><span style="--h:2">1,70</span><span style="--h:3">1,60</span><span style="--h:4">1,50</span>
+    </div>
+    <img class="hb-resena-foto" src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen" title="Cambiar fotografía">
+    <figcaption class="hb-cartel">
+      <span class="hb-cartel-sup">Departamento de investigación</span>
+      <input class="hb-cartel-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre" spellcheck="false">
+      <span class="hb-cartel-inf">Nº {{expediente}}</span>
+    </figcaption>
+    {{#if system.heridas.moribundo}}
+    <span class="hb-sello hb-sello-foto rojo doble">Moribundo</span>
+    {{else if system.heridas.grave}}
+    <span class="hb-sello hb-sello-foto rojo">Grav. herido</span>
+    {{/if}}
+  </figure>
+
+  <div class="hb-cabecera-datos">
+    <div class="hb-membrete">
+      <span>Expediente personal</span>
+      <span class="hb-membrete-num">Exp. {{expediente}}</span>
+    </div>
+
+    <div class="hb-renglones">
+      <div class="hb-renglon hb-renglon-ancho">
+        <label>Profesión</label>
+        {{#if profesion}}
+        <span class="hb-mecanografiado">
+          <a data-action="editarItem" data-item-id="{{profesion.id}}" class="hb-enlace">{{profesion.nombre}}</a>
+          {{#if profesion.requisito}}<small class="hb-requisito">Req. {{profesion.requisito}}</small>{{/if}}
+        </span>
+        {{#if editable}}<a class="hb-x" data-action="quitarProfesion" title="Quitar profesión"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+        {{else}}
+        <span class="hb-mecanografiado hb-vacio">
+          Arrastra una profesión aquí ·
+          <a class="hb-enlace" data-action="abrirCompendio" data-pack="profesiones">abrir compendio</a>
+        </span>
+        {{/if}}
+      </div>
+
+      <div class="hb-renglon">
+        <label>Nivel</label>
+        <span class="hb-mecanografiado hb-num">{{nivel.valor}}</span>
+      </div>
+      <div class="hb-renglon">
+        <label>PX</label>
+        <input type="number" name="system.px.total" value="{{system.px.total}}" min="0">
+        {{#if ajustes.sinNiveles}}<small class="hb-requisito">quedan {{system.px.disponible}}</small>{{/if}}
+      </div>
+      {{#unless ajustes.sinNiveles}}
+      <div class="hb-renglon hb-renglon-ancho hb-progreso" title="{{nivel.beneficios}}">
+        <label>Próximo nivel</label>
+        <span class="hb-barra"><span style="width:{{nivel.pct}}%"></span></span>
+        <small>{{#if nivel.siguiente}}{{nivel.siguiente}} PX · {{nivel.beneficios}}{{else}}{{nivel.beneficios}}{{/if}}</small>
+      </div>
+      {{/unless}}
+
+      <div class="hb-renglon">
+        <label>Edad</label>
+        <input type="text" name="system.detalles.edad" value="{{system.detalles.edad}}">
+      </div>
+      <div class="hb-renglon">
+        <label>Altura</label>
+        <input type="text" name="system.detalles.altura" value="{{system.detalles.altura}}">
+      </div>
+      <div class="hb-renglon">
+        <label>Peso</label>
+        <input type="text" name="system.detalles.peso" value="{{system.detalles.peso}}">
+      </div>
+      <div class="hb-renglon">
+        <label>Origen</label>
+        <input type="text" name="system.detalles.origen" value="{{system.detalles.origen}}">
+      </div>
+      <div class="hb-renglon">
+        <label>Época</label>
+        <input type="text" name="system.detalles.epoca" value="{{system.detalles.epoca}}" placeholder="Chicago, 1931">
+      </div>
+      <div class="hb-renglon">
+        <label>Creación</label>
+        <select name="system.edad">{{selectOptions edades selected=system.edad}}</select>
+      </div>
+    </div>
+    <span class="hb-sello hb-sello-conf rojo" aria-hidden="true">Confidencial</span>
+  </div>
+</header>

@@ -1,0 +1,27 @@
+{
+ "_id": "M77vWsNDAA2nfeTq",
+ "name": "Cámara fotográfica Réflex (1935)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-camara.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 1.5,
+  "coste": "80",
+  "notas": "Cada carrete de 36 imágenes cuesta 2 $ con revelado.",
+  "descripcion": "<p>Cada carrete de 36 imágenes cuesta 2 $ con revelado.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 27,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!M77vWsNDAA2nfeTq"
+}

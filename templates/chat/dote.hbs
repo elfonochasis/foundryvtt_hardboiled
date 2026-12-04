@@ -1,0 +1,32 @@
+<article class="hb-tarjeta hb-pista">
+  <header class="hb-t-membrete">
+    <span>Pista</span>
+    <span>{{actor.nombre}}</span>
+  </header>
+  <div class="hb-pista-cuerpo">
+    <img class="hb-pista-img" src="{{img}}" alt="">
+    <div>
+      <h3 class="hb-t-titulo">{{titulo}}</h3>
+      <span class="hb-t-sub">
+        {{#each habilidades}}{{label}} {{valor}}%{{#unless @last}} · {{/unless}}{{/each}}
+      </span>
+    </div>
+    {{#if sinTirada}}<span class="hb-sello verde">Obtenida</span>{{/if}}
+  </div>
+  {{#unless tieneHabilidad}}<p class="hb-t-aviso">No posee ninguna de las Habilidades relacionadas: el DJ decide si puede aplicarla.</p>{{/unless}}
+  {{#if concentracion}}<p class="hb-t-pie">Concentración restante: {{concentracion.value}} / {{concentracion.max}}</p>{{/if}}
+  {{#if idiomas}}<p class="hb-t-pie">Domina {{idiomas.cantidad}} idioma(s) además del suyo{{#if idiomas.lista}}: {{idiomas.lista}}{{/if}}.</p>{{/if}}
+  {{#if descripcion}}
+  <details class="hb-t-desglose">
+    <summary>Qué permite</summary>
+    <div class="hb-t-texto">{{{descripcion}}}</div>
+  </details>
+  {{/if}}
+  {{#if botones.length}}
+  <div class="hb-acciones">
+    {{#each botones}}
+    <button type="button" class="hb-boton-chat" data-action="{{accion}}" {{#each datos}}data-{{@key}}="{{this}}" {{/each}}>{{label}}</button>
+    {{/each}}
+  </div>
+  {{/if}}
+</article>

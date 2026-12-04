@@ -1,0 +1,27 @@
+{
+ "_id": "49MwYPBeeRPXKl9i",
+ "name": "Hotel de 4 estrellas (noche)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/vida-hotel.svg",
+ "system": {
+  "categoria": "alojamiento",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "40",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "2yhc48drxJF9BDlT",
+ "sort": 4,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!49MwYPBeeRPXKl9i"
+}

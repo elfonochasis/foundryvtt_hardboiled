@@ -1,0 +1,50 @@
+{
+ "_id": "3p0r3sRZB9p0chB9",
+ "name": "MG 42",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+4",
+  "bocajarro": 2,
+  "alcance": 1500,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 75,
+   "max": 75,
+   "texto": "75 o 250"
+  },
+  "cdf": {
+   "corta": 5,
+   "media": 50,
+   "vaciar": 100
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "4000",
+  "peso": 20.0,
+  "anio": "1942",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 135,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!3p0r3sRZB9p0chB9"
+}

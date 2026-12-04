@@ -1,0 +1,66 @@
+<div class="hb-app-cuerpo hb-pers-cuerpo">
+  <header class="hb-app-membrete">
+    <span>{{#if carrera}}Carrera{{else}}Persecución{{/if}}</span>
+    <span>Tirada {{e.ronda}}</span>
+  </header>
+
+  {{#if esGM}}
+  <div class="hb-pers-ajustes">
+    <label class="hb-campo"><span>Escena</span>
+      <select data-campo="tipo"><option value="persecucion" {{#unless carrera}}selected{{/unless}}>Persecución</option><option value="carrera" {{#if carrera}}selected{{/if}}>Carrera</option></select>
+    </label>
+    {{#if carrera}}
+    <label class="hb-campo hb-campo-corto"><span>Meta (NE)</span><input type="number" data-campo="meta" value="{{e.meta}}" min="1" title="100 corta · 200 media · 500 larga"></label>
+    {{else}}
+    <label class="hb-campo hb-campo-corto"><span>Para perderlos</span><input type="number" data-campo="perder" value="{{e.perder}}" min="1" title="15 a pie entre callejuelas · 200 en coche por una llanura"></label>
+    {{/if}}
+    <label class="hb-campo"><span>Lugar</span><select data-campo="localizacion">{{#each config.localizacion}}<option value="{{@key}}" {{#if (hbIgual @key ../e.localizacion)}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+    <label class="hb-campo"><span>Clima</span><select data-campo="clima">{{#each config.clima}}<option value="{{@key}}" {{#if (hbIgual @key ../e.clima)}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+  </div>
+  {{/if}}
+
+  <div class="hb-pista-carrera">
+    {{#if metaPos}}<span class="hb-pista-meta" style="left:{{metaPos}}%"><b>Meta</b></span>{{/if}}
+    {{#if escapePos}}<span class="hb-pista-meta escape" style="left:{{escapePos}}%"><b>Escapan</b></span>{{/if}}
+    {{#each participantes}}
+    <div class="hb-carril {{rol}}">
+      <span class="hb-carril-nombre">{{nombre}}</span>
+      <span class="hb-carril-ficha" style="left:{{pos}}%"><img src="{{img}}" alt=""></span>
+    </div>
+    {{else}}
+    <p class="hb-vacio-bloque">Selecciona tokens en el mapa y pulsa «Añadir seleccionados».</p>
+    {{/each}}
+  </div>
+
+  {{#if e.final}}<p class="hb-desenlace">{{e.final}}</p>{{/if}}
+
+  <div class="hb-pers-tabla">
+    <table class="hb-inventario">
+      <thead><tr><th>Participante</th><th>Papel</th><th>Control</th><th>Maniobra</th><th>Velocidad</th>{{#unless carrera}}<th>Ventaja ini.</th>{{/unless}}<th>Última</th><th>Total</th><th></th></tr></thead>
+      <tbody>
+        {{#each participantes}}
+        <tr data-pid="{{id}}">
+          <td class="hb-pers-nombre"><img src="{{img}}" alt=""> {{nombre}}</td>
+          <td>{{#if @root.esGM}}<select data-campo="rol">{{selectOptions @root.roles selected=rol}}</select>{{else}}{{rol}}{{/if}}</td>
+          <td>{{#if @root.esGM}}<select data-campo="habilidad">{{selectOptions @root.config.habilidad selected=habilidad}}</select>{{else}}{{habilidad}}{{/if}}</td>
+          <td>{{#if aPie}}—{{else}}<select data-campo="maniobra" data-numero="1">{{selectOptions @root.config.maniobra selected=maniobra}}</select>{{/if}}</td>
+          <td>{{#if aPie}}Mov.×5{{else}}<select data-campo="velocidad" data-numero="1">{{selectOptions @root.config.velocidad selected=velocidad}}</select>{{/if}}</td>
+          {{#unless @root.carrera}}<td>{{#if (hbIgual rol "perseguido")}}<input type="number" data-campo="inicial" value="{{inicial}}" min="0" class="hb-corto">{{else}}—{{/if}}</td>{{/unless}}
+          <td>{{#if ultimo}}{{ultimo.tirada}}/{{ultimo.objetivo}} {{#if ultimo.exito}}<b>+{{ultimo.ne}}</b>{{else}}<b class="falla">falla</b>{{/if}}{{else}}—{{/if}}</td>
+          <td><b>{{total}}</b>{{#if estado}}<small>{{estado}}</small>{{/if}}</td>
+          <td>{{#if @root.esGM}}<a class="hb-x" data-action="quitar"><i class="fa-solid fa-xmark"></i></a>{{/if}}</td>
+        </tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </div>
+
+  {{#if esGM}}
+  <div class="hb-botonera">
+    <button type="button" class="hb-boton" data-action="anadir"><i class="fa-solid fa-user-plus"></i> Añadir seleccionados</button>
+    <button type="button" class="hb-boton rojo" data-action="tirar"><i class="fa-solid fa-dice"></i> Tirar</button>
+    <button type="button" class="hb-boton secundario" data-action="reiniciar">Reiniciar</button>
+    <button type="button" class="hb-boton secundario" data-action="nueva">Nueva escena</button>
+  </div>
+  {{/if}}
+</div>

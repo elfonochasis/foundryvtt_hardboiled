@@ -1,0 +1,50 @@
+{
+ "_id": "llcCmIqszeIacWDJ",
+ "name": "ČZ vz. 27",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+5",
+  "bocajarro": 10,
+  "alcance": 50,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "500",
+  "peso": 0.9,
+  "anio": "1927",
+  "notas": "",
+  "descripcion": "<p>La CZ vz. 27 era una pistola semiautomática checoslovaca, basada en la pistola vz. 24, y calibrada para cartuchos 7,65 x 17 Browning. Es a menudo designada como Cz 27 según el esquema de nombres de la fábrica Ceska Zbrojovka para los productos comerciales de la posguerra. Sin embargo, la denominación correcta es vz. 27, abreviación del checo Vzor 27, o Modelo 27.</p><p>La pistola CZ vz. 27 fue desarrollada alrededor de 1926 por el diseñador de armas checo Frantisek Myska en un intento de producir una versión simplificada de la pistola CZ vz. 24, pero calibrada para el cartucho menos potente 7,65 x 17 Browning (también conocido como .32 ACP) y adaptado para uso de la policía y de seguridad. Fue puesta en producción en 1927, en la fábrica de armas Ceska Zbrojovka (CZ) en Praga. Hasta la aparición de la famosa pistola CZ 75, la CZ-27 fue una de las pistolas más reconocidas en Checoslovaquia, con más de 500.000 unidades producidas entre 1927 y 1951.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 54,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!llcCmIqszeIacWDJ"
+}

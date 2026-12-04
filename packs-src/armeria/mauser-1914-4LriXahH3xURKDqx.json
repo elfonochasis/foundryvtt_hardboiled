@@ -1,0 +1,50 @@
+{
+ "_id": "4LriXahH3xURKDqx",
+ "name": "Mauser 1914",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+4",
+  "bocajarro": 8,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "400",
+  "peso": 1.2,
+  "anio": "1914",
+  "notas": "",
+  "descripcion": "<p>La pistola Mauser 1914 tiene su origen en el modelo Mauser 1910 que empleaba el poco potente cartucho calibre 6,35 mm Browning. A la sazón, la Mauser 1914 sería diseñada para emplear el calibre 7,65 mm (con cargador para 8 cartuchos), convirtiéndose en un arma muy popular en la época, usada por agencias policiales durante la República de Weimar.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 76,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!4LriXahH3xURKDqx"
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "3eis8IaaGHZF2ENY",
+ "name": "Historia del Arte",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-arte.svg",
+ "system": {
+  "habilidades": [
+   "humanidades"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades.</em></p><p>El personaje es un experto en obras de arte desde un punto de vista académico, técnico y estético, y ese conocimiento le permite:</p><ul><li>Distinguir obras reales de falsas.</li><li>Decir cuándo algo ha sido retocado o alterado.</li><li>Identificar la edad, estilo y materiales de un objeto.</li><li>Recordar detalles históricos sobre artistas y su entorno social.</li><li>Identificar si una obra es de un autor siempre que tenga a mano otras obras del mismo para comparar.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!3eis8IaaGHZF2ENY"
+}

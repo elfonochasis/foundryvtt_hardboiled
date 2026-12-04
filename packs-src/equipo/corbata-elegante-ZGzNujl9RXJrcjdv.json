@@ -1,0 +1,27 @@
+{
+ "_id": "ZGzNujl9RXJrcjdv",
+ "name": "Corbata elegante",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/ropa-corbata.svg",
+ "system": {
+  "categoria": "ropa",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "5",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "59S01neSGHydgH0X",
+ "sort": 11,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!ZGzNujl9RXJrcjdv"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "HKwVbmyc7wrI4Ak5",
+ "name": "Velas",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-velas.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.1,
+  "coste": "0,1",
+  "notas": "Dura 12 horas e ilumina hasta 2 metros.",
+  "descripcion": "<p>Dura 12 horas e ilumina hasta 2 metros.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 67,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!HKwVbmyc7wrI4Ak5"
+}

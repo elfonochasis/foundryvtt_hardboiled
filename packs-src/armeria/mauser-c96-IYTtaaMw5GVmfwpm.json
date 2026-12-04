@@ -1,0 +1,50 @@
+{
+ "_id": "IYTtaaMw5GVmfwpm",
+ "name": "Mauser C96",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+5",
+  "bocajarro": 4,
+  "alcance": 200,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 10,
+   "max": 10,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "480",
+  "peso": 1.3,
+  "anio": "1896",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 75,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!IYTtaaMw5GVmfwpm"
+}

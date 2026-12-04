@@ -1,0 +1,28 @@
+{
+ "_id": "Y6sKWq5gMk5tvos2",
+ "name": "Mecánica de Vehículos",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-mecanica.svg",
+ "system": {
+  "habilidades": [
+   "mantenimiento"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Mantenimiento.</em></p><p>El personaje domina las técnicas necesarias para manipular todo tipo de motores instalados en vehículos, desde coches y camiones, a lanchas motoras e incluso aviones, lo que le permite usar la Habilidad Mantenimiento para reparar todo tipo de vehículos. Además podrá:</p><ul><li>Identificar vehículos por el ruido de su motor o por el perfil del vehículo.</li><li>Puede inutilizar un vehículo y ponerlo en funcionamiento en un momento posterior sin necesidad de tirada.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Y6sKWq5gMk5tvos2"
+}

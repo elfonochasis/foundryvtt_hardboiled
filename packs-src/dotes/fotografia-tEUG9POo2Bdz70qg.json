@@ -1,0 +1,30 @@
+{
+ "_id": "tEUG9POo2Bdz70qg",
+ "name": "Fotografía",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-fotografia.svg",
+ "system": {
+  "habilidades": [
+   "humanidades",
+   "percepcion",
+   "vigilancia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades, Percepción y Vigilancia.</em></p><p>El personaje con esta Dote es competente en el uso de cámaras fotográficas, sean cámaras de foto fija o todo tipo de cámaras de vídeo, pudiendo:</p><ul><li>Tomar útiles registros visuales de escenas del crimen.</li><li>Detectar retoques manuales o manipulaciones digitales en una imagen fotográfica o de vídeo.</li><li>Retocar y manipular imágenes de manera realista.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!tEUG9POo2Bdz70qg"
+}

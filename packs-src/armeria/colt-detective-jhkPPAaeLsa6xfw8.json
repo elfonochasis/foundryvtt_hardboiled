@@ -1,0 +1,50 @@
+{
+ "_id": "jhkPPAaeLsa6xfw8",
+ "name": "Colt Detective",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+2",
+  "bocajarro": 8,
+  "alcance": 80,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 10,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "525",
+  "peso": 0.6,
+  "anio": "1926",
+  "notas": "+10% Ocultar",
+  "descripcion": "<p>El Colt Detective es un popular revólver de doble acción y cañón corto. Como su nombre sugiere, este modelo fue empleado profusamente como arma oculta por los detectives e inspectores de policía vestidos con ropa de paisano o como arma secundaria por policías uniformados, guardaespaldas e investigadores privados. El Colt Detective fue introducido en 1927, tratándose de unos de los primeros revólveres de cañón corto producidos con un marco moderno basculante. Fue diseñado para emplear el potente cartucho .38 Especial (9 x 29,5 mm) y dispone de un tambor para ocho proyectiles.</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 28,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!jhkPPAaeLsa6xfw8"
+}

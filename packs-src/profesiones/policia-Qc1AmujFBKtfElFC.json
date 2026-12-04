@@ -1,0 +1,57 @@
+{
+ "_id": "Qc1AmujFBKtfElFC",
+ "name": "Policía",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-policia.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "secundaria",
+   "primerosAuxilios": "",
+   "ocultar": "secundaria",
+   "negociar": "",
+   "disparar": "principal",
+   "juego": "secundaria",
+   "liderazgo": "principal",
+   "supervivencia": "",
+   "vigilancia": "principal",
+   "humanidades": "",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "secundaria",
+   "presencia": "secundaria",
+   "hurtar": "secundaria",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "",
+   "preparacion": "secundaria",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Balística, Burocracia, Callejeo, Consuelo, Detección de Mentiras, Huellas Dactilares, Interrogatorio, Intimidación, Jerga Policial, Líder Innato, Mecánica de Vehículos, Recogida de Pruebas, Robar Coches, Tozudo",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*1500",
+  "sueldo": "1000",
+  "descripcion": "<p>Al contrario que en la profesión agente de la ley, que engloba a funcionarios del orden adscritos a instituciones estatales federales o de alto nivel, como el FBI o el Departamento del Tesoro para el caso de los Estados Unidos, la profesión policía se ocupa de los miembros de los departamentos de policía local o estatal, profesionales acostumbrados a patearse las calles, patrullar las carreteras y enfrentarse cara a cara con la delincuencia común.</p><p>Sin lugar a dudas, esta clase de personaje puede acoger a algunos de los más renombrados y conocidos individuos que han dado la literatura y el cine. Son miles los policías en la ficción que han protagonizado memorables sagas de novela y largometrajes legendarios. Hay mucho que citar, pero no podemos nombrar a todos y nos limitaremos a aquellos que más nos han impactado. Y comenzaremos con algunos de los personajes de James Ellroy, uno de los más importantes autores de género negro en la actualidad. Por ejemplo, los tres protagonistas de la novela L.A. Confidential: Bud White, “Cubo de Basura” Vincennes o Edmund J. Exley.</p><p>Y podríamos seguir con el inteligente Jules Maigret de Georges Simenon; o la pareja conformada por los detectives negros de la NYPD (Departamento de Policía de Nueva York) Gravedigger Jones y Coffin Ed Johnson, creación de Chester Himes, protagonistas de nueve novelas que podrían encajar perfectamente en el género hardboiled. Seguimos con más ejemplos, a saber: Charlie Chan (Earl Derr Biggers); y el inspector de policía sueco Kurt Wallander de Henning Mankell; Rubén Bevilacqua, agente de la UCO en la Guardia Civil, creado por Lorenzo Silva; el inspector Ghote, del Departamento de Investigación Criminal de la policía de Bombay, obra de H.R.F. Keating; el policía de homicidios destinado en la ciudad de Estambul, Çetin Íkmen, ideado por la autora británica Barbara Nadel; el agente de la policía metropolitana londinense, Willian Monk, de Anne Perry; el protagonista de la novela Patria, de Robert Harris, el Sturmbannführer de la Kripo Xavier March... Y sin dejar la Alemania nazi, también tenemos a Berhard “Bernie” Gunther, kriminalinspektor de la Kripo, y eje central de la llamada Trilogía Berlinesa del autor Philip Kerr. Y seguimos con unos pocos más, como la Norah Mulcahaney de Lillian O&#x27;Donnell, el inolvidable personaje televisivo encarnado por Peter Falk, el teniente de homicidios de la policía de Los Ángeles, Columbo (Colombo en España); o el teniente Teo Kojak, de la policía de Nueva York, interpretado por Telly Savalas; Camille Verhoeven (Pierre Lemaitre); Reginald Wexford (Ruth Rendell); los protagonistas de la serie de televisión Streets of San Francisco, el teniente Mike Stone (encarnado por Karl Malden) y el joven Steve Keller (Michael Douglas)... ¡Y qué me dicen de Canción Triste de Hill Street! Siguiendo con personajes de la gran pantalla, a nosotros nos parece impresionante el papel de Gene Hackman como “Popeye” Doyle en The French Connection. Destacable la recordada serie de los policías californianos Starsky y Hutch; o Corrupción en Miami, y sus dos protagonistas, Sonny Crockett y Ricardo Tubbs, sin olvidarnos del teniente Castillo, interpretado por Edward James Olmos. Y series más recientes como The Wire, toda una obra maestra, con personajes icónicos como Jimmy McNulty. ¡Ah!, y el mejor de todos: ¡Harry Callahan, más conocido como Harry “El Sucio”! En fin... podríamos seguir así páginas y páginas, pero de seguro que ustedes conocen muchos otros ejemplos que podrán usar para inspirarse y crear historias inolvidables.</p><p>Y llegados a este punto, nos gustaría hacer un inciso, más bien una puntualización. Se habrán percatado de la ilustración elegida para glosar esta clase de personaje: un oficial de nuestra Guardia Civil, en concreto un teniente coronel. Y hemos querido hacerlo así para darle un toque especial, más nuestro, más reconocible si cabe al juego, pues en España se ha escrito y se escribe excelente literatura de género negro. Ya hemos nombrado a un buen puñado de escritores patrios, y seguro que nos hemos dejado no pocos en el tintero. Pero yendo más allá, también nos gustaría incidir en la cantidad de historias, aventuras e incluso campañas que podemos ubicar en nuestro país, especialmente en el convulso pero siempre interesante período comprendido entre los últimos años de la dictadura del general Franco hasta la consolidación de la democracia española durante la Transición. Años de plomo marcados por el incipiente terrorismo de grupos como ETA, el GRAPO o el FRAP, amén de las tensiones políticas inherentes al proceso de cambio de régimen, con momentos de incertidumbre, como el frustrado intento de golpe de estado el 23 de febrero de 1981.</p>"
+ },
+ "folder": null,
+ "sort": 19,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Qc1AmujFBKtfElFC"
+}

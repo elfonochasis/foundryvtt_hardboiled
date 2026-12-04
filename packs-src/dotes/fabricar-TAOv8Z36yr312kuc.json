@@ -1,0 +1,28 @@
+{
+ "_id": "TAOv8Z36yr312kuc",
+ "name": "Fabricar",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-fabricar.svg",
+ "system": {
+  "habilidades": [
+   "mantenimiento"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Mantenimiento.</em></p><p>El personaje con esta Dote puede crear toda clase de objetos útiles a partir de materiales como madera, metal, joyas y cosas por el estilo. La Dote asegura que hará el objeto en un plazo de tiempo que sea narrativamente adecuado, siempre que tenga a mano las materias primas necesarias. Aunque los objetos que se fabriquen serán bonitos, el personaje está más centrado en su utilidad, no en su calidad artística.</p><ul><li>Se puede usar la Dote Fabricar con objetivos específicamente relacionados con la investigación en curso, pudiendo así descubrir un cajón secreto en un escritorio o cosas por el estilo.</li><li>También permite evaluar la calidad del trabajo llevado a cabo para crear un objeto.</li><li>Permite determinar la identidad del creador de un objeto hecho a mano comparándolo con otra obra conocida del mismo sujeto.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!TAOv8Z36yr312kuc"
+}

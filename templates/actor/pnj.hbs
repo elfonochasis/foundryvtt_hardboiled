@@ -1,0 +1,123 @@
+<div class="hb-pnj-hoja {{system.tipo}}">
+  <header class="hb-pnj-cabecera">
+    <figure class="hb-resena hb-resena-pnj">
+      <div class="hb-regla" aria-hidden="true">
+        <span style="--h:0">1,90</span><span style="--h:1">1,80</span><span style="--h:2">1,70</span><span style="--h:3">1,60</span><span style="--h:4">1,50</span>
+      </div>
+      <img class="hb-resena-foto" src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen">
+      {{#if system.heridas.moribundo}}<span class="hb-sello hb-sello-foto rojo doble">Moribundo</span>
+      {{else if system.heridas.grave}}<span class="hb-sello hb-sello-foto rojo">Grav. herido</span>{{/if}}
+    </figure>
+    <div class="hb-pnj-titulos">
+      <div class="hb-membrete">
+        <span>Ficha de antecedentes</span>
+        <span class="hb-membrete-num">Nº {{expediente}}</span>
+      </div>
+      <input class="hb-pnj-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre o alias" spellcheck="false">
+      <div class="hb-renglones">
+        <div class="hb-renglon">
+          <label>Clase</label>
+          <select name="system.tipo">{{selectOptions tiposPnj selected=system.tipo}}</select>
+        </div>
+        <div class="hb-renglon">
+          <label>Profesión</label>
+          <input type="text" name="system.profesionNombre" value="{{system.profesionNombre}}">
+        </div>
+        <div class="hb-renglon">
+          <label>Nivel</label>
+          <input type="number" name="system.nivel" value="{{system.nivel}}" min="0">
+        </div>
+      </div>
+      {{#if (hbIgual system.tipo "antagonista")}}<span class="hb-sello hb-sello-pnj rojo">Peligroso</span>{{/if}}
+    </div>
+  </header>
+
+  <div class="hb-pnj-cuerpo">
+    <div class="hb-atributos hb-atributos-compactos">
+      {{#each atributos}}
+      <div class="hb-atributo {{#if penalizado}}penalizado{{/if}}">
+        <a class="hb-atributo-nombre" data-action="tirarAtributo" data-clave="{{key}}">{{abbr}}</a>
+        <input class="hb-num-grande" type="number" name="{{ruta}}" value="{{value}}" min="0" max="100">
+      </div>
+      {{/each}}
+      <div class="hb-atributo hb-pv-compacto {{#if system.heridas.grave}}grave{{/if}}">
+        <span class="hb-atributo-nombre">PV</span>
+        <span class="hb-num-grande"><input type="number" name="system.pv.value" value="{{system.pv.value}}">/<input type="number" name="system.pv.max" value="{{system.pv.max}}" min="1"></span>
+      </div>
+      <div class="hb-atributo">
+        <a class="hb-atributo-nombre" data-action="punos" title="Puñetazo">Peg.</a>
+        <span class="hb-num-grande">+{{#if ajustes.ultra}}{{system.pegadaUltra}}{{else}}{{system.pegada}}{{/if}}</span>
+      </div>
+      <div class="hb-atributo">
+        <span class="hb-atributo-nombre">Mov.</span>
+        <span class="hb-num-grande">{{system.movimiento}}</span>
+      </div>
+    </div>
+
+    <div class="hb-bloque">
+      <h3 class="hb-rotulo">
+        Habilidades
+        {{#if editable}}
+        <a class="hb-rotulo-accion" data-action="alternarEdicion" title="{{#if edicion}}Mostrar solo las que tiene{{else}}Mostrar todas{{/if}}"><i class="fa-solid {{#if edicion}}fa-eye-slash{{else}}fa-pen{{/if}}"></i></a>
+        {{/if}}
+      </h3>
+      {{#if habilidadesVisibles.length}}
+      <div class="hb-columnas hb-columnas-3">
+        {{> "systems/hardboiled/templates/actor/parcial-habilidades.hbs" habilidadesVisibles}}
+      </div>
+      {{else}}<p class="hb-vacio-bloque">Sin Habilidades. Pulsa el lápiz para asignarlas.</p>{{/if}}
+      {{#if editable}}
+      <div class="hb-botonera">
+        <button type="button" class="hb-boton" data-action="generarAtributos"><i class="fa-solid fa-dice-d10"></i> Atributos de secundario</button>
+        <button type="button" class="hb-boton" data-action="generarHabilidades"><i class="fa-solid fa-dice"></i> Habilidades marcadas</button>
+      </div>
+      {{/if}}
+    </div>
+
+    {{#if dotes.length}}
+    <div class="hb-bloque">
+      <h3 class="hb-rotulo">Dotes Investigativas</h3>
+      <ul class="hb-etiquetas">
+        {{#each dotes}}
+        <li class="hb-etiqueta tiene" data-item-id="{{id}}" draggable="true">
+          <a data-action="usarItem" title="Usar">{{nombre}}</a>
+          {{#if @root.editable}}<a class="hb-x" data-action="borrarItem"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+        </li>
+        {{/each}}
+      </ul>
+    </div>
+    {{/if}}
+
+    <div class="hb-bloque">
+      <h3 class="hb-rotulo">
+        Armas
+        {{#if editable}}<a class="hb-rotulo-accion" data-action="abrirCompendio" data-pack="armeria"><i class="fa-solid fa-book-open"></i></a>{{/if}}
+      </h3>
+      <ul class="hb-armas hb-armas-compactas">
+        {{> "systems/hardboiled/templates/actor/parcial-armas.hbs" armas}}
+      </ul>
+      {{#each explosivos}}
+      <div class="hb-linea-item" data-item-id="{{id}}"><img src="{{img}}" alt=""> <a data-action="editarItem">{{nombre}}</a> ×{{cantidad}} <button type="button" class="hb-boton-sello rojo" data-action="usarItem">Detonar</button></div>
+      {{/each}}
+    </div>
+
+    <div class="hb-renglon hb-renglon-solo">
+      <label>Equipo</label>
+      <input type="text" name="system.equipoTexto" value="{{system.equipoTexto}}" placeholder="Equipo relevante">
+    </div>
+
+    {{#if ajustes.moralidad}}
+    <div class="hb-renglon hb-renglon-solo">
+      <label>Moralidad</label>
+      <input type="number" name="system.moralidad" value="{{system.moralidad}}" min="0" max="100"> <span>/ Inmoralidad {{system.inmoralidad}}</span>
+    </div>
+    {{/if}}
+
+    <div class="hb-bloque hb-editor">
+      <h3 class="hb-rotulo">Notas del DJ</h3>
+      {{#if editable}}
+      <prose-mirror name="system.notas" value="{{system.notas}}" data-document-uuid="{{actor.uuid}}" toggled>{{{notasHTML}}}</prose-mirror>
+      {{else}}<div class="hb-texto">{{{notasHTML}}}</div>{{/if}}
+    </div>
+  </div>
+</div>

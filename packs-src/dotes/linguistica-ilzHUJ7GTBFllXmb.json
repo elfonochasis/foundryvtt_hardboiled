@@ -1,0 +1,28 @@
+{
+ "_id": "ilzHUJ7GTBFllXmb",
+ "name": "Lingüística",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-linguistica.svg",
+ "system": {
+  "habilidades": [
+   "humanidades"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades.</em></p><p>El personaje es un experto en los principios y estructuras subyacentes de la lengua. Probablemente pueda hablar otros idiomas, aunque eso se representa con la Dote Lenguas, que el personaje deberá adquirir por separado. Lingüística permite:</p><ul><li>A partir de una muestra suficientemente larga de texto, descifrar el significado básico de un idioma desconocido.</li><li>Identificar los idiomas más parecidos a un idioma desconocido.</li><li>Identificar idiomas artificiales o inventados por extraterrestres.</li><li>Encontrar significados ocultos en frases escritas en un idioma conocido que otros no pueden apreciar.</li><li>Identificar al autor de un texto si tiene acceso a otros textos del mismo autor.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!ilzHUJ7GTBFllXmb"
+}

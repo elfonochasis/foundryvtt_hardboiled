@@ -1,0 +1,27 @@
+{
+ "_id": "yOI5yQU5e7V9VZ8h",
+ "name": "Camisa elegante (hombre)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/ropa-camisa.svg",
+ "system": {
+  "categoria": "ropa",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "2",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "59S01neSGHydgH0X",
+ "sort": 7,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!yOI5yQU5e7V9VZ8h"
+}

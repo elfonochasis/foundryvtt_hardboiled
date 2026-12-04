@@ -1,0 +1,27 @@
+{
+ "_id": "3P5Q7LixenJhT2is",
+ "name": "Cámara ENG profesional (1980)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-video.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 5.0,
+  "coste": "300",
+  "notas": "Graba en cintas de 60 minutos (10 $) o 120 minutos (18 $), de mucha más calidad.",
+  "descripcion": "<p>Graba en cintas de 60 minutos (10 $) o 120 minutos (18 $), de mucha más calidad.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 24,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!3P5Q7LixenJhT2is"
+}

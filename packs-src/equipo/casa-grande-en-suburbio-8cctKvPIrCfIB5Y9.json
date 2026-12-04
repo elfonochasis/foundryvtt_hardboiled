@@ -1,0 +1,27 @@
+{
+ "_id": "8cctKvPIrCfIB5Y9",
+ "name": "Casa grande en suburbio",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/casa.svg",
+ "system": {
+  "categoria": "vivienda",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "40000",
+  "notas": "6 habitaciones, comedor, salón, cocina, despensa y 2 baños. Alquiler: 160 $/semana, 500 $/mes, 5000 $/año.",
+  "descripcion": "<p>6 habitaciones, comedor, salón, cocina, despensa y 2 baños. Alquiler: 160 $/semana, 500 $/mes, 5000 $/año.</p>"
+ },
+ "folder": "B9sHsphFmX8euTe7",
+ "sort": 27,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!8cctKvPIrCfIB5Y9"
+}

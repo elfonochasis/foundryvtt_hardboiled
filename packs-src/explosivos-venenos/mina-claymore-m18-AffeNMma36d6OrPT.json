@@ -1,0 +1,33 @@
+{
+ "_id": "AffeNMma36d6OrPT",
+ "name": "Mina Claymore (M18)",
+ "type": "explosivo",
+ "img": "systems/hardboiled/icons/explosivo-mina.svg",
+ "system": {
+  "radioPrincipal": 1,
+  "suerteMod": 10,
+  "danioPrincipal": "2d10",
+  "radioSecundario": 1,
+  "danioSecundario": "2d10",
+  "suerteSecundario": true,
+  "arrojadizo": false,
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0.2,
+  "notas": "1 metro en un ángulo de 60º. Suerte +10% o muerte; 2d10 si se supera. Radio secundario: Suerte +10% o 2d10, nada si se supera.",
+  "descripcion": "<p>1 metro en un ángulo de 60º. Suerte +10% o muerte; 2d10 si se supera. Radio secundario: Suerte +10% o 2d10, nada si se supera.</p><p>Arrojar un explosivo es arrojar un objeto que hace parábola: alcance (Vigor + Destreza) ÷ 10 metros. Este tipo de armamento es muy difícil de conseguir y manipular.</p>"
+ },
+ "folder": "nubHj5vbhlBD3Ve3",
+ "sort": 4,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!AffeNMma36d6OrPT"
+}

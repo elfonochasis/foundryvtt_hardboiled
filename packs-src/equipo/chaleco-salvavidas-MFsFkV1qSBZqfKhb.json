@@ -1,0 +1,27 @@
+{
+ "_id": "MFsFkV1qSBZqfKhb",
+ "name": "Chaleco salvavidas",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-salvavidas.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.7,
+  "coste": "4,5",
+  "notas": "+10% a Vigor para mantenerse a flote o +20% para nadar.",
+  "descripcion": "<p>+10% a Vigor para mantenerse a flote o +20% para nadar.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 18,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!MFsFkV1qSBZqfKhb"
+}

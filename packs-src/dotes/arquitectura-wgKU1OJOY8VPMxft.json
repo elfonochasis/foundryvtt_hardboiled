@@ -1,0 +1,28 @@
+{
+ "_id": "wgKU1OJOY8VPMxft",
+ "name": "Arquitectura",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-arquitectura.svg",
+ "system": {
+  "habilidades": [
+   "conocimientoAcademico"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Conocimiento Académico.</em></p><p>El personaje sabe cómo se planifican y construyen los edificios, tiene un amplio conocimiento de materiales y conoce las distintas construcciones que la humanidad ha erigido a lo largo de su historia. El personaje con esta Dote puede:</p><ul><li>Imaginar con relativa precisión lo que hay tras la siguiente esquina mientras explora una estructura desconocida.</li><li>Juzgar la calidad relativa de los materiales de construcción de una obra completa.</li><li>Identificar la edad de un edificio, estilo arquitectónico, uso original, historia y modificaciones.</li><li>Construir estructuras estables improvisadas.</li><li>Identificar elementos vitales para la integridad estructural de un edificio.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!wgKU1OJOY8VPMxft"
+}

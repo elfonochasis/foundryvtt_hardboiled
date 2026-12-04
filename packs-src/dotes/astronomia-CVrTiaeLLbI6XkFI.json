@@ -1,0 +1,28 @@
+{
+ "_id": "CVrTiaeLLbI6XkFI",
+ "name": "Astronomía",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-astronomia.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural.</em></p><p>Esta Dote representa el campo de conocimiento que estudia los cuerpos celestes y su movimiento. Un personaje que la posea puede:</p><ul><li>Descifrar textos astrológicos y astronómicos.</li><li>Predecir el movimiento de las constelaciones.</li><li>Identificar si un asesino está usando movimientos estelares como patrones para sus asesinatos.</li><li>Estudiar y desacreditar informes OVNI.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!CVrTiaeLLbI6XkFI"
+}

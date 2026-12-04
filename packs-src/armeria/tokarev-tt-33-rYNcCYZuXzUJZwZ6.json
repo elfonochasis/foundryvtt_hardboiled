@@ -1,0 +1,50 @@
+{
+ "_id": "rYNcCYZuXzUJZwZ6",
+ "name": "Tokarev TT-33",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+1",
+  "bocajarro": 6,
+  "alcance": 60,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 9,
+   "max": 9,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "550",
+  "peso": 0.9,
+  "anio": "1933",
+  "notas": "",
+  "descripcion": "<p>La TT-33 es una pistola semiautomática desarrollada por Fiódor Tókarev como pistola de dotación en el Ejército Rojo, llamada a reemplazar al revólver Nagant M1895, en uso desde la época del Imperio Ruso.</p><p>Externamente, la TT-33 es muy similar a la pistola FN Modelo 1903 diseñada por John Browning, pero también emplea el sistema de retroceso corto y un sistema de martillo y gatillo muy similar al usado en la Colt 1911 A1. Los ingenieros soviéticos también le añadieron otras características, como rieles de acerrojado alrededor de toda la circunferencia del cañón (no solamente en su parte superior) y otras tantas que facilitaban la producción y mantenimiento de la pistola. Incluso se llegaron a incorporar al armazón los labios de alimentación que habitualmente podemos encontrar en el cargador para así evitar daños y bloqueos en caso de introducirse un cargador deformado en la pistola.</p><p>La TT-33 está calibrada para el cartucho 7,62 x 25 Tokarev, que a su vez está basado en el 7,63 x 25 Mauser empleado en la pistola Mauser C-96. Debido a su capacidad de soportar las más duras condiciones, con una fiabilidad y robustez legendarias, una gran cantidad de pistolas Tokarev fueron producidas durante la Segunda Guerra Mundial y hasta bien entrados los años 50.</p><p>Vis Wz-35 La Vis WZ 35 es una pistola semiautomática de fabricación polaca para el calibre 9 × 19 mm, con un cargador de ocho balas. Esta arma comenzó a ser producida en la Fabryka Broni (Fábrica de Armas) en Radom en 1935, y fue adoptada como pistola estándar del Ejército Polaco un año después. Es considerada por muchos como una de las mejores armas de mano jamás producida, dada su fiabilidad y calidad.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 84,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!rYNcCYZuXzUJZwZ6"
+}

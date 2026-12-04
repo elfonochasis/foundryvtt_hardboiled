@@ -1,0 +1,57 @@
+{
+ "_id": "wE2XzEoylkneaJmV",
+ "name": "Médico",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-medico.svg",
+ "system": {
+  "requisito": "Perspicacia 60",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "",
+   "primerosAuxilios": "principal",
+   "ocultar": "",
+   "negociar": "secundaria",
+   "disparar": "",
+   "juego": "",
+   "liderazgo": "",
+   "supervivencia": "",
+   "vigilancia": "",
+   "humanidades": "secundaria",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "principal",
+   "preparacion": "secundaria",
+   "infiltracion": "",
+   "cienciaNatural": "principal",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Análisis de Datos, Antropología, Antropología Forense, Balística, Biología, Botánica, Burocracia, Consuelo, Detección de Mentiras, Entomología Forense, Fotografía, Idiomas, Investigar, Lengua de Plata, Medicina, Psicología Forense, Recogida de Pruebas, Química, Trivialidades",
+  "dotesFijas": "",
+  "numDotes": 8,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*2500",
+  "sueldo": "3000",
+  "descripcion": "<p>Los médicos son profesionales respetados, por regla general, aunque algunos individuos de moral distraída acaben cediendo a la ambición o a los vicios para apartar a un lado su ética profesional. Tipos así son también recurrentes en la novela criminal de investigación, ya se trate del buen doctor que salva a nuestro héroe en el momento más oportuno, o bien el internista borracho y adicto a la morfina que trafica con medicamentos, cuando no realiza intervenciones ilegales para el sindicato del crimen local. Sea como fuere, es un personaje que puede dar mucho juego, y cuyos conocimientos de medicina serán de mucha utilidad durante la partida.</p><p>Vamos con algunos ejemplos para glosar esta clase. Recordamos a la doctora Kay Scarpetta, forense trabajando en la ciudad de Richmond, Virginia, protagonista de las novelas firmadas por Patricia Cornwell (más de veinte ya publicadas). También contamos con la antropóloga forense Temperance Brennan, en las novelas de Kathy Reichs, y que servirían de inspiración al personaje homónimo presente en la serie de televisión Bones. Y seguimos con David Hunter, otro antropólogo forense que protagoniza las novelas de Simon Beckett. También Lincoln Rhyme, criminólogo y experto forense en las obras de Jeffery Deaver, algunas de las cuales han dado el salto a la gran pantalla, como El Coleccionista de Huesos, protagonizada por Denzel Washington.</p>"
+ },
+ "folder": null,
+ "sort": 17,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!wE2XzEoylkneaJmV"
+}

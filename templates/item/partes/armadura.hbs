@@ -1,0 +1,19 @@
+<div class="hb-renglones">
+  <div class="hb-renglon">
+    <label>Reducción al daño (RD)</label>
+    <input type="number" name="system.rd" value="{{system.rd}}" min="0" max="10">
+  </div>
+  <div class="hb-renglon">
+    <label>Puesta</label>
+    <input type="checkbox" name="system.equipada" {{checked system.equipada}}>
+  </div>
+  <div class="hb-renglon">
+    <label>Coste ($)</label>
+    <input type="text" name="system.coste" value="{{system.coste}}">
+  </div>
+  <div class="hb-renglon">
+    <label>Peso (kg)</label>
+    <input type="number" name="system.peso" value="{{system.peso}}" min="0" step="0.1">
+  </div>
+</div>
+<p class="hb-nota-maquina">Cada punto de RD resta 1d10 al daño antes de tirarlo, pero nunca anula los bonificadores numéricos ni la Pegada. Requiere activar la regla opcional de armaduras.</p>

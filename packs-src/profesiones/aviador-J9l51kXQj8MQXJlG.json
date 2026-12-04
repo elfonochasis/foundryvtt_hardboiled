@@ -1,0 +1,57 @@
+{
+ "_id": "J9l51kXQj8MQXJlG",
+ "name": "Aviador",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-aviador.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "secundaria",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "",
+   "negociar": "",
+   "disparar": "principal",
+   "juego": "secundaria",
+   "liderazgo": "secundaria",
+   "supervivencia": "principal",
+   "vigilancia": "",
+   "humanidades": "secundaria",
+   "explosivos": "secundaria",
+   "disfraz": "",
+   "mantenimiento": "secundaria",
+   "presencia": "",
+   "hurtar": "",
+   "pilotar": "principal",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "",
+   "preparacion": "secundaria",
+   "infiltracion": "",
+   "cienciaNatural": "secundaria",
+   "persuasion": ""
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Astronomía, Botánica, Callejeo, Demoliciones, Espionaje, Fabricar, Flirtear, Fotografía, Geología, Idiomas, Jerga Militar, Mecánica de Vehículos, Medicina, Química, Tozudo, Vigilancia Electrónica",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "2d10*500",
+  "posesiones": "3d10*1500",
+  "sueldo": "4000",
+  "descripcion": "<p>El 17 de diciembre de 1903 fue, sin lugar a dudas, un día importante en la historia tecnológica de la humanidad. Ese día los hermanos Wright consiguieron realizar con éxito el primer vuelo con una aeronave más pesada que el aire propulsada de manera autónoma. Esta significativa efeméride marcaría el pistoletazo de salida para el fulgurante desarrollo de la aviación, que recibiría un nuevo impulso gracias a la Primera Guerra Mundial, produciéndose importantes avances en el período de entreguerras con la aparición de las primeras líneas aéreas comerciales.</p><p>Durante este período apasionante, aquellos lo suficientemente arrojados para pilotar estas prodigiosas máquinas eran considerados poco menos que héroes. Uno de los más notorios no fue otro que Charles Lindbergh que, en su monoplano de un solo motor bautizado como Spirit of Saint Louis, despegó del aeródromo Roosevelt (Long Island, Ciudad de Nueva York) el 20 de mayo de 1927 y tras un vuelo de 33 horas y 32 minutos, aterrizó en el aeropuerto de Le Bourget, cercano a París.</p><p>Otra personalidad descollante en este campo fue Amelia Earhart, que se convertiría en la primera mujer en realizar un vuelo transatlántico en solitario en 1932.</p>"
+ },
+ "folder": null,
+ "sort": 5,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!J9l51kXQj8MQXJlG"
+}

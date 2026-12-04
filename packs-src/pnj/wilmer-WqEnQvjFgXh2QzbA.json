@@ -1,0 +1,219 @@
+{
+ "_id": "WqEnQvjFgXh2QzbA",
+ "name": "Wilmer",
+ "type": "pnj",
+ "img": "systems/hardboiled/icons/actor-pnj.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 65
+   },
+   "destreza": {
+    "value": 63
+   },
+   "perspicacia": {
+    "value": 42
+   },
+   "carisma": {
+    "value": 63
+   },
+   "suerte": {
+    "value": 20
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 66,
+    "tipo": ""
+   },
+   "pelear": {
+    "value": 56,
+    "tipo": ""
+   },
+   "primerosAuxilios": {
+    "value": 0,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 68,
+    "tipo": ""
+   },
+   "negociar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disparar": {
+    "value": 80,
+    "tipo": ""
+   },
+   "juego": {
+    "value": 0,
+    "tipo": ""
+   },
+   "liderazgo": {
+    "value": 37,
+    "tipo": ""
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 80,
+    "tipo": ""
+   },
+   "humanidades": {
+    "value": 0,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 59,
+    "tipo": ""
+   },
+   "hurtar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 61,
+    "tipo": ""
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 0,
+    "tipo": ""
+   },
+   "infiltracion": {
+    "value": 48,
+    "tipo": ""
+   },
+   "cienciaNatural": {
+    "value": 0,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 29,
+    "tipo": ""
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "<p>Jefe de los matones del Gordo, leal hasta la ceguera.</p>",
+  "tipo": "secundario",
+  "profesionNombre": "",
+  "nivel": 0,
+  "pv": {
+   "value": 57,
+   "max": 57
+  },
+  "equipoTexto": "Walther PPK (Daño 2d10+3, Alcance 8/60, Munición 8, +10% Ocultar)."
+ },
+ "items": [
+  {
+   "_id": "z9jm5sQW8gxSjIg5",
+   "name": "Walther PPK",
+   "type": "arma",
+   "img": "systems/hardboiled/icons/arma-pistola.svg",
+   "system": {
+    "tipo": "pistola",
+    "danio": "2d10+3",
+    "bocajarro": 8,
+    "alcance": 60,
+    "alcanceCuerpo": 1,
+    "municion": {
+     "value": 8,
+     "max": 8,
+     "texto": ""
+    },
+    "cdf": {
+     "corta": 0,
+     "media": 0,
+     "vaciar": 0
+    },
+    "encasquilla": 99,
+    "encasquillada": false,
+    "reduccion": 0,
+    "dobleCanon": false,
+    "parada": 0,
+    "ocultar": 10,
+    "penalizador": 0,
+    "dosManos": false,
+    "equipada": true,
+    "coste": "500",
+    "peso": 0.6,
+    "anio": "1930",
+    "notas": "+10% Ocultar",
+    "descripcion": ""
+   },
+   "folder": null,
+   "sort": 92,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!WqEnQvjFgXh2QzbA.z9jm5sQW8gxSjIg5"
+  }
+ ],
+ "effects": [],
+ "folder": "ja908DCXhUjaYZQT",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Wilmer",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-pnj.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": false
+  }
+ },
+ "_key": "!actors!WqEnQvjFgXh2QzbA"
+}

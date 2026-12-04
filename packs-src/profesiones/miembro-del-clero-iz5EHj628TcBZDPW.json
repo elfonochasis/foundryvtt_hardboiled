@@ -1,0 +1,57 @@
+{
+ "_id": "iz5EHj628TcBZDPW",
+ "name": "Miembro del clero",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-clero.svg",
+ "system": {
+  "requisito": "Perspicacia 50",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "",
+   "negociar": "secundaria",
+   "disparar": "",
+   "juego": "",
+   "liderazgo": "secundaria",
+   "supervivencia": "secundaria",
+   "vigilancia": "",
+   "humanidades": "principal",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "principal",
+   "preparacion": "secundaria",
+   "infiltracion": "",
+   "cienciaNatural": "secundaria",
+   "persuasion": "principal"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Análisis de Documentos, Análisis de Textos, Antropología, Arqueología, Arquitectura, Astronomía, Biología, Botánica, Consuelo, Derecho, Detección de Mentiras, Historia, Historia del Arte, Idiomas, Investigar, Lengua de Plata, Psicología Forense, Recogida de Pruebas, Trivialidades",
+  "dotesFijas": "Religión Comparada",
+  "numDotes": 6,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*1500",
+  "sueldo": "1000",
+  "descripcion": "<p>Puede que a algunos de nuestros lectores resulte llamativa la inclusión de este arquetipo en Hardboiled. Pues bien, como sabrán algunos de ustedes, los más irredentos aficionados al género, esta clase de personaje también es recurrente. Uno de los más recordados personajes literarios, el sin par Padre J. Brown obra de G. K. Chesterton, es protagonista de innumerables relatos. En ellos, la sagacidad del este párroco genial, su vasta cultura y carácter práctico, lo convierten en un astuto detective capaz de resolver los más enrevesados casos. Solo por ello podríamos justificar la incorporación de este tipo de personaje.</p><p>Aunque la literatura ha aportado otros individuos no menos formidables, como la hermana Fidelma, creación de Peter Tremayne; o el monje benedictino gales fray Cadfael, obra de Ellis Peters (seudónimo de Edith M. Pargeter), que ha protagonizado más de 19 novelas y una serie de televisión.</p><p>Recordemos también al padre Dowling, que contaría con una serie de televisión creada por la cadena estadounidense NBC, a su vez basada, aunque con licencias, en las andanzas del personaje novelesco ideado por Ralph McInerny, que protagonizaría 29 libros, quien dijo considerar a su detective aficionado como un humilde heredero del propio Brown.</p><p>No olvidemos al obispo John Blackwood &quot;Blackie&quot; Ryan, creado por Andrew Greely, que escribiría 17 novelas protagonizadas por este habilidoso e inteligente pequeño gran hombre.</p><p>Pero, si nos lo permiten, no podríamos concluir este breve resumen sin hacer mención al que creo es uno de los más interesantes personajes en esta categoría: Guillermo de Baskerville, protagonista de la fabulosa novela de El Nombre de la Rosa, de Umberto Eco.</p>"
+ },
+ "folder": null,
+ "sort": 18,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!iz5EHj628TcBZDPW"
+}

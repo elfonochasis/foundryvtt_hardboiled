@@ -1,0 +1,27 @@
+{
+ "_id": "wStGzal8d8pbTmLR",
+ "name": "Cantimplora",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-cantimplora.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.5,
+  "coste": "1",
+  "notas": "Puede llevar un litro de líquido (1,5 kg llena).",
+  "descripcion": "<p>Puede llevar un litro de líquido (1,5 kg llena).</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 12,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!wStGzal8d8pbTmLR"
+}

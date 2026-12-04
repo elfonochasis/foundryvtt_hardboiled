@@ -1,0 +1,27 @@
+{
+ "_id": "mK4BDW6QRvu6LSX6",
+ "name": "Micrófono parabólico",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-parabolico.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 1.2,
+  "coste": "45",
+  "notas": "Escucha conversaciones hasta 100 metros sin obstáculos.",
+  "descripcion": "<p>Escucha conversaciones hasta 100 metros sin obstáculos.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 51,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!mK4BDW6QRvu6LSX6"
+}

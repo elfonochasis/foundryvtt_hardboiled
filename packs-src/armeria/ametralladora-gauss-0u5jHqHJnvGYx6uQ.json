@@ -1,0 +1,50 @@
+{
+ "_id": "0u5jHqHJnvGYx6uQ",
+ "name": "Ametralladora Gauss",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-rayos.svg",
+ "system": {
+  "tipo": "futurista",
+  "danio": "6d10",
+  "bocajarro": 10,
+  "alcance": 1000,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 160,
+   "max": 160,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 40,
+   "vaciar": 80
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "3000",
+  "peso": 10.0,
+  "anio": "",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "Er52kaFgje7caE3O",
+ "sort": 174,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!0u5jHqHJnvGYx6uQ"
+}

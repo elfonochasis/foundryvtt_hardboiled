@@ -1,0 +1,27 @@
+{
+ "_id": "TMbeuCd7EQmG2tXp",
+ "name": "Traje de calidad media",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/ropa-traje.svg",
+ "system": {
+  "categoria": "ropa",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "30",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "59S01neSGHydgH0X",
+ "sort": 1,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!TMbeuCd7EQmG2tXp"
+}

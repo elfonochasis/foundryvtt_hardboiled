@@ -1,0 +1,28 @@
+{
+ "_id": "TSWxtiYLG4CPEB77",
+ "name": "Antropología",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-antropologia.svg",
+ "system": {
+  "habilidades": [
+   "conocimientoAcademico"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Conocimiento Académico.</em></p><p>El personaje con esta Dote es un experto en el estudio de las culturas humanas, desde la Prehistoria hasta la era de Internet. Usar esta Dote permite:</p><ul><li>Identificar artefactos y rituales de culturas existentes.</li><li>Describir las costumbres de un grupo extranjero o subcultura local.</li><li>Extrapolar las prácticas de una cultura desconocida a partir de ejemplos similares.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!TSWxtiYLG4CPEB77"
+}

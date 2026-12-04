@@ -1,0 +1,50 @@
+{
+ "_id": "DVlYhT9OR10blkws",
+ "name": "MG 34",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+3",
+  "bocajarro": 2,
+  "alcance": 1200,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 75,
+   "max": 75,
+   "texto": "75 o cinta de balas externa"
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 37,
+   "vaciar": 75
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "4800",
+  "peso": 20.0,
+  "anio": "1934",
+  "notas": "",
+  "descripcion": "<p>La MG 34 era una ametralladora media alemana que comenzó a ser fabricada y aceptada para servicio en 1934. Las primeras unidades se distribuyeron en 1935. Era una ametralladora refrigerada por aire que disparaba munición 7,92 x 57 Mauser y tenía un funcionamiento similar a otras ametralladoras medias.</p><p>Fue diseñada para emplearse tanto como ametralladora ligera de sección como para tareas mayores, siendo un ejemplo temprano de ametralladora de propósito general. Como arma ligera, se pensó equiparla con un bípode y un tambor para 75 proyectiles. Como ametralladora pesada estaba montada en un trípode y utilizaba cintas de munición. En la práctica, la infantería solo usaba la versión de bípode, lo que dio como resultado un arma media de apoyo. Durante la Segunda Guerra Mundial, sería sustituida por la MG 42.</p><p>MG 42 La MG 42 es una ametralladora media desarrollada por Alemania que entró en servicio en 1942, durante la Segunda Guerra Mundial. Esta arma, creada para sustituir a la MG 34, utilizaba munición de calibre 7,92x57 mm. Ambas ametralladoras continuarían fabricándose hasta el final de la guerra.</p><p>La MG 42 posiblemente tenía la cadencia de tiro más alta entre las ametralladoras medias de un único cañón y un expediente probado de fiabilidad, durabilidad y simplicidad. Además de ser fácil de usar por la tropa, consiguió la reputación de ser una de las mejores ametralladoras creadas.</p><p>Los diseños más modernos, como las M60 y FN MAG, suelen ser comparados con la MG 42, ya que se trata de un buen ejemplo de ametralladora de propósito general. El linaje de la MG 42 continuó tras la derrota de la Alemania nazi, siendo la base de la casi idéntica MG1, así como de la siguiente y mejorada MG2, que se transformó en la MG3. También se realizó la variante MG 42/59; esta y la MG3 formaron parte del arsenal de muchos ejércitos durante la Guerra Fría y sigue en servicio en el siglo XXI.</p>"
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 134,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!DVlYhT9OR10blkws"
+}

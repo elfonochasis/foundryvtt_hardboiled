@@ -1,0 +1,28 @@
+{
+ "_id": "GEfHWsaY44aihDbx",
+ "name": "Análisis de Textos",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-textos.svg",
+ "system": {
+  "habilidades": [
+   "humanidades"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades.</em></p><p>Al estudiar el contenido de un texto (como contraposición al estudio de las características físicas del documento) el personaje con esta Dote puede obtener información fiable sobre su autoría, pudiendo llegar a :</p><ul><li>Determinar si un texto anónimo es el trabajo de un autor conocido (para lo que requiere también tener muestras de su trabajo).</li><li>Determinar la época en la que se escribió un texto.</li><li>Identificar la región y nivel de educación del escritor.</li><li>Diferenciar un trabajo real de un autor de uno falso.</li><li>Determinar si el texto tiene mensajes ocultos (que requerirán un control de Conocimiento Académico o tener la Dote Investigativa Criptografía para descifrarlo).</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!GEfHWsaY44aihDbx"
+}

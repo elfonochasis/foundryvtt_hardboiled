@@ -1,0 +1,50 @@
+{
+ "_id": "53GEb86AwY7aMDqA",
+ "name": "Beretta 1915",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+5",
+  "bocajarro": 10,
+  "alcance": 50,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "350",
+  "peso": 0.8,
+  "anio": "1915",
+  "notas": "",
+  "descripcion": "<p>La 1915 fue, en propiedad, la primera pistola semiautomática fabricada por la casa italiana Beretta. Debido a la escasez de armamento, fue adoptada por el Ejército Italiano durante la Primera Guerra Mundial y se convirtió en un modelo muy popular. Tal es así que se mantuvo en servicio hasta la Segunda Guerra Mundial, cuando ya existían otros modelos más modernos. Disponía de un cargador para ocho cartuchos. Esta pistola se fabricó en dos versiones, una primera más numerosa que empleaba el calibre 7,65 Browning, y una segunda recamarada para el 9 mm Parabellum.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 47,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!53GEb86AwY7aMDqA"
+}

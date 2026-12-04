@@ -1,0 +1,30 @@
+{
+ "_id": "rl4Url4BQys6TluR",
+ "name": "Amanita phalloides",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-seta.svg",
+ "system": {
+  "modVigor": -20,
+  "efectoSupera": "−20% a la acción por dolor intestinal y náuseas.",
+  "danioSupera": "",
+  "efectoFalla": "Control de Suerte a −20% o muerte. Si se supera, diarrea y malestar 1 día, −30% a la acción.",
+  "danioFalla": "",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor (-20%).</p><p><strong>Si lo supera:</strong> −20% a la acción por dolor intestinal y náuseas.</p><p><strong>Si falla:</strong> Control de Suerte a −20% o muerte. Si se supera, diarrea y malestar 1 día, −30% a la acción.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!rl4Url4BQys6TluR"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "nVCZjhZsXDxBGAr8",
+ "name": "Detectores químicos en papel",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-pruebas.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.5,
+  "coste": "5",
+  "notas": "Papeles que cambian de color ante ciertos químicos.",
+  "descripcion": "<p>Papeles que cambian de color ante ciertos químicos.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 31,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!nVCZjhZsXDxBGAr8"
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "NLjDjq9W3f1HSYDk",
+ "name": "Chaleco antibalas moderno",
+ "type": "armadura",
+ "img": "systems/hardboiled/icons/item-armadura.svg",
+ "system": {
+  "rd": 2,
+  "equipada": false,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>RD 2. Armadura de metal o chaleco antibalas moderno.</p><p>Cada punto de RD resta 1d10 al daño, pero nunca anula los bonificadores numéricos ni la Pegada.</p>"
+ },
+ "folder": "nRtXq83mgKeEHPty",
+ "sort": 1,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!NLjDjq9W3f1HSYDk"
+}

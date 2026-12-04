@@ -1,0 +1,27 @@
+{
+ "_id": "SUAp3LCeZbEuWChT",
+ "name": "Esposas",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-esposas.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.8,
+  "coste": "15",
+  "notas": "En los pies: movimiento a la mitad. En las manos: −30% a acciones con las manos. Cerradura de baja calidad.",
+  "descripcion": "<p>En los pies: movimiento a la mitad. En las manos: −30% a acciones con las manos. Cerradura de baja calidad.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 38,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!SUAp3LCeZbEuWChT"
+}

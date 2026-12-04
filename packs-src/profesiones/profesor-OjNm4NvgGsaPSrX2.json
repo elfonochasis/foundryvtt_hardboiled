@@ -1,0 +1,57 @@
+{
+ "_id": "OjNm4NvgGsaPSrX2",
+ "name": "Profesor",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-profesor.svg",
+ "system": {
+  "requisito": "Perspicacia 70",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "",
+   "negociar": "secundaria",
+   "disparar": "",
+   "juego": "",
+   "liderazgo": "",
+   "supervivencia": "secundaria",
+   "vigilancia": "",
+   "humanidades": "principal",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "secundaria",
+   "presencia": "secundaria",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "principal",
+   "preparacion": "secundaria",
+   "infiltracion": "",
+   "cienciaNatural": "principal",
+   "persuasion": "principal"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Análisis de Datos, Análisis de Documentos, Análisis de Textos, Antropología, Antropología Forense, Arqueología, Arquitectura, Astronomía, Biología, Botánica, Burocracia, Consuelo, Derecho, Entomología Forense, Fabricar, Fotografía, Geología, Historia, Historia del Arte, Idiomas, Investigar, Lingüística, Medicina, Ocultismo, Psicología Forense, Química, Religión Comparada, Trivialidades",
+  "dotesFijas": "",
+  "numDotes": 7,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*1500",
+  "sueldo": "1000",
+  "descripcion": "<p>Otra profesión relevante, también presente en no pocas obras literarias. El sabio y ecuánime docente, maestro, docto en muy diversos saberes, dotado, las más de las veces, de una fina inteligencia, sentido común y, por qué no, fortaleza de carácter e incluso física, a pesar de su aspecto de rata de biblioteca. De hecho, quién no recuerda al doctor Jones que, aparte de arqueólogo, es profesor en la universidad de Barnett. Como también lo fue su padre, Henry Jones Sr.</p><p>Y hay más ejemplos, sin ir más lejos los conocidos como Los 3 Evangelistas, un trío de profesores, historiadores para más señas: Marc, Mathias y Lucien, protagonistas de las novelas de Fred Vargas (seudónimo de Frédérique Audoin-Rouzeau). En esta misma línea, podríamos citar al también profesor de historia en la universidad de Hamburgo, Josef Maria Stachelmann, de las novelas de Christian von Ditfurth. Asimismo al profesor y lexicógrafo, el doctor Gideon Fell, creado por John Dickson Carr, es un colaborador habitual de la policía. También la profesora Hildegarde Winters, ideada por Stuart Palmer, que vive y trabaja en Nueva York.</p><p>Y el físico Manabu Yukawa, de Keigo Higashino, en Tokio, también colabora de forma ocasional con la policía asesorando a los agentes en los más intrincados casos. Seguimos con el profesor de literatura Gervasen Fen, de Edmund Crispin, que vive en Oxford. Y acabamos con la bibliotecaria de Lawrenceton, cerca de Atlanta, Aurora “Roe” Teagarden, obra de Charlaine Harris.</p>"
+ },
+ "folder": null,
+ "sort": 21,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!OjNm4NvgGsaPSrX2"
+}

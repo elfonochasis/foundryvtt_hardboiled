@@ -1,0 +1,50 @@
+{
+ "_id": "D2x28tB7PLn5zGcW",
+ "name": "MP 40",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-subfusil.svg",
+ "system": {
+  "tipo": "subfusil",
+  "danio": "3d10+2",
+  "bocajarro": 4,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 32,
+   "max": 32,
+   "texto": "32 o 64"
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 22,
+   "vaciar": 45
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "950",
+  "peso": 4.0,
+  "anio": "1940",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "s4MUmdHFpFgsapTz",
+ "sort": 121,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!D2x28tB7PLn5zGcW"
+}

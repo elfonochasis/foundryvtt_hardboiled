@@ -1,0 +1,50 @@
+{
+ "_id": "kDSQVMPxhz1C2ONG",
+ "name": "Mannlicher M1901",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+4",
+  "bocajarro": 5,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "500",
+  "peso": 1.1,
+  "anio": "1901",
+  "notas": "",
+  "descripcion": "<p>La M1901 Mannlicher es una de las primeras pistolas semiautomáticas aparecidas, partiendo de un sencillo pero efectivo diseño. Cuando se introdujo comercialmente en 1901, fue calibrada para un cartucho de fabricación especial denominado 7,63 mm Mannlicher, designado en Alemania como 7,65 mm Mannlicher. El cargador del arma podía acoger hasta ocho proyectiles.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 72,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!kDSQVMPxhz1C2ONG"
+}

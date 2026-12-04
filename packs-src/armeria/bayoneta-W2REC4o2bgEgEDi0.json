@@ -1,0 +1,50 @@
+{
+ "_id": "W2REC4o2bgEgEDi0",
+ "name": "Bayoneta",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-bayoneta.svg",
+ "system": {
+  "tipo": "cuerpoDos",
+  "danio": "2d10",
+  "bocajarro": 0,
+  "alcance": 0,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 101,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "0,3",
+  "peso": 0.2,
+  "anio": "",
+  "notas": "Puede usarse como cuchillo si no se engarza en un arma.",
+  "descripcion": "<p>Puede usarse como cuchillo si no se engarza en un arma.</p>"
+ },
+ "folder": "XDTnrs5Ie3CzxtXR",
+ "sort": 25,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!W2REC4o2bgEgEDi0"
+}

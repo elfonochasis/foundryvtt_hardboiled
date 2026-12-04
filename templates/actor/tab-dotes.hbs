@@ -1,0 +1,49 @@
+<section class="tab hb-tab {{tab.cssClass}}" data-group="primary" data-tab="dotes">
+  {{#if profesion}}
+  <div class="hb-bloque hb-profesion">
+    <h3 class="hb-rotulo">
+      {{profesion.nombre}}
+      <span class="hb-rotulo-nota">Dotes de la profesión · escoge {{profesion.numDotes}} · llevas {{profesion.dotesElegidas}}</span>
+    </h3>
+    {{#if profesion.eleccion}}<p class="hb-nota-maquina">{{profesion.eleccion}}</p>{{/if}}
+    <ul class="hb-etiquetas">
+      {{#each profesion.dotes}}
+      <li class="hb-etiqueta {{#if tiene}}tiene{{/if}}">
+        {{#if tiene}}{{nombre}}{{else}}<a data-action="anadirDote" data-nombre="{{nombre}}" title="Añadir al expediente">{{nombre}}</a>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+  </div>
+  {{/if}}
+
+  <div class="hb-bloque">
+    <h3 class="hb-rotulo">
+      Dotes Investigativas
+      <span class="hb-rotulo-nota">Éxito automático si buscas en el lugar adecuado</span>
+      {{#if editable}}
+      <a class="hb-rotulo-accion" data-action="abrirCompendio" data-pack="dotes" title="Abrir el compendio"><i class="fa-solid fa-book-open"></i></a>
+      <a class="hb-rotulo-accion" data-action="crearItem" data-tipo="dote" title="Crear Dote"><i class="fa-solid fa-plus"></i></a>
+      {{/if}}
+    </h3>
+    {{#if dotes.length}}
+    <ul class="hb-fichas">
+      {{#each dotes}}
+      <li class="hb-ficha-dote {{#if sinHabilidad}}sin-habilidad{{/if}}" data-item-id="{{id}}" draggable="true">
+        <img src="{{img}}" alt="">
+        <div class="hb-ficha-dote-texto">
+          <a class="hb-ficha-dote-nombre" data-action="editarItem">{{nombre}}</a>
+          <span class="hb-ficha-dote-habs">
+            {{#each habilidades}}{{label}} {{valor}}%{{#unless @last}} · {{/unless}}{{/each}}
+          </span>
+          {{#if resiste}}<span class="hb-ficha-dote-resiste">Resiste con {{resiste}}</span>{{/if}}
+        </div>
+        <button type="button" class="hb-boton-sello" data-action="usarItem" title="Usar la Dote">Pista</button>
+        {{#if @root.editable}}<a class="hb-x" data-action="borrarItem" title="Eliminar"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+    {{else}}
+    <p class="hb-vacio-bloque">Sin Dotes. Arrastra Dotes desde el compendio o elígelas de la lista de la profesión.</p>
+    {{/if}}
+  </div>
+</section>

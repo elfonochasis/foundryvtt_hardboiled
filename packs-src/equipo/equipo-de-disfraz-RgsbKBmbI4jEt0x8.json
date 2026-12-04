@@ -1,0 +1,27 @@
+{
+ "_id": "RgsbKBmbI4jEt0x8",
+ "name": "Equipo de disfraz",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-disfraz.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 12.0,
+  "coste": "15",
+  "notas": "Permite alterar la apariencia hasta 10 veces.",
+  "descripcion": "<p>Permite alterar la apariencia hasta 10 veces.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 34,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!RgsbKBmbI4jEt0x8"
+}

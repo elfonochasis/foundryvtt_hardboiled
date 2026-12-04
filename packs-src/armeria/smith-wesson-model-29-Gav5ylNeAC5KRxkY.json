@@ -1,0 +1,50 @@
+{
+ "_id": "Gav5ylNeAC5KRxkY",
+ "name": "Smith & Wesson Model 29",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+6",
+  "bocajarro": 5,
+  "alcance": 160,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "700",
+  "peso": 1.4,
+  "anio": "1955",
+  "notas": "revólver .44 Magnum",
+  "descripcion": ""
+ },
+ "folder": "cBSOf9QgbJ1p8OXK",
+ "sort": 166,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Gav5ylNeAC5KRxkY"
+}

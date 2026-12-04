@@ -1,0 +1,28 @@
+{
+ "_id": "0Y0aqv9MNpQUlYcy",
+ "name": "Religión Comparada",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-religion.svg",
+ "system": {
+  "habilidades": [
+   "humanidades"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades.</em></p><p>Los personajes con esta Dote conocen en profundidad todo tipo de creencias e ideologías religiosas, tanto antiguas como modernas, aunque por lo general están centrados en una religión en concreto. Permite:</p><ul><li>Proporcionar información sobre prácticas y creencias religiosas.</li><li>Citar fragmentos relevantes de los principales textos sagrados.</li><li>Reconocer nombres y atributos de diversos santos o dioses, y otros objetos de adoración y veneración.</li><li>Identificar si una práctica o ritual religioso es ortodoxo o herético.</li><li>Simular (o en algunas tradiciones, oficiar) una ceremonia religiosa.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!0Y0aqv9MNpQUlYcy"
+}

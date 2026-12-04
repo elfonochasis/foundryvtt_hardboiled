@@ -1,0 +1,474 @@
+{
+ "_id": "sIbi7sYK2o2G23bQ",
+ "name": "Jules Popeau",
+ "type": "investigador",
+ "img": "systems/hardboiled/icons/actor-investigador.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 56
+   },
+   "destreza": {
+    "value": 65
+   },
+   "perspicacia": {
+    "value": 91
+   },
+   "carisma": {
+    "value": 77
+   },
+   "suerte": {
+    "value": 30
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 0,
+    "tipo": ""
+   },
+   "pelear": {
+    "value": 54,
+    "tipo": ""
+   },
+   "primerosAuxilios": {
+    "value": 43,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 45,
+    "tipo": ""
+   },
+   "negociar": {
+    "value": 80,
+    "tipo": "principal"
+   },
+   "disparar": {
+    "value": 45,
+    "tipo": ""
+   },
+   "juego": {
+    "value": 0,
+    "tipo": ""
+   },
+   "liderazgo": {
+    "value": 71,
+    "tipo": "principal"
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 70,
+    "tipo": ""
+   },
+   "humanidades": {
+    "value": 70,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 73,
+    "tipo": "principal"
+   },
+   "hurtar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 25,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 83,
+    "tipo": ""
+   },
+   "conocimientoAcademico": {
+    "value": 57,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 0,
+    "tipo": ""
+   },
+   "infiltracion": {
+    "value": 65,
+    "tipo": ""
+   },
+   "cienciaNatural": {
+    "value": 45,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 98,
+    "tipo": "principal"
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "",
+  "pv": {
+   "value": 55,
+   "tirada": 5,
+   "dados": 1,
+   "ajuste": 0
+  },
+  "px": {
+   "total": 100,
+   "gastado": 0
+  },
+  "edad": "adulto",
+  "detalles": {
+   "edad": "",
+   "altura": "",
+   "peso": "",
+   "origen": "",
+   "epoca": "",
+   "apariencia": ""
+  },
+  "dinero": {
+   "ahorros": 0,
+   "efectivo": 0,
+   "posesiones": 0
+  },
+  "biografia": ""
+ },
+ "items": [
+  {
+   "_id": "jW8bxPTIrCc7Te3g",
+   "name": "Diletante",
+   "type": "profesion",
+   "img": "systems/hardboiled/icons/prof-diletante.svg",
+   "system": {
+    "requisito": "",
+    "edad": "adulto",
+    "habilidades": {
+     "conducir": "",
+     "pelear": "",
+     "primerosAuxilios": "",
+     "ocultar": "",
+     "negociar": "principal",
+     "disparar": "",
+     "juego": "",
+     "liderazgo": "principal",
+     "supervivencia": "",
+     "vigilancia": "",
+     "humanidades": "",
+     "explosivos": "",
+     "disfraz": "",
+     "mantenimiento": "",
+     "presencia": "principal",
+     "hurtar": "",
+     "pilotar": "",
+     "montar": "",
+     "percepcion": "",
+     "conocimientoAcademico": "",
+     "preparacion": "",
+     "infiltracion": "",
+     "cienciaNatural": "",
+     "persuasion": "principal"
+    },
+    "eleccion": "Escoge 10 Habilidades que no sean principales como Habilidades secundarias. Adulación y Alta Sociedad son obligatorias. Escoge Negociación o Negociador Innato y otras 3 Dotes relacionadas con tus Habilidades.",
+    "dotes": "Adulación, Alta Sociedad, Análisis de Datos, Análisis de Documentos, Análisis de Textos, Antropología, Antropología Forense, Arqueología, Arquitectura, Astronomía, Balística, Biología, Botánica, Burocracia, Callejeo, Cerrajería, Consuelo, Contabilidad Forense, Criptografía, Demoliciones, Derecho, Detección de Mentiras, Entomología Forense, Espionaje, Fabricar, Flirtear, Fotografía, Geología, Hipnosis, Historia, Historia del Arte, Historia Oral, Huellas Dactilares, Idiomas, Imitar, Interrogatorio, Intimidación, Investigar, Jerga Militar, Jerga Policial, Jugador Profesional, Lengua de Plata, Líder Innato, Lingüística, Mecánica de Vehículos, Medicina, Negociación, Negociador Innato, Ocultismo, Psicología Forense, Química, Recogida de Pruebas, Religión Comparada, Robar Coches, Tozudo, Trivialidades, Vigilancia Electrónica",
+    "dotesFijas": "Adulación, Alta Sociedad",
+    "numDotes": 4,
+    "ahorros": "2d10*1000",
+    "posesiones": "2d10*5000",
+    "sueldo": "5000",
+    "descripcion": "<p>Otro personaje recurrente del género es el diletante. Generalmente se trata de un individuo pudiente y ocioso, tal vez un rico hacendado o heredero de cascos ligeros, que gusta de las bellas artes y la contemplación, y se solaza en cultivar de manera no profesional algún campo del saber.</p><p>Quizás uno de los más célebres diletantes de la literatura de género no sea otro que la señorita Jane Marple, personaje creado por Agatha Christie, ejemplo paradigmático del investigador aficionado, cuya experiencia vital y fino conocimiento de la naturaleza humana la asisten para descubrir la verdad en los más complicados casos. En esta misma línea, aunque salvando las distancias, tenemos a las tres ancianas, Siiri, Irma y Anna- Lissa, protagonistas de las novelas de Minna Lindgren. Recordemos también el conocido como Club de los Viudos Negros (Isaac Asimov), un heterogéneo grupo de amigos que se reúnen puntualmente una vez al mes en el restaurante Milano de Nueva York para resolver los más intrincados casos. Y unos pocos ejemplos más como la señora Puck Ekstedt y su marido, que ayudan a la policía sueca a resolver casos en las más de cuarenta novelas escritas por Maria Lang.</p><p>Aunque, con su permiso, no podemos dejar de citar al que consideramos el epítome del investigador diletante: el gran Philo Vance, obra de S.S. Van Dine, protagonista de doce magníficas novelas de misterio y un puñado de películas. Vance es un personaje que puede llegar a resultar irritante, debido a su altivez, carácter desenvuelto, su esnobismo recalcitrante, aspecto y maneras atildadas en grado sumo. La arrogancia semoviente, podría decirse. Con todo, su inteligencia y sagacidad no tienen paragón.</p><p>En cierto modo parecido a Vance, tenemos al señor Potter que creara Rae Foley, como un rico heredero joven que disfruta investigando crímenes. Y en esta misma línea también descubrimos al igualmente atildado lord Peter Wimsey, creado por Dorothy Sayers.</p><p>También sería necesario nombrar a los detectives aficionados juveniles, que bien podrían encajar en esta categoría, como Nancy Drew, personaje femenino creado por Edward Stratemeyer, también creador de los Hardy Boys y Tom Swift. Nancy Drew es una detective de unos 16 años de edad que vive en River Heights, junto con su padre, el abogado Carson Drew, y su ama de llaves, Hannah Gruen. Su madre murió cuando ella tenía solamente tres años. Nuestra chica ocupa su tiempo resolviendo misterios, algunos de ellos surgen a su paso de forma casual y otros como parte de uno de los casos de su padre. En la mayoría de sus aventuras le acompañan sus dos mejores amigas, Bess Marvin y George Fayne, y ocasionalmente su novio Ned Nickerson.</p>"
+   },
+   "folder": null,
+   "sort": 10,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!sIbi7sYK2o2G23bQ.jW8bxPTIrCc7Te3g"
+  },
+  {
+   "_id": "WCnm7H7e5u9HbCGx",
+   "name": "Adulación",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-adulacion.svg",
+   "system": {
+    "habilidades": [
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión.</em></p><p>El investigador es bueno consiguiendo que la gente le ayude, y logra esto a base de halagarlos, algo que pueden hacer de forma muy sutil o muy descarada, según interpretación. Gracias al uso de esta Dote podemos conseguir que:</p><ul><li>Nos revelen información.</li><li>Nos hagan pequeños favores.</li><li>Nos vean como alguien de fiar o como alguien simpático.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!sIbi7sYK2o2G23bQ.WCnm7H7e5u9HbCGx"
+  },
+  {
+   "_id": "Dor5Rh8hUNCWG1Kr",
+   "name": "Alta Sociedad",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-alta-sociedad.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo",
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Presencia.</em></p><p>Aquellos investigadores que tengan esta Dote saben cómo codearse con los ricos y famosos, y cómo charlar con ellos sin levantar sospechas. Los yates y restaurantes de postín parecen ser el hábitat natural del personaje. Al usar esta Dote con Presencia o con Liderazgo se puede:</p><ul><li>Vestir apropiadamente para cualquier ocasión.</li><li>Pasar más allá del cordón en clubes y fiestas exclusivas, o burlar al conserje de un hotel de cuatro estrellas.</li><li>Dejar caer nombres de marcas, hacer alusiones a tendencias actuales y, en general, lograr integrarse culturalmente con todo tipo de ricos de moda.</li><li>Identificar los mejores vinos, licores, comidas, joyas y otros bienes de lujo.</li><li>Conseguir que nos presenten a alguna celebridad, político o financiero (que esté o vaya a estar presente en la fiesta o reunión en la que se encuentre el personaje).</li><li>Recordar cotilleos específicos o relevantes sobre los nuevos gustos, estilo de vida o comportamientos sórdidos de una persona rica o famosa.</li><li>Saber dónde y cuándo van a tener lugar las mejores fiestas, los estrenos culturales más importantes y otros acontecimientos de gala de una ciudad.</li><li>Conseguir drogas o encontrar el lado sórdido (si lo tiene) de los actos de la alta sociedad, clubes nocturnos de moda, etc.</li><li>Interactuar con los ricos y famosos, y ser aceptado como un igual.</li></ul><p>Tendremos que tener en cuenta que esto no implica necesariamente que disfrutemos de fama o fortuna, sino que sabemos codearnos entre quienes la disfrutan. El Director puede, si lo desea, permitir a un investigador utilizar conexiones familiares o el fondo de dinero no declarado de una empresa para justificar que sepa moverse en este mundo, aunque se pueden encontrar muchos motivos, como que el personaje se haya ganado una reputación como el “detective de los famosos”, haya sido agente de la ley en un barrio rico o simplemente sea un abogado que defiende a los potentados.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!sIbi7sYK2o2G23bQ.Dor5Rh8hUNCWG1Kr"
+  },
+  {
+   "_id": "UGQQXgLj2PQmOZZ0",
+   "name": "Consuelo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-consuelo.svg",
+   "system": {
+    "habilidades": [
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Presencia.</em></p><p>Los personajes que tengan esta Dote saben usar su carisma y su presencia personal para tranquilizar a otros o calmarlos tras situaciones estresantes. Su uso permite:</p><ul><li>Sonsacar información y obtener pequeños favores de las personas a quienes consuelan.</li><li>Calmar el miedo o pánico de otros.</li><li>Insuflar una sensación de calma durante una crisis.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!sIbi7sYK2o2G23bQ.UGQQXgLj2PQmOZZ0"
+  },
+  {
+   "_id": "oWFuAHvk1sPg9KwO",
+   "name": "Detección de Mentiras",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-mentiras.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>El personaje puede notar cuándo miente la gente. Normalmente debe interactuar con el mentiroso, u observarlo de cerca, pero a veces también es posible detectar a un embustero por televisión. Desafortunadamente, casi todo el mundo miente, especialmente cuando se enfrentan a posibles problemas con las autoridades. A veces el personaje podrá deducir por qué están mintiendo, pero lo más habitual es que resulte complejo discernir el motivo o determinar qué parte se está inventando para ocultar la verdad. Esta Dote no le dice al personaje sobre qué están mintiendo específicamente ni le permite ver la verdad que se oculta tras las mentiras.</p><p>No todas las mentiras son verbales. Es posible notar también cuándo una persona está intentando proyectar una falsa impresión a través de su lenguaje corporal.</p><p>Algunos individuos pueden ser tan expertos mintiendo que nunca hacen saltar el detector de mentiras del personaje, o simplemente se creen sus propias mentiras. Aquellos con personalidad psicopática mienten de manera reflexiva y sin avergonzarse, privándote de los tics y gestos delatores que alguien con esta Dote usa para saber cuándo una persona le está engañando. A veces será necesaria alguna ventaja adicional para sacarles la información a esa clase de personajes: a este respecto volver a hablar con sospechosos a la luz de nuevas pruebas es un clásico del género.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!sIbi7sYK2o2G23bQ.oWFuAHvk1sPg9KwO"
+  },
+  {
+   "_id": "kZxRllG7LiTsqFLK",
+   "name": "Historia Oral",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-oral.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>Aquellos que tengan esta Dote son capaces de encontrar fuentes dispuestas a hablar, ganarse su confianza y reunir testimonios orales (normalmente interminables) sobre hechos históricos, tradiciones locales, folclore, leyendas familiares o cotilleos. Esta es una excelente forma de hacer investigación en sociedades analfabetas o casi analfabetas, así como en comunidades rurales o pequeñas ciudades en general. También incluye la toma de notas a mano o la realización de grabaciones sin asustar a nuestras fuentes, aunque para hacerlo sin que se den cuenta se necesitará superar un control de Ocultar.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!sIbi7sYK2o2G23bQ.kZxRllG7LiTsqFLK"
+  },
+  {
+   "_id": "nK3Xy2F7giybwJQ2",
+   "name": "Interrogatorio",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-interrogatorio.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo",
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Persuasión.</em></p><p>Aquel que tenga esta Dote ha sido entrenado para extraer información de sospechosos y testigos en el contexto de un interrogatorio formal de estilo policial. Dicho interrogatorio debe tener lugar en un lugar oficial, o por lo menos en una situación en la que el sujeto esté confinado o se sienta amenazado con estarlo y reconozca la autoridad del interrogador, sea real o no.</p><p>Tener esta Dote Investigativa no asegura el éxito en todos los interrogatorios, ya que el DJ probablemente querrá tener algunos personajes capaces de resistirlo. Dependiendo del tono de la partida quizás incluso quiera darles la oportunidad de sacar información de esos personajes que resisten los interrogatorios aunque conseguir esa información provoque su muerte, cosa que sin duda debería traer otra clase de problemas a los personajes.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!sIbi7sYK2o2G23bQ.nK3Xy2F7giybwJQ2"
+  },
+  {
+   "_id": "jLq78eJTN5eFioas",
+   "name": "Negociador Innato",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-negociador.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "negociar"
+    ],
+    "resiste": [
+     "persuasion",
+     "negociar"
+    ],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Negociar.</em></p><p>El personaje tiene un talento innato para percatarse de cuándo lo intentan convencer de algo y sacar de alguna manera tajada de ello o no cerrar el trato si no le interesa. Para él, todo en la vida es un trato. Permite usar Persuasión y/o Negociar en lugar de Carisma para resistir intentos de convencerlo de algo por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!sIbi7sYK2o2G23bQ.jLq78eJTN5eFioas"
+  },
+  {
+   "_id": "Zoo7UL9klCqzgrjB",
+   "name": "Recogida de Pruebas",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-pruebas.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>Aquellos que tengan esta Dote Investigativa son expertos en encontrar, manipular (sin dañar) y etiquetar pistas importantes, lo que les permite:</p><ul><li>Darse cuenta de la presencia de objetos interesantes en la escena de un crimen u otros lugares de investigación.</li><li>Detectar relaciones entre los objetos presentes en la escena de un crimen, reconstruyendo secuencias de eventos.</li><li>Guardar objetos para su análisis posterior sin contaminar las muestras.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!sIbi7sYK2o2G23bQ.Zoo7UL9klCqzgrjB"
+  }
+ ],
+ "effects": [],
+ "folder": "ivsqolaCXUESL1WI",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Jules Popeau",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-investigador.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": true
+  }
+ },
+ "_key": "!actors!sIbi7sYK2o2G23bQ"
+}

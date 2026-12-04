@@ -1,0 +1,50 @@
+{
+ "_id": "Gf8kyVBmYEVTRzmD",
+ "name": "Browning Automatic 5",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-escopeta.svg",
+ "system": {
+  "tipo": "escopeta",
+  "danio": "4d10",
+  "bocajarro": 10,
+  "alcance": 20,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 5,
+   "max": 5,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 10,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "150",
+  "peso": 4.1,
+  "anio": "1898",
+  "notas": "El daño disminuye en 1d10 cada 10 metros de alcance",
+  "descripcion": "<p>La Browning Automatic 5, más conocida como Auto-5 o simplemente A-5, es una escopeta semiautomática operada por retroceso de masas, diseñada por John Browning. Fue la primera escopeta de carga automática exitosa y se mantuvo en producción hasta 1998. El nombre de la escopeta indica que es de carga automática con 5 cartuchos de capacidad (4 en el cargador y uno en la recámara).</p>"
+ },
+ "folder": "12QUeIiruQ8VVCnO",
+ "sort": 141,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Gf8kyVBmYEVTRzmD"
+}

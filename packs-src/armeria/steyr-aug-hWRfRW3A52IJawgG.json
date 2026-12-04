@@ -1,0 +1,50 @@
+{
+ "_id": "hWRfRW3A52IJawgG",
+ "name": "Steyr AUG",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-asalto.svg",
+ "system": {
+  "tipo": "moderna",
+  "danio": "4d10+2",
+  "bocajarro": 3,
+  "alcance": 300,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 42,
+   "max": 42,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 20,
+   "vaciar": 40
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "1650",
+  "peso": 3.5,
+  "anio": "1978",
+  "notas": "fusil de asalto",
+  "descripcion": ""
+ },
+ "folder": "cBSOf9QgbJ1p8OXK",
+ "sort": 164,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!hWRfRW3A52IJawgG"
+}

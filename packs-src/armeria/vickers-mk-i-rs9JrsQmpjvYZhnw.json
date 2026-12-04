@@ -1,0 +1,50 @@
+{
+ "_id": "rs9JrsQmpjvYZhnw",
+ "name": "Vickers Mk I",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+1",
+  "bocajarro": 3,
+  "alcance": 1300,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 250,
+   "max": 250,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 2,
+   "media": 20,
+   "vaciar": 40
+  },
+  "encasquilla": 100,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "3600",
+  "peso": 23.0,
+  "anio": "1912",
+  "notas": "Se encasquilla solo sacando un 100",
+  "descripcion": ""
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 140,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!rs9JrsQmpjvYZhnw"
+}

@@ -1,0 +1,50 @@
+{
+ "_id": "As9nMfqsjbIG1Zoe",
+ "name": "Colt New Service",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+3",
+  "bocajarro": 4,
+  "alcance": 200,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "550",
+  "peso": 1.1,
+  "anio": "1909",
+  "notas": "",
+  "descripcion": "<p>El New Service es un revólver de doble acción con tambor de seis cartuchos fabricado por Colt en gran número desde 1898 hasta 1940. Fue adoptado por las Fuerzas Armadas de los Estados Unidos, que emplearon el calibre .45 Colt/.45 ACP, pasando a denominarse Model 1909/1917. Se trataba de un arma fiable y robusta que acabó fabricándose para acoger muy diversos calibres, como el .357 Magnum, el .38 Especial, .455 Webley o el .476 Webley. Dadas sus características, muchos departamentos de policía adoptarían este revólver como arma reglamentaria.</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 29,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!As9nMfqsjbIG1Zoe"
+}

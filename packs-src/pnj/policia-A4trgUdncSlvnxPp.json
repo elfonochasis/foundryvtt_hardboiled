@@ -1,0 +1,198 @@
+{
+ "_id": "A4trgUdncSlvnxPp",
+ "name": "Policía",
+ "type": "pnj",
+ "img": "systems/hardboiled/icons/actor-pnj.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 52
+   },
+   "destreza": {
+    "value": 69
+   },
+   "perspicacia": {
+    "value": 58
+   },
+   "carisma": {
+    "value": 57
+   },
+   "suerte": {
+    "value": 20
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 46,
+    "tipo": ""
+   },
+   "pelear": {
+    "value": 53,
+    "tipo": ""
+   },
+   "primerosAuxilios": {
+    "value": 0,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 35,
+    "tipo": ""
+   },
+   "negociar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disparar": {
+    "value": 55,
+    "tipo": ""
+   },
+   "juego": {
+    "value": 29,
+    "tipo": ""
+   },
+   "liderazgo": {
+    "value": 52,
+    "tipo": ""
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 62,
+    "tipo": ""
+   },
+   "humanidades": {
+    "value": 0,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 27,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 52,
+    "tipo": ""
+   },
+   "hurtar": {
+    "value": 30,
+    "tipo": ""
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 62,
+    "tipo": ""
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 47,
+    "tipo": ""
+   },
+   "infiltracion": {
+    "value": 46,
+    "tipo": ""
+   },
+   "cienciaNatural": {
+    "value": 0,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 69,
+    "tipo": ""
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "<p>Agente de policía de a pie.</p>",
+  "tipo": "secundario",
+  "profesionNombre": "",
+  "nivel": 0,
+  "pv": {
+   "value": 55,
+   "max": 55
+  },
+  "equipoTexto": ""
+ },
+ "items": [
+  {
+   "_id": "JpXGY0dXmwg0wNIe",
+   "name": "Callejeo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-callejeo.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje que tenga esta Dote Investigativa sabe cómo comportarse entre timadores, prostitutas, chaperos, pandilleros, borrachos, adictos a sustancias estupefacientes y otros individuos habituales de los bajos fondos. Los personajes que la posean pueden:</p><ul><li>Hacer uso de sus conocimientos de la calle para desenvolverse sin generar problemas, evitando peleas y conflictos.</li><li>Identificar localizaciones poco seguras y gente peligrosa.</li><li>Recibir rumores del submundo o buscar información sobre alguien conocido entre criminales.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!A4trgUdncSlvnxPp.JpXGY0dXmwg0wNIe"
+  }
+ ],
+ "effects": [],
+ "folder": "AjSGfe4BfoVZXfex",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Policía",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-pnj.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": false
+  }
+ },
+ "_key": "!actors!A4trgUdncSlvnxPp"
+}

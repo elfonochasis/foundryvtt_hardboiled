@@ -1,0 +1,66 @@
+name: Release
+
+# Cada commit en main publica una release nueva del sistema.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Preparar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: package.json
+
+      - name: Instalar herramientas
+        run: npm install --no-audit --no-fund
+
+      - name: Comprobar la sintaxis
+        run: npm run check
+
+      - name: Calcular la versión
+        id: version
+        run: |
+          BASE=$(node -p "require('./system.json').version.split('.').slice(0,2).join('.')")
+          VERSION="${BASE}.${{ github.run_number }}"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Versión: $VERSION"
+
+      - name: Montar el sistema
+        run: |
+          mkdir -p dist/hardboiled
+          cp -r hardboiled.mjs system.json LICENSE.txt README.md assets fonts icons lang module styles templates dist/hardboiled/
+          node tools/version.mjs "${{ steps.version.outputs.version }}" "${{ github.repository }}" dist/hardboiled/system.json
+          node tools/compilar-packs.mjs dist/hardboiled/packs
+          cd dist/hardboiled && zip -qr ../hardboiled.zip . && cd .. && cp hardboiled/system.json system.json
+          ls -la
+
+      - name: Publicar la release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="${{ steps.version.outputs.version }}"
+          NOTAS=$(git log -1 --pretty=format:'%s%n%n%b' | sed '/^Co-Authored-By/d;/^Claude-Session/d')
+          gh release create "v$V" dist/hardboiled.zip dist/system.json \
+            --title "Hardboiled $V" \
+            --notes "$NOTAS
+
+          **Instalación en Foundry VTT:** Configuración → Sistemas de juego → Instalar sistema → pega esta URL de manifiesto:
+          \`https://github.com/${{ github.repository }}/releases/latest/download/system.json\`" \
+            --target "${{ github.sha }}" \
+            --latest

@@ -1,0 +1,12 @@
+{
+ "_id": "XDTnrs5Ie3CzxtXR",
+ "name": "Armas blancas a dos manos",
+ "type": "Item",
+ "sorting": "a",
+ "sort": 1000,
+ "color": "#1d1b18",
+ "folder": null,
+ "description": "",
+ "flags": {},
+ "_key": "!folders!XDTnrs5Ie3CzxtXR"
+}

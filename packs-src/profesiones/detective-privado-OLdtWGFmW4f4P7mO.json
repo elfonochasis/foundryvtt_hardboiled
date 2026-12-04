@@ -1,0 +1,57 @@
+{
+ "_id": "OLdtWGFmW4f4P7mO",
+ "name": "Detective privado",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-detective.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "principal",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "secundaria",
+   "negociar": "",
+   "disparar": "secundaria",
+   "juego": "secundaria",
+   "liderazgo": "secundaria",
+   "supervivencia": "",
+   "vigilancia": "principal",
+   "humanidades": "",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "secundaria",
+   "hurtar": "secundaria",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "secundaria",
+   "preparacion": "",
+   "infiltracion": "principal",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Análisis de Datos, Arquitectura, Balística, Burocracia, Callejeo, Consuelo, Criptografía, Derecho, Detección de Mentiras, Espionaje, Fotografía, Huellas Dactilares, Interrogatorio, Intimidación, Investigar, Jerga Policial, Líder Innato, Mecánica de Vehículos, Recogida de Pruebas, Robar Coches, Tozudo",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*1000",
+  "sueldo": "1000",
+  "descripcion": "<p>Sin lugar a dudas uno de los arquetipos clásicos del género, que ha dado lugar a algunos de los personajes más memorables, encarnados la mayor parte de las veces por hombres duros y valientes, de métodos expeditivos, en ocasiones bordeando la ley pero siempre dispuestos a defender la justicia y desvelar la verdad oculta.</p><p>Quién no recuerda al Marlowe de Raymond Chandler; o a Sam Spade, creado por Dashiell Hammett; pasando por el celebérrimo Sherlock Holmes de Conan Doyle; o Hércules Poirot (uno de nuestros favoritos, creación de Agatha Christie). También Race Williaws (John Carroll Daly); y Lew Archer, de Ross Macdonald. ¡Y qué me dicen de nuestro admirado Mike Hammer, creado por Mickey Spillane! Y hay mucho más que descubrir aquí, pues la ficción nos ofrece incontables ejemplos que debemos citar. Por ejemplo, la investigadora privada que trabaja en Boston, Carlotta Carlyle, creada por Linda Barnes. También en Boston encontramos a Spenser, creado por Robert B. Parker que, aparte de protagonizar cuarenta novelas, contó con su propia serie de televisión, protagonizada por Robert Urich. Y sin abandonar esta ciudad encontramos a Jeff DiMarco (Doris M. Disney), que trabaja para la compañía de seguros Commonwealth como detective. Y es que en Boston hay un buen puñado de profesionales del ramo; nos quedaría por citar a Sonya “Sunny” Randall, también obra de Robert Parker; y a Patrick Kenzie y Angela Gennaro, ambos creaciones de Dennis Lehane.</p><p>Desde Nueva Inglaterra bajamos al sur, hasta la misteriosa Nueva Orleans, donde encontramos al investigador Lew Griffin, de James Sallis. Y también en la ciudad vive Michele “Micky” Knight (Jean M. Redmann), una dura detective, aficionada a las mujeres y el alcohol.</p><p>Seguimos con Derek Strange y Terry Quinn, de George Pelecanos, ambos ex policías que trabajan como detectives privados en Washington D.C. La escritora Marcia Muller crearía al personaje de Sharon McCone, investigadora en la ciudad de San Francisco a principios de los ochenta, que ha protagonizado treinta y tres novelas hasta la fecha.</p><p>No podíamos olvidar a Harry Dickson, obra de Jean Ray, personaje inspirado en Sherlock Holmes pues incluso vive en Baker Street (Londres) y cuenta con un arrojado ayudante, Tom Wills, y una abnegada ama de llaves. Harry Dickson aparece en cientos de relatos, algunos aderezados con componentes fantásticos, pero son muy recomendables y rabiosamente divertidos. Y también en la ciudad de Londres tenemos a la señorita Maud Silver (creada por Patricia Wentworth), investigadora sagaz y valiente, que colabora con la policía metropolitana; y también a Nigel Strangeways, de Nicholas Blake. Y ya por último (al menos en lo que toca a la gran metrópoli británica) no podíamos dejar de citar a Albert Campion, de Margery Allingham.</p><p>Seguimos con Jean y Pat Abbot, un matrimonio de investigadores que creara la escritora estadounidense Frances Crane. Con el seudónimo de A.A. Fair, Erle Stanley Gardner nos regalaría los personajes de Bertha Cool y Donald Lam, que trabajan en su propia agencia de detectives californiana, en unas treinta novelas. Debemos nombrar también a Tess Monaghan, una detective obra de Laura Lippman que podemos hallar en Baltimore.</p><p>Stephanie Plum (Janet Evanovich), que trabaja en el negocio familiar de las fianzas, es una mujer valiente y fuerte que vive en Trenton, New Jersey. Amos Walker vive y trabaja en la ciudad de Detroit durante los años ochenta, y podemos leer sus aventuras en más de una docena de novelas escritas por Loren Estleman.</p><p>En la ciudad de Nueva York trabaja el orondo detective privado Nero Wolf, obra de Rex Stout. Al igual que Wolf, Charlie “Bird” Parker vivió y trabajó en la Gran Manzana antes de dejar la policía y trasladarse a Maine para ejercer de detective privado. “Bird” Parker es un personaje creado por John Connolly, que ha escrito más de una docena de novelas sobre él. Y antes de dejar esta gran ciudad, citamos a los detectives Bill Smith y Lydia Chin, esta última de origen chino, que vive en Chinatown, ambos creados por S.J. Rozan.</p><p>Moses Wine tiene una pequeña agencia de detectives en la ciudad de Los Ángeles durante la década de los sesenta, y podemos disfrutar de sus casos en las ocho novelas que Roger Lichtenberg ha escrito sobre él. En la misma ciudad, trabajan Elvis Cole y su socio Joe Pike, creados por Robert Crais. Y también, aunque años antes, durante los cuarenta, anda resolviendo crímenes Gaylor Rose Flower, peculiar detective obra de José García.</p><p>En Cleveland, al otro extremo del país, podemos toparnos con Lincoln Perry, detective, que siempre lleva encima su Glock, obra de Michael Koryta. Y en Florida vive Travis McGee, de John MacDonald, capaz de encontrar y recuperar, por una pequeña comisión, cualquier cosa perdida.</p><p>Y ahora retrocedemos un buen montón de siglos en el tiempo, y cambiamos de continente, para entretenernos con la novelas de Lindsey Davis protagonizadas por Marco Didio Falco, investigador que trabaja para el emperador Vespasiano deshaciendo entuertos por todo el imperio romano. También en la antigua Roma deberíamos citar a Gordiano “el sabueso”, pergeñado por Steven Saylor; o Marco Corvino, de David Wishart. Y ya que estamos en Europa, aunque siglos después, añadimos a este ya prolijo listado a la investigadora parisina Aimée Leduc, obra de Cara Black. Y también en París vive Nestor Burma, creado por Léo Malet. Bajamos un poco al sur de los Pirineos para conocer a Pepe Carvalho, de Manuel Vázquez Montalbán, el más reconocido investigador creado en nuestro país.</p><p>Dejando a un lado la ficción literaria para acudir a la pequeña pantalla, encontraremos una cantidad increíble de series de televisión centradas alrededor de la icónica figura del detective privado. Por ejemplo:</p><ul><li>Martin Kane, Private Eye (1949-1954, NBC)</li><li>Richard Diamond, Private Detective (1957-1960, CBS)</li><li>The Thin Man (1957-1959, NBC)</li><li>Peter Gunn (1958-1961, NBC/ABC)</li><li>Mannix (1967-1975, CBS)</li><li>Cannon (1971-1976, CBS)</li><li>Banacek (1972-1974, NBC)</li><li>Barnaby Jones (1973-1980, CBS)</li><li>Shaft (1973-1974, CBS)</li><li>The Rockford Files (1974-1980, NBC)</li><li>Los Ángeles de Charlie (1976-1981, ABC)</li><li>Magnum, Investigador Privado (1980-1988, CBS)</li><li>Pepe Carvalho (1980, TVE)</li><li>Nero Wolfe (1981, NBC)</li><li>Simon and Simon (1981-1988, CBS)</li><li>Remington Steele (1982-1987, NBC)</li><li>Mike Hammer, en varias versiones y cadenas televisivas.</li><li>The Equalizer (1985-1989, CBS)</li><li>Spenser (1985-1988, ABC)</li><li>Luz de Luna (1985-1989, ABC)</li><li>Jake y El Gordo (1987-1990, CBS)</li><li>Nestor Burma (1991-2000, Antenne 2 en Francia)</li><li>Monk (2002-2009, USA Network)</li><li>Veronica Mars (2004-2007, UPN)</li></ul>"
+ },
+ "folder": null,
+ "sort": 9,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!OLdtWGFmW4f4P7mO"
+}

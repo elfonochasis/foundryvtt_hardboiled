@@ -1,0 +1,224 @@
+{
+  "id": "hardboiled",
+  "title": "Hardboiled",
+  "description": "Sistema completo para Hardboiled, el juego de rol de investigación noir de Mysterious Milk Productions (The Maltese Falcon System). Fichas, tiradas D100, combate, persecuciones, atención policial y compendios con profesiones, dotes investigativas, armería, equipo y PNJ.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Adaptación a Foundry VTT"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": [
+    "hardboiled.mjs"
+  ],
+  "styles": [
+    "styles/hardboiled.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/es.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "investigador": {
+        "htmlFields": [
+          "biografia",
+          "notas"
+        ]
+      },
+      "pnj": {
+        "htmlFields": [
+          "notas"
+        ]
+      }
+    },
+    "Item": {
+      "profesion": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "dote": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "arma": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "equipo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "explosivo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "veneno": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "armadura": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "vehiculo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "profesiones",
+      "label": "Profesiones",
+      "path": "packs/profesiones",
+      "type": "Item",
+      "system": "hardboiled",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "dotes",
+      "label": "Dotes Investigativas",
+      "path": "packs/dotes",
+      "type": "Item",
+      "system": "hardboiled",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armeria",
+      "label": "Armería",
+      "path": "packs/armeria",
+      "type": "Item",
+      "system": "hardboiled",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipo",
+      "label": "Equipo y coste de la vida",
+      "path": "packs/equipo",
+      "type": "Item",
+      "system": "hardboiled",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "explosivos-venenos",
+      "label": "Explosivos y venenos",
+      "path": "packs/explosivos-venenos",
+      "type": "Item",
+      "system": "hardboiled",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pnj",
+      "label": "Personajes no jugadores",
+      "path": "packs/pnj",
+      "type": "Actor",
+      "system": "hardboiled",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "iconicos",
+      "label": "Personajes icónicos y pregenerados",
+      "path": "packs/iconicos",
+      "type": "Actor",
+      "system": "hardboiled",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "reglas",
+      "label": "Tablas y reglas de referencia",
+      "path": "packs/reglas",
+      "type": "JournalEntry",
+      "system": "hardboiled",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "macros",
+      "label": "Herramientas del DJ",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "hardboiled",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Hardboiled",
+      "sorting": "m",
+      "color": "#1c1a17",
+      "packs": [
+        "profesiones",
+        "dotes",
+        "armeria",
+        "equipo",
+        "explosivos-venenos",
+        "pnj",
+        "iconicos",
+        "reglas",
+        "macros"
+      ]
+    }
+  ],
+  "socket": true,
+  "grid": {
+    "type": 1,
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "pv",
+  "initiative": "@atributos.destreza.value + (@atributos.perspicacia.value / 1000)",
+  "background": "systems/hardboiled/assets/fondo.svg",
+  "url": "https://github.com/elfonochasis/foundryvtt_hardboiled",
+  "manifest": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json",
+  "download": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip",
+  "license": "LICENSE.txt",
+  "bugs": "https://github.com/elfonochasis/foundryvtt_hardboiled/issues",
+  "readme": "https://github.com/elfonochasis/foundryvtt_hardboiled#readme"
+}

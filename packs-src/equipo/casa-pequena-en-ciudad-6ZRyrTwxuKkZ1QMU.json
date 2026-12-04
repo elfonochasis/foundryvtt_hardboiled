@@ -1,0 +1,27 @@
+{
+ "_id": "6ZRyrTwxuKkZ1QMU",
+ "name": "Casa pequeña en ciudad",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/casa.svg",
+ "system": {
+  "categoria": "vivienda",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "15000",
+  "notas": "1 habitación/salón, cocina y baño. Alquiler: 75 $/semana, 200 $/mes, 2000 $/año.",
+  "descripcion": "<p>1 habitación/salón, cocina y baño. Alquiler: 75 $/semana, 200 $/mes, 2000 $/año.</p>"
+ },
+ "folder": "B9sHsphFmX8euTe7",
+ "sort": 31,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!6ZRyrTwxuKkZ1QMU"
+}

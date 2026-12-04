@@ -1,0 +1,28 @@
+{
+ "_id": "qJH8RmYJEUzGNglw",
+ "name": "Intimidación",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-intimidacion.svg",
+ "system": {
+  "habilidades": [
+   "liderazgo"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Liderazgo.</em></p><p>Esta Dote implica que quien la posea sabe cómo conseguir la cooperación de otras personas aparentando ser físicamente imponente, invadiendo su espacio personal y adoptando modales psicológicamente dominantes. La intimidación puede implicar amenazas tácitas o explícitas de violencia física, pero la realidad es que suele ser solo un acto de dominación mental, un choque de fuerzas de voluntades. Gracias al uso adecuado de esta Dote Investigativa se puede:</p><ul><li>Obtener información.</li><li>Hacer que un sujeto abandone la zona.</li><li>Eliminar el deseo de un sujeto de ejercer violencia sobre quien tenga la Dote o sobre otros.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!qJH8RmYJEUzGNglw"
+}

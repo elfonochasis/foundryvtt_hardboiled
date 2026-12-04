@@ -1,0 +1,50 @@
+{
+ "_id": "xi7QctVGNGFKDAu1",
+ "name": "Lebel Modelo 1886",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-rifle.svg",
+ "system": {
+  "tipo": "rifle",
+  "danio": "3d10+5",
+  "bocajarro": 40,
+  "alcance": 400,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 10,
+   "max": 10,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "650",
+  "peso": 4.4,
+  "anio": "1886",
+  "notas": "",
+  "descripcion": "<p>El Lebel Modelo 1886 (siendo Fusil Modèle 1886-M93 su denominación oficial francesa) es un fusil de cerrojo calibre 8 mm que entró en servicio en el Ejército Francés en abril de 1887. El coronel Nicolas Lebel solamente diseñó la bala encamisada (“Balle M” o “Balle Lebel”), mas no el fusil, aunque su nombre fue extraoficialmente mantenido para describir el arma. El fusil Lebel tiene fama de ser el primer fusil diseñado para emplear munición con la Poudre B a base de nitrocelulosa, la primera pólvora sin humo que había sido inventada en 1884 por el químico Paul Marie Vieille. El Lebel también es el primer fusil militar en emplear una bala con base troncocónica (la Balle D), introducida en 1901 como munición estándar. La “Balle D” mejoró el desempeño balístico al aumentar el alcance máximo del fusil Lebel a 4100 m. El fusil Lebel Modelo 1886 tenía una capacidad de 10 cartuchos (ocho en el depósito tubular bajo el cañón, uno en la teja elevadora y uno en la recámara) y montaba una bayoneta de pincho. Fue desarrollado por la Manufacture d&#x27;armes de Châtellerault (MAC) y fabricado por la Manufacture d&#x27;armes de Saint-Étienne (MAS) y la Manufacture d&#x27;Armes de Tulle (MAT) hasta mayo de 1920. El número total de fusiles Lebel fabricados es de 2.880.000. El fusil Lebel quedó parcialmente en servicio con el ejército francés hasta 1940, aunque su cartucho con pestaña y depósito tubular ya habían quedado obsoletos hacia 1900. Los planes para reemplazar al fusil Lebel por un fusil semiautomático calibre 7 mm alimentado mediante peines (el fusil Meunier), fueron interrumpidos en 1914 a causa del inicio de la Primera Guerra Mundial.</p>"
+ },
+ "folder": "1z3Z4jKefjoMbnsx",
+ "sort": 102,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!xi7QctVGNGFKDAu1"
+}

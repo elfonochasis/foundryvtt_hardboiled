@@ -1,0 +1,50 @@
+{
+ "_id": "8YkitgpAVIo8hmRw",
+ "name": "Ithaca 37",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-escopeta.svg",
+ "system": {
+  "tipo": "escopeta",
+  "danio": "4d10",
+  "bocajarro": 5,
+  "alcance": 50,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 7,
+   "max": 7,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 40,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "145",
+  "peso": 3.6,
+  "anio": "1937",
+  "notas": "El daño disminuye en 1d10 cada 40 metros de alcance",
+  "descripcion": "<p>Diseñada por los famosos armeros John Moses Browning y John Pedersen, la escopeta fue inicialmente publicitada como la Remington Modelo 17. La Modelo 17 era una escopeta calibre .20 de tamaño reducido, siendo más tarde rediseñada y refinada en la popular Remington Modelo 31. Esta escopeta sería reemplazada por la Remington 870, que todavía se encuentra en producción.</p><p>Tras la Primera Guerra Mundial, la Ithaca Gun Company estaba buscando un modelo de escopeta de corredera para producir, principalmente para competir con la Winchester Modelo 12, por lo que esperaron a que las patentes de la Remington Modelo 17 caducasen. Después de iniciar la producción de la Ithaca Modelo 33, descubrieron más patentes de Pedersen que no caducarían hasta 1937; por lo que junto a la fecha de introducción, cambiaron su denominación de 33 a 37.</p><p>Con la Gran Depresión en marcha y la guerra a punto de estallar, era el peor momento para introducir al mercado un arma de caza. Varias armas de caza cesaron su producción durante este período. Aunque Ithaca produjo algunas escopetas para las Fuerzas Armadas durante la guerra, también produjo pistolas Colt</p>"
+ },
+ "folder": "12QUeIiruQ8VVCnO",
+ "sort": 143,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!8YkitgpAVIo8hmRw"
+}

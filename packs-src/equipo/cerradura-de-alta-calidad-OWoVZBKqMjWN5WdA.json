@@ -1,0 +1,27 @@
+{
+ "_id": "OWoVZBKqMjWN5WdA",
+ "name": "Cerradura de alta calidad",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-cerradura.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 3.0,
+  "coste": "18",
+  "notas": "Impone −20% a Infiltración (si no se tiene la Dote Cerrajería).",
+  "descripcion": "<p>Impone −20% a Infiltración (si no se tiene la Dote Cerrajería).</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 14,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!OWoVZBKqMjWN5WdA"
+}

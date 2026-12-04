@@ -1,0 +1,50 @@
+{
+ "_id": "1W6TaKKl5OzLSpPF",
+ "name": "Sauer Modelo Behorden",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+4",
+  "bocajarro": 8,
+  "alcance": 80,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "480",
+  "peso": 0.8,
+  "anio": "1930",
+  "notas": "",
+  "descripcion": "<p>La Behorden es una pistola compacta semiautomática fabricada por Sauer. El arma utiliza cartuchos del calibre 7,65 mm en un cargador para ocho balas. Esta pistola fue usada por la policía prusiana y más adelante por fuerzas policiales nazis en Alemania, incluyendo la temida Gestapo.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 82,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!1W6TaKKl5OzLSpPF"
+}

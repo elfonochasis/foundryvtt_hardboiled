@@ -1,0 +1,50 @@
+{
+ "_id": "LxkLwXQuHLYSk8Be",
+ "name": "Puño americano",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-puno-americano.svg",
+ "system": {
+  "tipo": "cuerpo",
+  "danio": "+2",
+  "bocajarro": 0,
+  "alcance": 0,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 101,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 10,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "0,5",
+  "peso": 0.5,
+  "anio": "",
+  "notas": "+10% para ocultarla.",
+  "descripcion": "<p>+10% para ocultarla.</p>"
+ },
+ "folder": "wRGYoZ9pU9SIFBVR",
+ "sort": 19,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!LxkLwXQuHLYSk8Be"
+}

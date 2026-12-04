@@ -1,0 +1,50 @@
+{
+ "_id": "ISVPR4C0d2NjyTIL",
+ "name": "FN M1900",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+5",
+  "bocajarro": 8,
+  "alcance": 80,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "700",
+  "peso": 0.8,
+  "anio": "1900",
+  "notas": "",
+  "descripcion": "<p>La FN M1900 es una pistola semiautomática de acción simple, diseñada hacia 1896 por John Moses Browning y producida en Bélgica por la Fabrique Nationale d´Herstal a inicios del siglo XX. Fue la primera pistola producida en serie que empleaba una corredera. El arma hacía uso de un cargador de 8 balas del</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 56,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!ISVPR4C0d2NjyTIL"
+}

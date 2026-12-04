@@ -1,0 +1,50 @@
+{
+ "_id": "pmgEHi0INRP3U88k",
+ "name": "Simonov SKS",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-rifle.svg",
+ "system": {
+  "tipo": "rifle",
+  "danio": "3d10+6",
+  "bocajarro": 20,
+  "alcance": 500,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 10,
+   "max": 10,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "350",
+  "peso": 3.8,
+  "anio": "1944",
+  "notas": "",
+  "descripcion": "<p>La SKS es una carabina semiautomática de fabricación soviética. También se le conoce como SKS 45. Originalmente, la SKS y el AK-47 iban a reemplazar al fusil de cerrojo Mosin-Nagant, que había estado en servicio dentro del ejército ruso desde 1891. Con el aumento de la producción del AK-47, la SKS sale del servicio militar ruso, aunque todavía se usa para ceremonias militares. La SKS fue exportada y producida en varios países del bloque del este y también en China, donde es llamada “Tipo 56” (y, en una forma modificada, “Tipo 68”). Actualmente es un arma para civiles muy popular en muchos países.</p><p>La carabina fue diseñada para usar munición 7,62 x 39 M1943, un cartucho de poder intermedio que después se usó en los fusiles del tipo AK. Los cargadores del SKS podían acoger hasta diez proyectiles.</p>"
+ },
+ "folder": "1z3Z4jKefjoMbnsx",
+ "sort": 110,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!pmgEHi0INRP3U88k"
+}

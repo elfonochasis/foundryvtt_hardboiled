@@ -1,0 +1,27 @@
+{
+ "_id": "hKNidLoYLTAjAimB",
+ "name": "Binoculares modernos (1970)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-binoculares.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.6,
+  "coste": "30",
+  "notas": "Permite distinguir objetos hasta 1,5 km.",
+  "descripcion": "<p>Permite distinguir objetos hasta 1,5 km.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 4,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!hKNidLoYLTAjAimB"
+}

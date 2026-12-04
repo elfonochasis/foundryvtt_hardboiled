@@ -1,0 +1,57 @@
+{
+ "_id": "p5L11MqktNXWqZ9h",
+ "name": "Explorador",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-explorador.svg",
+ "system": {
+  "requisito": "Perspicacia 50",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "",
+   "pelear": "secundaria",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "",
+   "negociar": "",
+   "disparar": "principal",
+   "juego": "",
+   "liderazgo": "secundaria",
+   "supervivencia": "principal",
+   "vigilancia": "",
+   "humanidades": "secundaria",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "secundaria",
+   "presencia": "",
+   "hurtar": "",
+   "pilotar": "secundaria",
+   "montar": "secundaria",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "secundaria",
+   "preparacion": "principal",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "principal",
+   "persuasion": ""
+  },
+  "eleccion": "",
+  "dotes": "Alta Sociedad, Antropología, Arqueología, Arquitectura, Astronomía, Biología, Botánica, Fabricar, Fotografía, Geología, Historia, Historia del Arte, Historia Oral, Idiomas, Mecánica de Vehículos, Medicina, Ocultismo, Religión Comparada",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "2d10*500",
+  "posesiones": "3d10*1500",
+  "sueldo": "4000",
+  "descripcion": "<p>A principios del siglo XX todavía existían lugares remotos, apenas explorados, que atraían la atención de hombres y mujeres resueltos a desentrañar sus misterios en pos de fama y gloria. El arquetipo de explorador es también recurrente en el género y aporta no pocos protagonistas reseñables por sus aventajadas capacidades.</p><p>La historia nos ha legado algunas personalidades que encajan a la perfección en este apartado, individuos como Roald Amundsen, David Livingston, Robert Falcon Scott o Lewis y Clark.</p><p>Pero la ficción ha aportado docenas más. Para nosotros resulta especialmente sugerente el personaje del profesor Challenger, creado por Conan Doyle, y presente en algunas de sus más interesantes novelas, como El Mundo Perdido. Challenger podría también encajar en la categoría de profesor, aunque por encima de todo es un explorador consumado, cuya innata curiosidad y vehemencia lo empujan más allá, hasta lo desconocido e ignoto.</p><p>Igualmente evocador resulta Vesper Holly, personaje ideado por Lloyd Alexander, y del que podemos disfrutar en las seis novelas publicadas hasta la fecha. Vesper es una chica con recursos e ingenio que se verá envuelta en aventuras fabulosas, explorando lugares misteriosos.</p><p>Aunque sin lugar a dudas, es Julio Verne quien nos ha regalado no pocos de los más deliciosos y fascinantes personajes exploradores en su serie de novelas conocida como Viajes Extraordinarios. Individuos como Phileas Fogg, el capitán Nemo (el más capaz explorador del mundo subacuático), Lord Glenarvan, el doctor Samuel Ferguson de Cinco Semanas en Globo, Otto Lidenbrock y su nieto Axel, junto al servicial Hans, en Viaje al Centro de la Tierra, el capitán Hatteras, el coronel Everest y sus compañeros de expedición, rusos y británicos, el enigmático Jeorling de La Esfinge de los Hielos, y otros muchos que nos dejamos en el tintero. ¡Un momento!, no olvidemos a David Innes, el protagonistas del ciclo de Pellucidar de Edgar Rice Burroughs.</p>"
+ },
+ "folder": null,
+ "sort": 14,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!p5L11MqktNXWqZ9h"
+}

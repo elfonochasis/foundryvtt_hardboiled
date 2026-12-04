@@ -1,0 +1,50 @@
+{
+ "_id": "VVfSvODERA6RJM5g",
+ "name": "Webley Mk IV",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+3",
+  "bocajarro": 5,
+  "alcance": 50,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "400",
+  "peso": 1.0,
+  "anio": "1899",
+  "notas": "",
+  "descripcion": "<p>El Webley fue un revólver británico. Aunque hoy en día ya solo es un arma de coleccionista, el Webley ha sido, en varios modelos, el arma auxiliar estándar de las Fuerzas Armadas del Reino Unido, del Imperio Británico y de los países de la Commonwealth desde 1887 hasta 1963.</p><p>El Webley es un revólver de apertura vertical con extracción automática; abrirlo para recargarlo acciona el extractor, que retira los casquillos disparados del tambor. El revólver de servicio Webley Mk I fue adoptado en 1887, pero fue una versión posterior de este, el Mk IV, que se hizo conocido durante la Guerras de los Bóers (1899-1902). El Mk VI, introducido en 1915 durante la Primera Guerra Mundial, es quizás el modelo</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 41,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!VVfSvODERA6RJM5g"
+}

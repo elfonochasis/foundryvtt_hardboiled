@@ -1,0 +1,29 @@
+{
+ "_id": "ARPg5qtkPHZkJU3z",
+ "name": "Vigilancia Electrónica",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-vigilancia-e.svg",
+ "system": {
+  "habilidades": [
+   "mantenimiento",
+   "vigilancia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Mantenimiento y Vigilancia.</em></p><p>Los personajes con esta Dote son expertos en el uso de equipos de imagen y/o sonido para obtener pruebas. Su uso permite:</p><ul><li>Rastrear llamadas telefónicas o telegráficas.</li><li>Colocar correctamente dispositivos de escucha o interferencia en telégrafos o teléfonos.</li><li>Localizar dispositivos de escucha ocultados por otros.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!ARPg5qtkPHZkJU3z"
+}

@@ -1,0 +1,50 @@
+{
+ "_id": "vVCPWk6MIrudNHqO",
+ "name": "Browning M1917",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+2",
+  "bocajarro": 3,
+  "alcance": 650,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 250,
+   "max": 250,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 10,
+   "vaciar": 30
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "3000",
+  "peso": 47.0,
+  "anio": "1917",
+  "notas": "",
+  "descripcion": "<p>La Browning Modelo 1917 fue una ametralladora pesada empleada por el Ejército de los Estados Unidos en la Primera Guerra Mundial, la Segunda Guerra Mundial, la Guerra de Corea y en cantidad limitada durante la Guerra de Vietnam, así como por otros países. Era una ametralladora refrigerada por agua que sirvió al lado de la más ligera Browning M1919, enfriada por aire. Era empleada a nivel de batallón y muchas veces montada a bordo de vehículos. Esta ametralladora tiene dos principales variantes: la M1917 que fue empleada en la Primera Guerra Mundial y la M1917A1, que fue empleada posteriormente. La M1917 también fue empleada a bordo de algunos aviones, con una cadencia de 450 disparos/minuto; la M1917A1 tenía una cadencia de 450-600 disparos/minuto. El arma usaba el calibre .30-06 Springfield, es decir, un 7,62 x 63 mm.</p>"
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 129,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!vVCPWk6MIrudNHqO"
+}

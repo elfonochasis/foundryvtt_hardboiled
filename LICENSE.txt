@@ -1,0 +1,15 @@
+Hardboiled para Foundry VTT
+
+Texto de reglas, descripciones de profesiones, Dotes Investigativas, armas y personajes:
+  Hardboiled © Pedro Gil y Jaime Conill Querol "Zonk/PJ" · Mysterious Milk Productions
+  (The Maltese Falcon System), publicado bajo licencia Creative Commons
+  Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Esta adaptación modifica y resume parte de ese material y se distribuye bajo la misma licencia.
+  No implica respaldo de los autores originales.
+
+Iconos: game-icons.net (Lorc, Delapouite y colaboradores), CC BY 3.0
+  https://creativecommons.org/licenses/by/3.0/  — recoloreados y enmarcados.
+
+Tipografías (SIL Open Font License 1.1): Special Elite (Astigmatic),
+  Courier Prime (Quote-Unquote Apps), Oswald (Vernon Adams).

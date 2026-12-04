@@ -1,0 +1,30 @@
+{
+ "_id": "S3pCgdcyHAHVyXBS",
+ "name": "Estricnina",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-vial.svg",
+ "system": {
+  "modVigor": 0,
+  "efectoSupera": "−10% a la acción por espasmos musculares.",
+  "danioSupera": "",
+  "efectoFalla": "Control de Suerte a +30% o muerte por asfixia. 3d10 de daño si se supera.",
+  "danioFalla": "",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor.</p><p><strong>Si lo supera:</strong> −10% a la acción por espasmos musculares.</p><p><strong>Si falla:</strong> Control de Suerte a +30% o muerte por asfixia. 3d10 de daño si se supera.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 7,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!S3pCgdcyHAHVyXBS"
+}

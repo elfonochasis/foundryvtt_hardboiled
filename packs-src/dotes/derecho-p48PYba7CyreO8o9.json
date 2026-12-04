@@ -1,0 +1,29 @@
+{
+ "_id": "p48PYba7CyreO8o9",
+ "name": "Derecho",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-derecho.svg",
+ "system": {
+  "habilidades": [
+   "humanidades",
+   "persuasion"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades y Persuasión.</em></p><p>El personaje con esta Dote está familiarizado con las leyes civiles y criminales del país, estado y/o jurisdicción en la que vive y conoce de manera aproximada otros sistemas legales extranjeros, aunque tener esta Dote no implica que se sea un abogado colegiado legalmente. Aun así un personaje puede:</p><ul><li>Evaluar los riesgos legales de cualquier modo de proceder.</li><li>Comprender la jerga de leguleyos, no solo entendiendo textos legales, sino siendo capaz de redactarlos.</li><li>Discutir con policías y agentes de la ley.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!p48PYba7CyreO8o9"
+}

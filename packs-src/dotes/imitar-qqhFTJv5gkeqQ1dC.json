@@ -1,0 +1,29 @@
+{
+ "_id": "qqhFTJv5gkeqQ1dC",
+ "name": "Imitar",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-imitar.svg",
+ "system": {
+  "habilidades": [
+   "disfraz",
+   "presencia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Disfraz y Presencia.</em></p><p>Los personajes son buenos haciéndose pasar por otra persona, ya sea en el transcurso de una llamada telefónica o actuando bajo una identidad ficticia durante largos períodos de tiempo. Pasar con éxito por una persona a la que aquellos con los que estamos interactuando conocen de verdad es extraordinariamente difícil y no debería ser un éxito automático, sino requerir un control de Disfraz, aunque dicha tirada no debería poder hacerse si no se tiene esta Dote.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!qqhFTJv5gkeqQ1dC"
+}

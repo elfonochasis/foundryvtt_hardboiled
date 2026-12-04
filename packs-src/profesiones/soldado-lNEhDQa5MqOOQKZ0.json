@@ -1,0 +1,57 @@
+{
+ "_id": "lNEhDQa5MqOOQKZ0",
+ "name": "Soldado",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-soldado.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "principal",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "secundaria",
+   "negociar": "",
+   "disparar": "principal",
+   "juego": "secundaria",
+   "liderazgo": "principal",
+   "supervivencia": "principal",
+   "vigilancia": "secundaria",
+   "humanidades": "",
+   "explosivos": "secundaria",
+   "disfraz": "",
+   "mantenimiento": "secundaria",
+   "presencia": "",
+   "hurtar": "",
+   "pilotar": "secundaria",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "",
+   "preparacion": "secundaria",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "",
+   "persuasion": ""
+  },
+  "eleccion": "",
+  "dotes": "Balística, Callejeo, Cerrajería, Demoliciones, Fabricar, Interrogatorio, Intimidación, Jerga Militar, Mecánica de Vehículos, Robar Coches, Tozudo",
+  "dotesFijas": "",
+  "numDotes": 5,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*1000",
+  "sueldo": "1000",
+  "descripcion": "<p>Veterano de la Gran Guerra o de la Segunda Guerra Mundial, el veterano y curtido hombre de armas perdió su inocencia en las trincheras de la vieja Europa o en las ardientes arenas coralinas del Pacífico. De vuelta en casa, algo cínico y descreído, hace todo lo que puede por sobrevivir y adaptarse a la rutina, aunque sus conocimientos y experiencia con armamento moderno, mecánica y táctica lo convierten en un poderoso aliado.</p><p>Hemos disfrutado con algunos personajes de ficción que encajan en este arquetipo, como Jack Reacher. Muchos reconocerán al personaje por la película homónima protagonizada por Tom Cruise, aunque este peculiar ex oficial de la policía militar es creación del novelista británico Lee Child, presente en un buen puñado de novelas.</p><p>Otro ejemplo vendría a ser el teniente del Ejército Español Arturo Andrade, obra de Ignacio del Valle, de cuyas peripecias y aventuras podemos disfrutar en cuatro novelas y un relato.</p><p>Y ya por último, con el seudónimo de Ben Pastor, la escritora Verbena Volpi Pastor nos presenta al oficial de la Wehrmacht Martin Bora, que investigará los más enrevesados casos de la Cracovia ocupada, pasando por Rusia y los Abruzos italianos.</p>"
+ },
+ "folder": null,
+ "sort": 24,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!lNEhDQa5MqOOQKZ0"
+}

@@ -1,0 +1,57 @@
+{
+ "_id": "aNDl7EKE35qwCpvH",
+ "name": "Alienista",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-alienista.svg",
+ "system": {
+  "requisito": "Perspicacia 60",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "secundaria",
+   "negociar": "secundaria",
+   "disparar": "",
+   "juego": "secundaria",
+   "liderazgo": "",
+   "supervivencia": "",
+   "vigilancia": "",
+   "humanidades": "secundaria",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "principal",
+   "preparacion": "secundaria",
+   "infiltracion": "",
+   "cienciaNatural": "principal",
+   "persuasion": "principal"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Análisis de Datos, Análisis de Textos, Antropología Forense, Burocracia, Consuelo, Detección de Mentiras, Flirtear, Historia Oral, Imitar, Interrogatorio, Investigar, Lengua de Plata, Psicología Forense, Hipnosis",
+  "dotesFijas": "",
+  "numDotes": 7,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*1500",
+  "sueldo": "2000",
+  "descripcion": "<p>Los alienistas son profesionales especializados en la curación de enfermedades mentales. Estos individuos pueden tener estudios o conocimientos diversos, incluyendo neurología, psiquiatría, psicología, hipnosis, etcétera.</p><p>La novela El Alienista, escrita por Calebb Carr, nos presenta un ejemplo claro de un profesional del ramo que bien podríamos emplear como personaje aventurero en nuestras campañas. Este no es otro que el inteligente y sesudo Laszlo Kreizler que, junto a su compañero, el reportero John S. Moore, intentarán desenmascarar a un cruento asesino que anda suelto en Nueva York durante el año 1896.</p><p>Y podemos aportar algún ejemplo más, como a Inger Johanne Vik, obra de Anne Holt, psicóloga y jurista; o Alex Delaware, creado por Jonathan Kellerman, protagonista de no menos de 30 novelas y una película. Y también en la pequeña y gran pantalla tenemos algunos tipos interesantes, como el doctor Spencer Reid, en Mentes Criminales; o incluso el psíquico Patrick Jane, del serial televisivo El Mentalista. También el psiquiatra John Cawley, en la película Shutter Island; o el malvado doctor en psiquiatría de la saga de Bourne, Albert Hirsch.</p>"
+ },
+ "folder": null,
+ "sort": 2,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!aNDl7EKE35qwCpvH"
+}

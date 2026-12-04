@@ -1,0 +1,27 @@
+{
+ "_id": "cK5u4FhcS8TaS920",
+ "name": "Autobús (más de 100 km)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/trans-autobus.svg",
+ "system": {
+  "categoria": "transporte",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "20",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "b0uDVjFVOcfVeZMT",
+ "sort": 17,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!cK5u4FhcS8TaS920"
+}

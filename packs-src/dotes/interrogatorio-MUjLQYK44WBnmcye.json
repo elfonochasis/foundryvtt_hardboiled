@@ -1,0 +1,29 @@
+{
+ "_id": "MUjLQYK44WBnmcye",
+ "name": "Interrogatorio",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-interrogatorio.svg",
+ "system": {
+  "habilidades": [
+   "liderazgo",
+   "persuasion"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Persuasión.</em></p><p>Aquel que tenga esta Dote ha sido entrenado para extraer información de sospechosos y testigos en el contexto de un interrogatorio formal de estilo policial. Dicho interrogatorio debe tener lugar en un lugar oficial, o por lo menos en una situación en la que el sujeto esté confinado o se sienta amenazado con estarlo y reconozca la autoridad del interrogador, sea real o no.</p><p>Tener esta Dote Investigativa no asegura el éxito en todos los interrogatorios, ya que el DJ probablemente querrá tener algunos personajes capaces de resistirlo. Dependiendo del tono de la partida quizás incluso quiera darles la oportunidad de sacar información de esos personajes que resisten los interrogatorios aunque conseguir esa información provoque su muerte, cosa que sin duda debería traer otra clase de problemas a los personajes.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!MUjLQYK44WBnmcye"
+}

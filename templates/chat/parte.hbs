@@ -1,0 +1,26 @@
+<article class="hb-tarjeta hb-parte">
+  <header class="hb-t-membrete">
+    <span>Parte médico</span>
+    <span>{{actor.nombre}}</span>
+  </header>
+  <div class="hb-parte-cifras">
+    <span class="hb-parte-menos">−{{cantidad}}</span>
+    <span class="hb-parte-pv">{{antes}} → <strong>{{despues}}</strong> / {{max}} PV</span>
+  </div>
+  <div class="hb-pv-barra"><span style="width:{{pct}}%"></span><i style="left:50%"></i></div>
+  {{#if origen}}<p class="hb-t-pie">Causa: {{origen}}</p>{{/if}}
+  {{#each eventos}}
+  <div class="hb-parte-evento">
+    <span class="hb-sello mini rojo">{{titulo}}</span>
+    <p>{{texto}}</p>
+  </div>
+  {{/each}}
+  {{#if botones.length}}
+  <div class="hb-acciones">
+    {{#each botones}}
+    <button type="button" class="hb-boton-chat" data-action="{{accion}}" {{#each datos}}data-{{@key}}="{{this}}" {{/each}}>{{label}}</button>
+    {{/each}}
+    <button type="button" class="hb-boton-chat secundario" data-action="hb-muerte" data-actor="{{actor.uuid}}">Marcar muerto</button>
+  </div>
+  {{/if}}
+</article>

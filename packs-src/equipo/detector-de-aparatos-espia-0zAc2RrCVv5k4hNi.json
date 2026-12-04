@@ -1,0 +1,27 @@
+{
+ "_id": "0zAc2RrCVv5k4hNi",
+ "name": "Detector de aparatos espía",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-detector.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 1.0,
+  "coste": "50",
+  "notas": "Detecta dispositivos de escucha a no más de medio metro.",
+  "descripcion": "<p>Detecta dispositivos de escucha a no más de medio metro.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 28,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!0zAc2RrCVv5k4hNi"
+}

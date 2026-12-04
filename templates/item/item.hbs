@@ -1,0 +1,19 @@
+<div class="hb-objeto-hoja hb-objeto-{{item.type}}">
+  <header class="hb-objeto-cabecera">
+    <img class="hb-objeto-img" src="{{item.img}}" alt="" data-action="editarImagen" title="Cambiar imagen">
+    <div class="hb-objeto-titulos">
+      <span class="hb-objeto-tipo">{{tipoEtiqueta}}</span>
+      <input class="hb-objeto-nombre" type="text" name="name" value="{{item.name}}" spellcheck="false">
+    </div>
+    {{#if enActor}}{{#unless (hbIgual item.type "profesion")}}<button type="button" class="hb-boton-sello" data-action="usar">Usar</button>{{/unless}}{{/if}}
+  </header>
+  <div class="hb-objeto-cuerpo">
+    {{> (lookup this "parcial") }}
+    <div class="hb-bloque hb-editor">
+      <h3 class="hb-rotulo">Descripción</h3>
+      {{#if editable}}
+      <prose-mirror name="system.descripcion" value="{{system.descripcion}}" data-document-uuid="{{item.uuid}}" toggled>{{{descripcionHTML}}}</prose-mirror>
+      {{else}}<div class="hb-texto">{{{descripcionHTML}}}</div>{{/if}}
+    </div>
+  </div>
+</div>

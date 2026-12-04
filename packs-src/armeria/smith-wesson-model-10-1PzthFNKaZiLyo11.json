@@ -1,0 +1,50 @@
+{
+ "_id": "1PzthFNKaZiLyo11",
+ "name": "Smith & Wesson Model 10",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+4",
+  "bocajarro": 5,
+  "alcance": 175,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "300",
+  "peso": 1.0,
+  "anio": "1902",
+  "notas": "",
+  "descripcion": "<p>El Smith &amp; Wesson modelo 10 es un revólver de doble acción de seis cartuchos, normalmente de calibre . 38 Especial. Durante su largo período de producción, desde 1899, ha estado disponible con longitudes de cañón de 2 pulgadas (51 mm), 3 pulgadas (76 mm), 4 pulgadas (100 mm), 5 en (130 mm) y 6 pulgadas (150 mm). Se han fabricado casi 6.000.000 revólveres de este tipo, convirtiéndolo en una de las armas más populares del siglo XX. Una rara versión del arma fue fabricada para acoger el potente cartucho .357 Magnum.</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 36,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!1PzthFNKaZiLyo11"
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "KBTP3UeDKRytaxbj",
+ "name": "Historia",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-historia.svg",
+ "system": {
+  "habilidades": [
+   "humanidades"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades.</em></p><p>Aquel personaje que tenga esta Dote es un experto en la historia de la humanidad, especialmente en su desarrollo político, militar, económico y tecnológico, y ese conocimiento le permite:</p><ul><li>Reconocer referencias históricas oscuras.</li><li>Recordar pequeñas biografías de figuras históricas famosas.</li><li>Decir cuándo y dónde estaba de moda un objeto fabricado antiguamente.</li><li>Identificar el período y lugar de origen de una prenda de vestir, un arma, una armadura o un traje.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!KBTP3UeDKRytaxbj"
+}

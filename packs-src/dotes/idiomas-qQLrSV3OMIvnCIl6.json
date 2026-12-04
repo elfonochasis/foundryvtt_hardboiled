@@ -1,0 +1,29 @@
+{
+ "_id": "qQLrSV3OMIvnCIl6",
+ "name": "Idiomas",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-idiomas.svg",
+ "system": {
+  "habilidades": [
+   "humanidades",
+   "persuasion"
+  ],
+  "resiste": [],
+  "accion": "idiomas",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades y Persuasión.</em></p><p>Por cada 15% en Humanidades o Persuasión (se escoge una de las dos al seleccionar la Dote y es la que se debería tener en cuenta a efecto de calcular esto) el personaje podrá elegir un idioma distinto a su lengua nativa que podrá hablar y leer con soltura. Es posible especificar los idiomas cuando se crea el personaje o elegirlos durante el transcurso del juego, revelando que el personaje habla chino cuando las circunstancias así lo requieran. No es que este aprenda un idioma de forma espontánea, sino que se revela un hecho anteriormente desconocido sobre nuestro personaje, como sucede muchas veces en el género.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!qQLrSV3OMIvnCIl6"
+}

@@ -1,0 +1,50 @@
+{
+ "_id": "Av6zkBxZiCHzbKq8",
+ "name": "Thompson M1-A1",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-thompson.svg",
+ "system": {
+  "tipo": "subfusil",
+  "danio": "3d10+4",
+  "bocajarro": 8,
+  "alcance": 150,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 20,
+   "max": 20,
+   "texto": "20 o 30 / 50 o 100"
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 25,
+   "vaciar": 50
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "600",
+  "peso": 4.5,
+  "anio": "1921",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "s4MUmdHFpFgsapTz",
+ "sort": 125,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Av6zkBxZiCHzbKq8"
+}

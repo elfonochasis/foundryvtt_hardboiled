@@ -1,0 +1,28 @@
+{
+ "_id": "SosGGnVRC5Ye1ClP",
+ "name": "Detección de Mentiras",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-mentiras.svg",
+ "system": {
+  "habilidades": [
+   "percepcion"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>El personaje puede notar cuándo miente la gente. Normalmente debe interactuar con el mentiroso, u observarlo de cerca, pero a veces también es posible detectar a un embustero por televisión. Desafortunadamente, casi todo el mundo miente, especialmente cuando se enfrentan a posibles problemas con las autoridades. A veces el personaje podrá deducir por qué están mintiendo, pero lo más habitual es que resulte complejo discernir el motivo o determinar qué parte se está inventando para ocultar la verdad. Esta Dote no le dice al personaje sobre qué están mintiendo específicamente ni le permite ver la verdad que se oculta tras las mentiras.</p><p>No todas las mentiras son verbales. Es posible notar también cuándo una persona está intentando proyectar una falsa impresión a través de su lenguaje corporal.</p><p>Algunos individuos pueden ser tan expertos mintiendo que nunca hacen saltar el detector de mentiras del personaje, o simplemente se creen sus propias mentiras. Aquellos con personalidad psicopática mienten de manera reflexiva y sin avergonzarse, privándote de los tics y gestos delatores que alguien con esta Dote usa para saber cuándo una persona le está engañando. A veces será necesaria alguna ventaja adicional para sacarles la información a esa clase de personajes: a este respecto volver a hablar con sospechosos a la luz de nuevas pruebas es un clásico del género.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!SosGGnVRC5Ye1ClP"
+}

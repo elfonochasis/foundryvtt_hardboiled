@@ -1,0 +1,28 @@
+{
+ "_id": "gAxTkrTIAxk4gihP",
+ "name": "Arqueología",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-arqueologia.svg",
+ "system": {
+  "habilidades": [
+   "conocimientoAcademico"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Conocimiento Académico.</em></p><p>El personaje con esta Dote tiene experiencia en la excavación y el estudio de las estructuras y artefactos de culturas y civilizaciones pasadas. El personaje puede:</p><ul><li>Decir cuánto tiempo ha estado enterrado algo.</li><li>Identificar el uso y cultura de artefactos.</li><li>Distinguir entre artefactos reales y copias falsas.</li><li>Orientarse en el interior de ruinas y catacumbas.</li><li>Describir las costumbres de culturas antiguas e históricas.</li><li>Detectar enterramientos bien escondidos y lugares subterráneos para ocultarse.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!gAxTkrTIAxk4gihP"
+}

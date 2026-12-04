@@ -1,0 +1,57 @@
+{
+ "_id": "oHueu9NhGVYxUeYS",
+ "name": "Niño",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-nino.svg",
+ "system": {
+  "requisito": "",
+  "edad": "nino",
+  "habilidades": {
+   "conducir": "",
+   "pelear": "secundaria",
+   "primerosAuxilios": "",
+   "ocultar": "",
+   "negociar": "",
+   "disparar": "",
+   "juego": "secundaria",
+   "liderazgo": "",
+   "supervivencia": "secundaria",
+   "vigilancia": "",
+   "humanidades": "",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "secundaria",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "",
+   "preparacion": "",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Biología, Botánica, Consuelo, Detección de Mentiras, Historia Oral, Interrogatorio, Lengua de Plata, Negociador Innato, Recogida de Pruebas, Tozudo",
+  "dotesFijas": "",
+  "numDotes": 2,
+  "ahorros": "0",
+  "posesiones": "0",
+  "sueldo": "0",
+  "descripcion": "<p>Profesión para personajes infantiles (8 a 12 años, regla opcional). Atributos con la tabla para niños; Suerte: D100 ÷ 2 + 30.</p>"
+ },
+ "folder": null,
+ "sort": 90,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!oHueu9NhGVYxUeYS"
+}

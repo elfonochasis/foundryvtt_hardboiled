@@ -1,0 +1,50 @@
+{
+ "_id": "ZeGmeNm1efdabreY",
+ "name": "Arma improvisada mediana",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-tuberia.svg",
+ "system": {
+  "tipo": "cuerpo",
+  "danio": "+5",
+  "bocajarro": 0,
+  "alcance": 0,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 101,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "",
+  "peso": 0,
+  "anio": "",
+  "notas": "Un rollo de cocina, una pata de silla, una botella de cristal, un destornillador.",
+  "descripcion": "<p>Un rollo de cocina, una pata de silla, una botella de cristal, un destornillador.</p>"
+ },
+ "folder": "wRGYoZ9pU9SIFBVR",
+ "sort": 2,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!ZeGmeNm1efdabreY"
+}

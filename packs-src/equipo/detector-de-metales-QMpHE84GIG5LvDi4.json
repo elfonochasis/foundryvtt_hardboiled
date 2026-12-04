@@ -1,0 +1,27 @@
+{
+ "_id": "QMpHE84GIG5LvDi4",
+ "name": "Detector de metales",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-detector.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 3.0,
+  "coste": "10",
+  "notas": "Detecta metales hasta 4 metros bajo tierra (7 metros a partir de 1960).",
+  "descripcion": "<p>Detecta metales hasta 4 metros bajo tierra (7 metros a partir de 1960).</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 30,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!QMpHE84GIG5LvDi4"
+}

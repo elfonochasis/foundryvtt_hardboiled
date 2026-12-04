@@ -1,0 +1,71 @@
+<section class="tab hb-tab {{tab.cssClass}}" data-group="primary" data-tab="equipo">
+  <div class="hb-cartera">
+    <div class="hb-billete">
+      <span class="hb-rotulo-mini">Efectivo</span>
+      <span class="hb-num-grande">$<input type="number" name="system.dinero.efectivo" value="{{system.dinero.efectivo}}" min="0" step="0.01"></span>
+    </div>
+    <div class="hb-billete">
+      <span class="hb-rotulo-mini">Ahorros</span>
+      <span class="hb-num-grande">$<input type="number" name="system.dinero.ahorros" value="{{system.dinero.ahorros}}" min="0"></span>
+    </div>
+    <div class="hb-billete">
+      <span class="hb-rotulo-mini">Posesiones</span>
+      <span class="hb-num-grande">$<input type="number" name="system.dinero.posesiones" value="{{system.dinero.posesiones}}" min="0"></span>
+    </div>
+    <div class="hb-billete hb-billete-sueldo">
+      <span class="hb-rotulo-mini">Sueldo mensual</span>
+      <span class="hb-num-grande">{{#if profesion}}{{profesion.sueldo}} ${{else}}—{{/if}}</span>
+      {{#if profesion}}{{#if editable}}<a class="hb-enlace" data-action="generarDinero">tirar ahorros y posesiones</a>{{/if}}{{/if}}
+    </div>
+  </div>
+
+  <div class="hb-bloque">
+    <h3 class="hb-rotulo">
+      Pertenencias
+      <span class="hb-rotulo-nota {{#if system.carga.pesada}}alerta{{/if}}">Carga {{system.carga.value}} / {{system.carga.max}} kg{{#if system.carga.pesada}} · carga pesada: movimiento a la mitad{{/if}}</span>
+      {{#if editable}}
+      <a class="hb-rotulo-accion" data-action="abrirCompendio" data-pack="equipo" title="Abrir el compendio de equipo"><i class="fa-solid fa-book-open"></i></a>
+      <a class="hb-rotulo-accion" data-action="crearItem" data-tipo="equipo" title="Crear objeto"><i class="fa-solid fa-plus"></i></a>
+      {{/if}}
+    </h3>
+    {{#if equipo.length}}
+    <table class="hb-inventario">
+      <thead><tr><th></th><th>Objeto</th><th>Cant.</th><th>Peso</th><th>Coste</th><th></th></tr></thead>
+      <tbody>
+        {{#each equipo}}
+        <tr data-item-id="{{id}}" draggable="true">
+          <td><img src="{{img}}" alt=""></td>
+          <td><a data-action="editarItem">{{nombre}}</a>{{#if notas}}<small>{{notas}}</small>{{/if}}</td>
+          <td><input type="number" class="hb-cantidad" data-item-campo="system.cantidad" value="{{cantidad}}" min="0"></td>
+          <td>{{peso}} kg</td>
+          <td>{{#if coste}}{{coste}} ${{/if}}</td>
+          <td class="hb-celda-acciones">
+            <a data-action="mostrarItem" title="Mostrar en el chat"><i class="fa-solid fa-comment"></i></a>
+            {{#if @root.editable}}<a class="hb-x" data-action="borrarItem"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+          </td>
+        </tr>
+        {{/each}}
+      </tbody>
+    </table>
+    {{else}}<p class="hb-vacio-bloque">Bolsillos vacíos.</p>{{/if}}
+  </div>
+
+  <div class="hb-bloque">
+    <h3 class="hb-rotulo">
+      Vehículos
+      <span class="hb-rotulo-nota">Maniobrabilidad y velocidad para carreras y persecuciones</span>
+      {{#if editable}}<a class="hb-rotulo-accion" data-action="crearItem" data-tipo="vehiculo"><i class="fa-solid fa-plus"></i></a>{{/if}}
+    </h3>
+    {{#if vehiculos.length}}
+    <ul class="hb-lista-simple">
+      {{#each vehiculos}}
+      <li data-item-id="{{id}}">
+        <img src="{{img}}" alt=""><a data-action="editarItem">{{nombre}}</a>
+        <span class="hb-lista-dato">Maniobra {{hbSigno maniobra}}% · Velocidad {{hbSigno velocidad}} NE</span>
+        {{#if @root.editable}}<a class="hb-x" data-action="borrarItem"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+    {{else}}<p class="hb-vacio-bloque">Sin vehículo propio.</p>{{/if}}
+  </div>
+</section>

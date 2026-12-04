@@ -1,0 +1,27 @@
+{
+ "_id": "faAFFmcWXm46Bwql",
+ "name": "Cámara fotográfica espía",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-camara.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.5,
+  "coste": "120",
+  "notas": "Puede ocultarse dentro de otros objetos (doble coste). +20% a Ocultar. Una foto (1886-1907), muy pocas (1907-1940) o como un carrete de la época.",
+  "descripcion": "<p>Puede ocultarse dentro de otros objetos (doble coste). +20% a Ocultar. Una foto (1886-1907), muy pocas (1907-1940) o como un carrete de la época.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 26,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!faAFFmcWXm46Bwql"
+}

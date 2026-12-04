@@ -1,0 +1,21 @@
+{
+ "_id": "rEhsGqSu8OpDZa78",
+ "name": "Puñetazo (token seleccionado)",
+ "type": "script",
+ "img": "systems/hardboiled/icons/arma-punos.svg",
+ "command": "const a = canvas.tokens.controlled[0]?.actor ?? game.user.character;\nif (a) a.atacar(null);",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "author": null,
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!macros!rEhsGqSu8OpDZa78"
+}

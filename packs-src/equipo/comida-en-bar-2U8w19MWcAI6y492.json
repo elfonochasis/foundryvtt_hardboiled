@@ -1,0 +1,27 @@
+{
+ "_id": "2U8w19MWcAI6y492",
+ "name": "Comida en bar",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/vida-comida.svg",
+ "system": {
+  "categoria": "alojamiento",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "2",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "2yhc48drxJF9BDlT",
+ "sort": 12,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!2U8w19MWcAI6y492"
+}

@@ -1,0 +1,50 @@
+{
+ "_id": "6c2NjO2DpBBSUNgV",
+ "name": "MP38",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-subfusil.svg",
+ "system": {
+  "tipo": "subfusil",
+  "danio": "3d10+1",
+  "bocajarro": 4,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 32,
+   "max": 32,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 20,
+   "vaciar": 40
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "1050",
+  "peso": 4.5,
+  "anio": "1938",
+  "notas": "",
+  "descripcion": "<p>El MP38, fabricado por Erma, fue el predecesor del famoso MP40, que se convertiría en el subfusil estándar para las fuerzas de la Wehrmacht. El MP38 empleaba cargadores de 32 proyectiles en el calibre 9 mm Parabellum.</p>"
+ },
+ "folder": "s4MUmdHFpFgsapTz",
+ "sort": 120,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!6c2NjO2DpBBSUNgV"
+}

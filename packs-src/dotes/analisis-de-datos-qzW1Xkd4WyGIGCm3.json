@@ -1,0 +1,28 @@
+{
+ "_id": "qzW1Xkd4WyGIGCm3",
+ "name": "Análisis de Datos",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-datos.svg",
+ "system": {
+  "habilidades": [
+   "conocimientoAcademico"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Conocimiento Académico.</em></p><p>El personaje que tenga esta Dote Investigativa sabe cómo obtener información de vastas cantidades de datos (sean fragmentos de información en bruto, un tramo de registro de llamadas o un montón de cintas de vigilancia) y extraer algún significado si lo hay, o encontrar patrones en la información, etcétera. Si se tiene acceso a los datos, un personaje puede:</p><ul><li>Determinar qué números de un registro de llamadas llaman a quién y cuándo.</li><li>Determinar en un patrón de tráfico de una ciudad, qué coches se dirigen hacia dónde, cuándo y cuánto tiempo se quedarán allí.</li><li>Encontrar patrones en el flujo de datos, por ejemplo, encontrar un aumento de asesinatos en los tórridos meses estivales o darse cuenta de que el mismo vigilante del museo estaba de guardia cuando ocurrieron todos los incidentes.</li><li>Extraer la rutina diaria (o semanal, mensual, etc.) de una oficina, hospital, museo, etcétera; así como responder a preguntas como: ¿Cuándo se pagan las nóminas? ¿Quién se encarga de enviar los paquetes? ¿Cuándo llega el personal de limpieza?</li><li>Encontrar anomalías en el flujo de datos, desde entradas de datos para las que falte registro o alarmas que deberían haber saltado y no lo han hecho.</li><li>Identificar la fuente de una información (o desinformación) siguiendo su pista a través de un sistema informático.</li><li>Elaborar una imagen de la estructura organizativa o comunicativa de una red social, como una conspiración criminal, lista de correos académica o división de guardias fronterizos.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!qzW1Xkd4WyGIGCm3"
+}

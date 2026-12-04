@@ -1,0 +1,27 @@
+{
+ "_id": "GRHDnEl6FRtcJTUf",
+ "name": "Correo (hasta 0,5 kg)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/com-correo.svg",
+ "system": {
+  "categoria": "comunicacion",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "0,5",
+  "notas": "Internacional: +2,5 $.",
+  "descripcion": "<p>Internacional: +2,5 $.</p>"
+ },
+ "folder": "FqYJIRE4YDD06ShF",
+ "sort": 1,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!GRHDnEl6FRtcJTUf"
+}

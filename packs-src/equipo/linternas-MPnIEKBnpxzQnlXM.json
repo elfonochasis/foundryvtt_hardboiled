@@ -1,0 +1,27 @@
+{
+ "_id": "MPnIEKBnpxzQnlXM",
+ "name": "Linternas",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-linterna.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.5,
+  "coste": "2,5",
+  "notas": "Cono de 50 m a 90º o de 85 m a 45º. Dura 20 horas.",
+  "descripcion": "<p>Cono de 50 m a 90º o de 85 m a 45º. Dura 20 horas.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 44,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!MPnIEKBnpxzQnlXM"
+}

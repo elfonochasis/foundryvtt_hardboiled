@@ -1,0 +1,50 @@
+{
+ "_id": "Wpx9vY5NEWpWGjAa",
+ "name": "Pistola de energía",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-laser.svg",
+ "system": {
+  "tipo": "futurista",
+  "danio": "4d10",
+  "bocajarro": 10,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 100,
+   "max": 100,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "1500",
+  "peso": 1.5,
+  "anio": "",
+  "notas": "",
+  "descripcion": "<p>Mauser C96        2d10+5          4/200            10            480          1,3              1896 Mauser 1914        2d10+4          8/100             8            400          1,2              1914 Mauser 1934        2d10+4          8/100             8            400          1,2              1934 Nambu Baby         2d10+1           4/40             7            300          0,4       1920, +20% Ocultar Nambu Tipo 14       2d10+2          5/100             7            400          0,8              1926 Nambu Tipo 94       2d10+3          6/120             6            450          0,8              1935 Roth-Steyr 2d10+4           5/45            10            400          1,1              1907 M1907 Sauer Modelo 2d10+4           8/80             8            480          0,8              1930 Behorden Sauer 38H         2d10+5           8/80             8            400          0,7              1938 Tokarev TT-33       2d10+1           6/60             9            550          0,9              1933 Vis Wz-35         2d10+5          4/120             8            450          1,1              1935 Walther 2d10+2           6/60             6            300          0,4       1915, +20% Ocultar Modelo 5 Walther 2d10+3           6/60             8            350          0,6       1917, +10% Ocultar Modelo 7 Walther 2d10+3           8/80             8            370          0,6       1921, +10% Ocultar Modelo 8 Walther 2d10+3           8/80             6            325          0,6       1921, +10% Ocultar Modelo 9 Walther P38       2d10+5           8/50             8            350          0,9              1938 Walther PP        2d10+3           8/60             8            450          0,8              1929 Walther PPK        2d10+3           8/60             8            500          0,6       1930, +10% Ocultar Webley &amp; 2d10+3          10/50             7            350          1,2              1925 Scott MK.I</p><p>RIFLES</p>"
+ },
+ "folder": "Er52kaFgje7caE3O",
+ "sort": 169,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Wpx9vY5NEWpWGjAa"
+}

@@ -1,0 +1,50 @@
+{
+ "_id": "FVi1Rdcz4hn4h57W",
+ "name": "M3 \"Grease Gun\"",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-grease.svg",
+ "system": {
+  "tipo": "subfusil",
+  "danio": "3d10+4",
+  "bocajarro": 4,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 30,
+   "max": 30,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 15,
+   "vaciar": 30
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "1200",
+  "peso": 4.1,
+  "anio": "1943",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "s4MUmdHFpFgsapTz",
+ "sort": 117,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!FVi1Rdcz4hn4h57W"
+}

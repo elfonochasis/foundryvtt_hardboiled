@@ -1,0 +1,50 @@
+{
+ "_id": "qT7KWWijbeEhVcoO",
+ "name": "Remington 870",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-escopeta.svg",
+ "system": {
+  "tipo": "escopeta",
+  "danio": "4d10",
+  "bocajarro": 10,
+  "alcance": 20,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 96,
+  "encasquillada": false,
+  "reduccion": 10,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "100",
+  "peso": 3.5,
+  "anio": "1951",
+  "notas": "El daño disminuye en 1d10 cada 10 metros de alcance. Se encasquilla con 96-100",
+  "descripcion": "<p>La Remington 870 es una escopeta de corredera estadounidense, fabricada por la empresa Remington Arms. Es ampliamente empleada por civiles para tiro deportivo, caza y defensa personal. También es habitualmente empleada por agencias policiales y fuerzas armadas alrededor del mundo. El arma puede almacenar hasta 8 cartuchos del calibre 12.</p>"
+ },
+ "folder": "12QUeIiruQ8VVCnO",
+ "sort": 144,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!qT7KWWijbeEhVcoO"
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "wCSomaPzBOEydftx",
+ "name": "Jerga Militar",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-militar.svg",
+ "system": {
+  "habilidades": [
+   "liderazgo"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Liderazgo.</em></p><p>El que tenga esta Dote sabe cómo hablar la jerga de los militares y cómo hacerles sentir relajados y confiados en su presencia. Puede que en realidad sea un antiguo militar o un agente gubernamental de algún tipo (CIA, FBI), o que simplemente lo vean como un patriota que solo quiere ayudar. Gracias a ello se puede:</p><ul><li>Pedir información confidencial a militares.</li><li>Conseguir permiso para acceder a algún lugar donde un civil no debería estar.</li><li>Extraer la rutina diaria (o semanal, mensual, etc.) de una base militar, así como responder a preguntas como: ¿Cuándo se cambian las guardias? ¿Cómo se distribuyen las tareas en la base? ¿Cuándo llegan las provisiones, reemplazos, etc.?</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!wCSomaPzBOEydftx"
+}

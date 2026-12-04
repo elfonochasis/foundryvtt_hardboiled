@@ -1,0 +1,27 @@
+{
+ "_id": "dh0fZTEkn4PnXZch",
+ "name": "Cámara de vídeo doméstica (1980)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-video.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 2.0,
+  "coste": "100",
+  "notas": "Graba en cintas de 30 minutos (3 $) o 60 minutos (6 $).",
+  "descripcion": "<p>Graba en cintas de 30 minutos (3 $) o 60 minutos (6 $).</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 23,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!dh0fZTEkn4PnXZch"
+}

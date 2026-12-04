@@ -1,0 +1,29 @@
+{
+ "_id": "VYr7LzPdQFbNBuLa",
+ "name": "Biología",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-biologia.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural",
+   "supervivencia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural y Supervivencia.</em></p><p>El personaje con esta Dote estudia la evolución, comportamiento y biología de las plantas y animales terrestres, sea de manera académica o porque el personaje es un amante de la naturaleza y ha aprendido mucho sobre el tema de manera práctica. El personaje puede:</p><ul><li>Saber cuándo un animal se está comportando de manera extraña.</li><li>Saber si un animal o planta son naturales de una zona determinada.</li><li>Identificar un animal o planta a partir de muestras de pelo, sangre, huesos u otros tejidos.</li><li>Identificar una planta a partir de una pequeña muestra.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!VYr7LzPdQFbNBuLa"
+}

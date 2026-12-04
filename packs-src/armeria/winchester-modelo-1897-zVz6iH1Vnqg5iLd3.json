@@ -1,0 +1,50 @@
+{
+ "_id": "zVz6iH1Vnqg5iLd3",
+ "name": "Winchester Modelo 1897",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-escopeta.svg",
+ "system": {
+  "tipo": "escopeta",
+  "danio": "4d10",
+  "bocajarro": 10,
+  "alcance": 20,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 7,
+   "max": 7,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 20,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "200",
+  "peso": 3.6,
+  "anio": "1897",
+  "notas": "El daño disminuye en 1d10 cada 20 metros de alcance",
+  "descripcion": "<p>Producida originalmente como una versión más fuerte y resistente de la Winchester Modelo 1893, que a su vez estaba inspirada en la escopeta de corredera Spencer, la Winchester Modelo 1897 era idéntica a su predecesora (la 1893), a excepción de su cajón de mecanismos más grueso que permitía el empleo de cartuchos con pólvora sin humo, que no eran habituales en aquel entonces. La Modelo 1897 también introdujo un diseño desarmable, en el cual el cañón puede retirarse; característica estándar en las escopetas de corredera actuales, como la Remington 870. La Winchester Modelo 1897 estuvo en producción desde 1897 hasta finales de la década de 1950, cuando las “modernas” escopetas de corredera con martillo oculto, como la Winchester Modelo 1912 y la Remington 870, se hicieron habituales. A pesar de esto, la Winchester Modelo 1897 todavía es empleada hoy día. Las Fuerzas Armadas estadounidenses emplearon una versión de cañón corto conocida como “escopeta de trinchera” o “escopeta antidisturbios”. Se desarrolló una versión suministrada a las tropas estadounidenses durante la Primera Guerra Mundial, la cual fue modificada mediante la instalación de una cubierta de chapa de acero perforada sobre el cañón y un adaptador con riel para montar una bayoneta M1917.</p>"
+ },
+ "folder": "12QUeIiruQ8VVCnO",
+ "sort": 146,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!zVz6iH1Vnqg5iLd3"
+}

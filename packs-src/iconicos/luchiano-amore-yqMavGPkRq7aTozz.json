@@ -1,0 +1,413 @@
+{
+ "_id": "yqMavGPkRq7aTozz",
+ "name": "Luchiano Amore",
+ "type": "investigador",
+ "img": "systems/hardboiled/icons/actor-investigador.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 62
+   },
+   "destreza": {
+    "value": 79
+   },
+   "perspicacia": {
+    "value": 58
+   },
+   "carisma": {
+    "value": 67
+   },
+   "suerte": {
+    "value": 24
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 41,
+    "tipo": "secundaria"
+   },
+   "pelear": {
+    "value": 67,
+    "tipo": "secundaria"
+   },
+   "primerosAuxilios": {
+    "value": 0,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 55,
+    "tipo": "secundaria"
+   },
+   "negociar": {
+    "value": 58,
+    "tipo": ""
+   },
+   "disparar": {
+    "value": 72,
+    "tipo": "principal"
+   },
+   "juego": {
+    "value": 36,
+    "tipo": "secundaria"
+   },
+   "liderazgo": {
+    "value": 56,
+    "tipo": "principal"
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 63,
+    "tipo": "principal"
+   },
+   "humanidades": {
+    "value": 0,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 26,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": "secundaria"
+   },
+   "presencia": {
+    "value": 86,
+    "tipo": "secundaria"
+   },
+   "hurtar": {
+    "value": 50,
+    "tipo": "secundaria"
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 71,
+    "tipo": "principal"
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 0,
+    "tipo": "secundaria"
+   },
+   "infiltracion": {
+    "value": 75,
+    "tipo": "secundaria"
+   },
+   "cienciaNatural": {
+    "value": 0,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 78,
+    "tipo": "secundaria"
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "",
+  "pv": {
+   "value": 62,
+   "tirada": 12,
+   "dados": 2,
+   "ajuste": 0
+  },
+  "px": {
+   "total": 0,
+   "gastado": 0
+  },
+  "edad": "adulto",
+  "detalles": {
+   "edad": "",
+   "altura": "",
+   "peso": "",
+   "origen": "",
+   "epoca": "",
+   "apariencia": ""
+  },
+  "dinero": {
+   "ahorros": 0,
+   "efectivo": 0,
+   "posesiones": 0
+  },
+  "biografia": ""
+ },
+ "items": [
+  {
+   "_id": "xjOyOu7HOmB31vPm",
+   "name": "Policía",
+   "type": "profesion",
+   "img": "systems/hardboiled/icons/prof-policia.svg",
+   "system": {
+    "requisito": "",
+    "edad": "adulto",
+    "habilidades": {
+     "conducir": "secundaria",
+     "pelear": "secundaria",
+     "primerosAuxilios": "",
+     "ocultar": "secundaria",
+     "negociar": "",
+     "disparar": "principal",
+     "juego": "secundaria",
+     "liderazgo": "principal",
+     "supervivencia": "",
+     "vigilancia": "principal",
+     "humanidades": "",
+     "explosivos": "",
+     "disfraz": "",
+     "mantenimiento": "secundaria",
+     "presencia": "secundaria",
+     "hurtar": "secundaria",
+     "pilotar": "",
+     "montar": "",
+     "percepcion": "principal",
+     "conocimientoAcademico": "",
+     "preparacion": "secundaria",
+     "infiltracion": "secundaria",
+     "cienciaNatural": "",
+     "persuasion": "secundaria"
+    },
+    "eleccion": "",
+    "dotes": "Balística, Burocracia, Callejeo, Consuelo, Detección de Mentiras, Huellas Dactilares, Interrogatorio, Intimidación, Jerga Policial, Líder Innato, Mecánica de Vehículos, Recogida de Pruebas, Robar Coches, Tozudo",
+    "dotesFijas": "",
+    "numDotes": 6,
+    "ahorros": "1d10*500",
+    "posesiones": "2d10*1500",
+    "sueldo": "1000",
+    "descripcion": "<p>Al contrario que en la profesión agente de la ley, que engloba a funcionarios del orden adscritos a instituciones estatales federales o de alto nivel, como el FBI o el Departamento del Tesoro para el caso de los Estados Unidos, la profesión policía se ocupa de los miembros de los departamentos de policía local o estatal, profesionales acostumbrados a patearse las calles, patrullar las carreteras y enfrentarse cara a cara con la delincuencia común.</p><p>Sin lugar a dudas, esta clase de personaje puede acoger a algunos de los más renombrados y conocidos individuos que han dado la literatura y el cine. Son miles los policías en la ficción que han protagonizado memorables sagas de novela y largometrajes legendarios. Hay mucho que citar, pero no podemos nombrar a todos y nos limitaremos a aquellos que más nos han impactado. Y comenzaremos con algunos de los personajes de James Ellroy, uno de los más importantes autores de género negro en la actualidad. Por ejemplo, los tres protagonistas de la novela L.A. Confidential: Bud White, “Cubo de Basura” Vincennes o Edmund J. Exley.</p><p>Y podríamos seguir con el inteligente Jules Maigret de Georges Simenon; o la pareja conformada por los detectives negros de la NYPD (Departamento de Policía de Nueva York) Gravedigger Jones y Coffin Ed Johnson, creación de Chester Himes, protagonistas de nueve novelas que podrían encajar perfectamente en el género hardboiled. Seguimos con más ejemplos, a saber: Charlie Chan (Earl Derr Biggers); y el inspector de policía sueco Kurt Wallander de Henning Mankell; Rubén Bevilacqua, agente de la UCO en la Guardia Civil, creado por Lorenzo Silva; el inspector Ghote, del Departamento de Investigación Criminal de la policía de Bombay, obra de H.R.F. Keating; el policía de homicidios destinado en la ciudad de Estambul, Çetin Íkmen, ideado por la autora británica Barbara Nadel; el agente de la policía metropolitana londinense, Willian Monk, de Anne Perry; el protagonista de la novela Patria, de Robert Harris, el Sturmbannführer de la Kripo Xavier March... Y sin dejar la Alemania nazi, también tenemos a Berhard “Bernie” Gunther, kriminalinspektor de la Kripo, y eje central de la llamada Trilogía Berlinesa del autor Philip Kerr. Y seguimos con unos pocos más, como la Norah Mulcahaney de Lillian O&#x27;Donnell, el inolvidable personaje televisivo encarnado por Peter Falk, el teniente de homicidios de la policía de Los Ángeles, Columbo (Colombo en España); o el teniente Teo Kojak, de la policía de Nueva York, interpretado por Telly Savalas; Camille Verhoeven (Pierre Lemaitre); Reginald Wexford (Ruth Rendell); los protagonistas de la serie de televisión Streets of San Francisco, el teniente Mike Stone (encarnado por Karl Malden) y el joven Steve Keller (Michael Douglas)... ¡Y qué me dicen de Canción Triste de Hill Street! Siguiendo con personajes de la gran pantalla, a nosotros nos parece impresionante el papel de Gene Hackman como “Popeye” Doyle en The French Connection. Destacable la recordada serie de los policías californianos Starsky y Hutch; o Corrupción en Miami, y sus dos protagonistas, Sonny Crockett y Ricardo Tubbs, sin olvidarnos del teniente Castillo, interpretado por Edward James Olmos. Y series más recientes como The Wire, toda una obra maestra, con personajes icónicos como Jimmy McNulty. ¡Ah!, y el mejor de todos: ¡Harry Callahan, más conocido como Harry “El Sucio”! En fin... podríamos seguir así páginas y páginas, pero de seguro que ustedes conocen muchos otros ejemplos que podrán usar para inspirarse y crear historias inolvidables.</p><p>Y llegados a este punto, nos gustaría hacer un inciso, más bien una puntualización. Se habrán percatado de la ilustración elegida para glosar esta clase de personaje: un oficial de nuestra Guardia Civil, en concreto un teniente coronel. Y hemos querido hacerlo así para darle un toque especial, más nuestro, más reconocible si cabe al juego, pues en España se ha escrito y se escribe excelente literatura de género negro. Ya hemos nombrado a un buen puñado de escritores patrios, y seguro que nos hemos dejado no pocos en el tintero. Pero yendo más allá, también nos gustaría incidir en la cantidad de historias, aventuras e incluso campañas que podemos ubicar en nuestro país, especialmente en el convulso pero siempre interesante período comprendido entre los últimos años de la dictadura del general Franco hasta la consolidación de la democracia española durante la Transición. Años de plomo marcados por el incipiente terrorismo de grupos como ETA, el GRAPO o el FRAP, amén de las tensiones políticas inherentes al proceso de cambio de régimen, con momentos de incertidumbre, como el frustrado intento de golpe de estado el 23 de febrero de 1981.</p>"
+   },
+   "folder": null,
+   "sort": 19,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!yqMavGPkRq7aTozz.xjOyOu7HOmB31vPm"
+  },
+  {
+   "_id": "57bkmUy6h3eKa4MB",
+   "name": "Burocracia",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-burocracia.svg",
+   "system": {
+    "habilidades": [
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión.</em></p><p>El personaje es capaz de manipular el sistema para conseguir lo que quiera. Sabe cómo hacerlo de manera diligente y sin apenas despeinarse, pudiendo entre otros:</p><ul><li>Convencer a oficiales de que le proporcionen información sensible.</li><li>Obtener credenciales con falsos pretextos.</li><li>Encontrar a la persona que de verdad sabe lo que está pasando dentro de una organización.</li><li>En qué momento usar un soborno y la cantidad indicada de dinero a emplear para ello.</li><li>Encontrar oficinas y archivos.</li><li>Pedir prestado equipamiento o suministros.</li></ul><p>Burocracia no es una Habilidad multiusos para obtener información. Los burócratas desean mantener la apariencia de que están ocupados y agobiados, aunque no lo estén en realidad. La mayoría obtienen un profundo y secreto placer en desviar las preguntas a otro lugar, o por lo menos eso parece en las novelas de género negro. Cuando los jugadores intentan usar Burocracia para obtener información que sería más fácilmente accesible con otras Dotes o Habilidades, sus contactos les aconsejarán sarcásticamente que hagan su jodido trabajo de documentación.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!yqMavGPkRq7aTozz.57bkmUy6h3eKa4MB"
+  },
+  {
+   "_id": "qfssn9JLDkmT8Mah",
+   "name": "Callejeo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-callejeo.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje que tenga esta Dote Investigativa sabe cómo comportarse entre timadores, prostitutas, chaperos, pandilleros, borrachos, adictos a sustancias estupefacientes y otros individuos habituales de los bajos fondos. Los personajes que la posean pueden:</p><ul><li>Hacer uso de sus conocimientos de la calle para desenvolverse sin generar problemas, evitando peleas y conflictos.</li><li>Identificar localizaciones poco seguras y gente peligrosa.</li><li>Recibir rumores del submundo o buscar información sobre alguien conocido entre criminales.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!yqMavGPkRq7aTozz.qfssn9JLDkmT8Mah"
+  },
+  {
+   "_id": "ZEYf61CnUHDHBBcq",
+   "name": "Consuelo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-consuelo.svg",
+   "system": {
+    "habilidades": [
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Presencia.</em></p><p>Los personajes que tengan esta Dote saben usar su carisma y su presencia personal para tranquilizar a otros o calmarlos tras situaciones estresantes. Su uso permite:</p><ul><li>Sonsacar información y obtener pequeños favores de las personas a quienes consuelan.</li><li>Calmar el miedo o pánico de otros.</li><li>Insuflar una sensación de calma durante una crisis.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!yqMavGPkRq7aTozz.ZEYf61CnUHDHBBcq"
+  },
+  {
+   "_id": "HCGKU71XwF9YOhoD",
+   "name": "Detección de Mentiras",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-mentiras.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>El personaje puede notar cuándo miente la gente. Normalmente debe interactuar con el mentiroso, u observarlo de cerca, pero a veces también es posible detectar a un embustero por televisión. Desafortunadamente, casi todo el mundo miente, especialmente cuando se enfrentan a posibles problemas con las autoridades. A veces el personaje podrá deducir por qué están mintiendo, pero lo más habitual es que resulte complejo discernir el motivo o determinar qué parte se está inventando para ocultar la verdad. Esta Dote no le dice al personaje sobre qué están mintiendo específicamente ni le permite ver la verdad que se oculta tras las mentiras.</p><p>No todas las mentiras son verbales. Es posible notar también cuándo una persona está intentando proyectar una falsa impresión a través de su lenguaje corporal.</p><p>Algunos individuos pueden ser tan expertos mintiendo que nunca hacen saltar el detector de mentiras del personaje, o simplemente se creen sus propias mentiras. Aquellos con personalidad psicopática mienten de manera reflexiva y sin avergonzarse, privándote de los tics y gestos delatores que alguien con esta Dote usa para saber cuándo una persona le está engañando. A veces será necesaria alguna ventaja adicional para sacarles la información a esa clase de personajes: a este respecto volver a hablar con sospechosos a la luz de nuevas pruebas es un clásico del género.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!yqMavGPkRq7aTozz.HCGKU71XwF9YOhoD"
+  },
+  {
+   "_id": "D9f6OaMjkTxtpmIi",
+   "name": "Interrogatorio",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-interrogatorio.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo",
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Persuasión.</em></p><p>Aquel que tenga esta Dote ha sido entrenado para extraer información de sospechosos y testigos en el contexto de un interrogatorio formal de estilo policial. Dicho interrogatorio debe tener lugar en un lugar oficial, o por lo menos en una situación en la que el sujeto esté confinado o se sienta amenazado con estarlo y reconozca la autoridad del interrogador, sea real o no.</p><p>Tener esta Dote Investigativa no asegura el éxito en todos los interrogatorios, ya que el DJ probablemente querrá tener algunos personajes capaces de resistirlo. Dependiendo del tono de la partida quizás incluso quiera darles la oportunidad de sacar información de esos personajes que resisten los interrogatorios aunque conseguir esa información provoque su muerte, cosa que sin duda debería traer otra clase de problemas a los personajes.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!yqMavGPkRq7aTozz.D9f6OaMjkTxtpmIi"
+  },
+  {
+   "_id": "48i2AHjItpdzwABw",
+   "name": "Jerga Policial",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-policial.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo.</em></p><p>Esta Dote Investigativa implica que el personaje sabe hablar la jerga de los oficiales de policía y sabe hacerles sentir relajados y confiados en su presencia. Puede que en realidad sea un antiguo policía o simplemente el tipo de persona que identifican inmediatamente como un ciudadano recto y digno de confianza. El personaje puede:</p><ul><li>Pedir información confidencial a los policías.</li><li>Ser disculpado por infracciones menores.</li><li>Sugerir que eres un colega autorizado a colaborar en sus casos.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!yqMavGPkRq7aTozz.48i2AHjItpdzwABw"
+  }
+ ],
+ "effects": [],
+ "folder": "00oOkX3bfXniUxdp",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Luchiano Amore",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-investigador.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": true
+  }
+ },
+ "_key": "!actors!yqMavGPkRq7aTozz"
+}

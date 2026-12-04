@@ -1,0 +1,50 @@
+{
+ "_id": "EwRJfg72yAZmWLSm",
+ "name": "Smith & Wesson Model 1917",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+2",
+  "bocajarro": 5,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "500",
+  "peso": 1.1,
+  "anio": "1917",
+  "notas": "",
+  "descripcion": "<p>El M1917 era un revólver de seis cartuchos en calibre .45ACP adoptado por el Ejército de EE.UU en 1917 como complemento a la pistola M1911 durante la Primera Guerra Mundial. Posteriormente, pasó a ser empleado sobre todo por las tropas en retaguardia. Hubo dos variaciones del M1917, una hecha por Colt (una variante del Colt New Servive recamarado para el calibre .45) y otra desarrollada por Smith &amp; Wesson.</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 38,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!EwRJfg72yAZmWLSm"
+}

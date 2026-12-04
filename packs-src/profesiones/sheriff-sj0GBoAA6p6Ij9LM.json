@@ -1,0 +1,57 @@
+{
+ "_id": "sj0GBoAA6p6Ij9LM",
+ "name": "Sheriff",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-sheriff.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "principal",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "secundaria",
+   "negociar": "",
+   "disparar": "principal",
+   "juego": "secundaria",
+   "liderazgo": "principal",
+   "supervivencia": "secundaria",
+   "vigilancia": "secundaria",
+   "humanidades": "",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "",
+   "hurtar": "secundaria",
+   "pilotar": "",
+   "montar": "secundaria",
+   "percepcion": "principal",
+   "conocimientoAcademico": "",
+   "preparacion": "",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Balística, Biología, Botánica, Burocracia, Consuelo, Detección de Mentiras, Huellas Dactilares, Interrogatorio, Intimidación, Jerga Policial, Líder Innato, Recogida de Pruebas, Robar Coches, Tozudo",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*2000",
+  "sueldo": "1500",
+  "descripcion": "<p>En esta categoría hemos decidido incluir a los rudos y curtidos policías y sheriff rurales estadounidenses, sobre todo aquellos de los lugares más apartados y despoblados del Medio Oeste americano y del sur del país. Y hemos decidido crear una clase propia porque este tipo de rudos agentes de la ley puede dar mucho juego, ya tomen el papel del propio sheriff, a cargo de todo un condado, o bien de sus ayudantes y oficiales, o incluso miembros de la Policía del Estado, independientes de la oficina del sheriff. Sea como fuere, la figura de estos funcionarios ha quedado asociada con la historia del Salvaje Oeste, y podríamos asimilarla con la del clásico cowboy, por sus usos y maneras. Aunque la época del western declinó con el cambio de siglo, aún quedan algunos chicos duros ahí fuera, encallecidos por el trabajo en la granja y la brega con el ganado. En definitiva, se trata de representar la figura de la ley lejos de la gran ciudad, en el medio rural, en donde las costumbres y las gentes son bien diferentes, y donde pueden emplazarse grandes y memorables aventuras detectivescas.</p><p>La ficción nos ha dado grandes ejemplos, y aquí hemos escogido unos pocos que seguro resultarán inspiradores. Empezamos con el sheriff Watt Longmire, protagonista de la saga de novelas de misterio escritas por Craig Johnson, que además cuenta con su propia serie de televisión. Otro notorio sheriff televisivo es Sam McCloud, protagonista del serial homónimo, con más de 47 episodios grabados divididos en siete temporadas en la cadena estadounidense NBC. El exitoso novelista Tony Hillerman crearía dos de los personajes más memorables que podrían encajar en esta categoría, los miembros de la Navajo Tribal Police (Policía Tribal de los Navajos), el teniente Joe Leaphorn y su detective adjunto, Jim Chee, cuyas aventuras se pueden disfrutar en sus 20 novelas y una serie de televisión. Y para acabar con algunos otros personajes memorables de la pequeña pantalla, podríamos contar con los protagonistas de las dos primeras temporadas de la serie Fargo, ambientada en los estados de Minnesota y Dakota del Norte, los policías locales novatos Molly Solverson y Gus Grimly en la primera temporada, y el agente de la policía estatal Lou Solverson y el sheriff Hank Larsson en la segunda temporada.</p><p>Y ahora saltamos a la gran pantalla donde se encuentran otros personajes igualmente reseñables, como el interpretado por Clint Eastwood en La Jungla Humana, un duro ayudante del sheriff de un condado de Arizona, Walt Coogan, que se ve envuelto en una intriga criminal en la ciudad de Nueva York. Y la versión cinematográfica de Fargo, anterior a las dos series de televisión, donde seguimos los pasos de Marge Gunderson, jefa de la policía de un pueblo de Minnesota, al tratar de resolver un oscuro crimen.</p><p>Para darle un toque más distendido no podríamos dejar de mencionar a personajes tan icónicos como el sheriff Buford T. Justice, que aparece en las recordadas películas protagonizadas por Burt Reynolds, Los Caraduras o Dos Pícaros con Suerte. O el corrupto sheriff Rosco P. Coltrane, personaje memorable en The Dukes of Hazzard.</p><p>Nos dejamos muchos otros ejemplos que seguro conocen y pueden aportar para enriquecer aún más este pequeño juego. Y, por supuesto, no siempre han de estar emplazados en los Estados Unidos, porque sería posible situar en esta categoría a cualquier agente de la ley que trabaje más allá de los grandes centros urbanos. Sin ir más lejos, nuestra Guardia Civil desempeña en ocasiones su función en apartadas aldeas, entre los cientos de puestos dispersos por nuestro país, desde los años cincuenta. La típica pareja de endurecidos guardias patrullando las sendas en el campo tocados con sus tricornios, los capotes y mosquetones al hombro. ¡Alto a la Guardia Civil!</p>"
+ },
+ "folder": null,
+ "sort": 23,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!sj0GBoAA6p6Ij9LM"
+}

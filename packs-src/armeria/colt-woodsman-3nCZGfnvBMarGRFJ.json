@@ -1,0 +1,50 @@
+{
+ "_id": "3nCZGfnvBMarGRFJ",
+ "name": "Colt Woodsman",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+3",
+  "bocajarro": 4,
+  "alcance": 80,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 10,
+   "max": 10,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "350",
+  "peso": 1.0,
+  "anio": "1915",
+  "notas": "",
+  "descripcion": "<p>La Colt Woodsman es una pistola semiautomática deportiva fabricada por la compañía Colt estadounidense de 1915 a 1977. Fue diseñada por John Moses Browning, y hacía uso de cartuchos del calibre .22 LR en un cargador de 10 balas. La Woodsman ha sido siempre un arma muy popular que ha aparecido en algunas novelas de Raymond Chandler, y en no pocas películas de género, como Sérpico o La Huida.</p><p>ČZ vz. 24 La pistola vz. 24 fue la pistola estándar del Ejército de Checo en el período de entreguerras. Era una versión mejorada de la Pistole vz. 22 bajo licencia de Mauser. Eslovaquia se apoderó de más de diez mil vz. 24 cuando declaró su independencia de Checoslovaquia en marzo de 1939. La vz. 24 fue sucedida en la producción por una versión más simplificada en calibre 7,65 mm, la vz. 27.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 52,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!3nCZGfnvBMarGRFJ"
+}

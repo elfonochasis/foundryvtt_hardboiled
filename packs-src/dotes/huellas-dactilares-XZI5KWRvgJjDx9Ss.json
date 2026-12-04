@@ -1,0 +1,29 @@
+{
+ "_id": "XZI5KWRvgJjDx9Ss",
+ "name": "Huellas Dactilares",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-huellas.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural",
+   "percepcion"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural y Percepción.</em></p><p>Aquellos con esta Dote saben cómo encontrar, transferir y comparar huellas dactilares. Esto incluye el manejo de los formatos y sistemas de archivos físicos de huellas dactilares o los programas informáticos utilizados para comparar huellas dactilares en grandes bases de datos de criminales y funcionarios del gobierno una vez aparezcan.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!XZI5KWRvgJjDx9Ss"
+}

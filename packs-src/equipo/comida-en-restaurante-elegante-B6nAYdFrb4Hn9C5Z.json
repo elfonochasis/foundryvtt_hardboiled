@@ -1,0 +1,27 @@
+{
+ "_id": "B6nAYdFrb4Hn9C5Z",
+ "name": "Comida en restaurante elegante",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/vida-comida.svg",
+ "system": {
+  "categoria": "alojamiento",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "10",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "2yhc48drxJF9BDlT",
+ "sort": 10,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!B6nAYdFrb4Hn9C5Z"
+}

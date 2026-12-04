@@ -1,0 +1,88 @@
+<section class="tab hb-tab {{tab.cssClass}}" data-group="primary" data-tab="arsenal">
+  <div class="hb-bloque">
+    <h3 class="hb-rotulo">
+      Armas de fuego y arrojadizas
+      {{#if editable}}
+      <a class="hb-rotulo-accion" data-action="abrirCompendio" data-pack="armeria" title="Abrir la armería"><i class="fa-solid fa-book-open"></i></a>
+      <a class="hb-rotulo-accion" data-action="crearItem" data-tipo="arma" data-subtipo="revolver" title="Crear arma"><i class="fa-solid fa-plus"></i></a>
+      {{/if}}
+    </h3>
+    {{#if armasFuego.length}}
+    <ul class="hb-armas">{{> "systems/hardboiled/templates/actor/parcial-armas.hbs" armasFuego}}</ul>
+    {{else}}<p class="hb-vacio-bloque">Desarmado. Arrastra un arma desde la armería.</p>{{/if}}
+  </div>
+
+  <div class="hb-bloque">
+    <h3 class="hb-rotulo">
+      Cuerpo a cuerpo
+      {{#if editable}}<a class="hb-rotulo-accion" data-action="crearItem" data-tipo="arma" data-subtipo="cuerpo" title="Crear arma blanca"><i class="fa-solid fa-plus"></i></a>{{/if}}
+    </h3>
+    <ul class="hb-armas">
+      <li class="hb-arma hb-arma-punos">
+        <img class="hb-arma-img" src="systems/hardboiled/icons/arma-punos.svg" alt="" data-action="punos">
+        <div class="hb-arma-cuerpo">
+          <div class="hb-arma-linea"><span class="hb-arma-nombre">Puños</span><span class="hb-arma-tipo">Sin armas</span></div>
+          <dl class="hb-arma-datos">
+            <div><dt>Daño</dt><dd>Pegada +{{#if ajustes.ultra}}{{system.pegadaUltra}}{{else}}{{system.pegada}}{{/if}}</dd></div>
+            <div><dt>Crítico</dt><dd>Pegada ×3 y KO</dd></div>
+          </dl>
+        </div>
+        <div class="hb-arma-acciones"><button type="button" class="hb-boton-sello" data-action="punos">Golpear</button></div>
+      </li>
+      {{> "systems/hardboiled/templates/actor/parcial-armas.hbs" armasCuerpo}}
+    </ul>
+  </div>
+
+  {{#if explosivos.length}}
+  <div class="hb-bloque">
+    <h3 class="hb-rotulo">Explosivos</h3>
+    <ul class="hb-lista-simple">
+      {{#each explosivos}}
+      <li data-item-id="{{id}}" draggable="true">
+        <img src="{{img}}" alt=""><a data-action="editarItem">{{nombre}}</a>
+        <span class="hb-lista-dato">{{resumen}}</span>
+        <input type="number" class="hb-cantidad" data-item-campo="system.cantidad" value="{{cantidad}}" min="0">
+        <button type="button" class="hb-boton-sello rojo" data-action="usarItem">Detonar</button>
+        {{#if @root.editable}}<a class="hb-x" data-action="borrarItem"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+  </div>
+  {{/if}}
+
+  {{#if venenos.length}}
+  <div class="hb-bloque">
+    <h3 class="hb-rotulo">Venenos</h3>
+    <ul class="hb-lista-simple">
+      {{#each venenos}}
+      <li data-item-id="{{id}}" draggable="true">
+        <img src="{{img}}" alt=""><a data-action="editarItem">{{nombre}}</a>
+        <span class="hb-lista-dato">{{resumen}}</span>
+        <input type="number" class="hb-cantidad" data-item-campo="system.cantidad" value="{{cantidad}}" min="0">
+        <button type="button" class="hb-boton-sello" data-action="usarItem" title="Control de Vigor para resistir">Resistir</button>
+        {{#if @root.editable}}<a class="hb-x" data-action="borrarItem"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+  </div>
+  {{/if}}
+
+  {{#if ajustes.armaduras}}
+  <div class="hb-bloque">
+    <h3 class="hb-rotulo">
+      Protección <span class="hb-rotulo-nota">RD actual {{system.rd}}</span>
+      {{#if editable}}<a class="hb-rotulo-accion" data-action="crearItem" data-tipo="armadura"><i class="fa-solid fa-plus"></i></a>{{/if}}
+    </h3>
+    <ul class="hb-lista-simple">
+      {{#each armaduras}}
+      <li data-item-id="{{id}}">
+        <img src="{{img}}" alt=""><a data-action="editarItem">{{nombre}}</a>
+        <span class="hb-lista-dato">RD {{rd}}</span>
+        <a class="hb-enlace" data-action="equipar">{{#if equipada}}quitar{{else}}poner{{/if}}</a>
+        {{#if @root.editable}}<a class="hb-x" data-action="borrarItem"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+  </div>
+  {{/if}}
+</section>

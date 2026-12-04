@@ -1,0 +1,28 @@
+{
+ "_id": "852e5AbgRIeeCdBK",
+ "name": "Trivialidades",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-trivialidades.svg",
+ "system": {
+  "habilidades": [
+   "humanidades"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Humanidades.</em></p><p>Los que tengan esta Dote son una fuente de información aparentemente inútil o trivial, siendo particularmente buenos en los siguientes ámbitos de interés:</p><ul><li>Famosos y entretenimiento.</li><li>Sucesos y estadísticas deportivas.</li><li>Geografía.</li><li>Artes y letras.</li><li>Nombres en las noticias.</li></ul><p>Esta Habilidad comodín permite conocer cualquier oscuro hecho no cubierto por otras habilidades presentes en el sistema. En momentos de improvisación desesperada, tu DJ puede permitir que se superponga con Habilidades que no tiene ningún otro personaje presente o que a nadie se le ha ocurrido utilizar siempre que venga a cuento.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!852e5AbgRIeeCdBK"
+}

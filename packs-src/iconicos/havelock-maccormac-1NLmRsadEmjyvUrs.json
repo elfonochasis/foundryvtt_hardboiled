@@ -1,0 +1,473 @@
+{
+ "_id": "1NLmRsadEmjyvUrs",
+ "name": "Havelock MacCormac",
+ "type": "investigador",
+ "img": "systems/hardboiled/icons/actor-investigador.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 52
+   },
+   "destreza": {
+    "value": 64
+   },
+   "perspicacia": {
+    "value": 89
+   },
+   "carisma": {
+    "value": 34
+   },
+   "suerte": {
+    "value": 38
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 28,
+    "tipo": "secundaria"
+   },
+   "pelear": {
+    "value": 0,
+    "tipo": ""
+   },
+   "primerosAuxilios": {
+    "value": 89,
+    "tipo": "principal"
+   },
+   "ocultar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "negociar": {
+    "value": 56,
+    "tipo": "secundaria"
+   },
+   "disparar": {
+    "value": 45,
+    "tipo": ""
+   },
+   "juego": {
+    "value": 0,
+    "tipo": ""
+   },
+   "liderazgo": {
+    "value": 0,
+    "tipo": ""
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "humanidades": {
+    "value": 76,
+    "tipo": "secundaria"
+   },
+   "explosivos": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 59,
+    "tipo": "principal"
+   },
+   "hurtar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 77,
+    "tipo": "secundaria"
+   },
+   "conocimientoAcademico": {
+    "value": 79,
+    "tipo": "principal"
+   },
+   "preparacion": {
+    "value": 66,
+    "tipo": "secundaria"
+   },
+   "infiltracion": {
+    "value": 0,
+    "tipo": ""
+   },
+   "cienciaNatural": {
+    "value": 82,
+    "tipo": "principal"
+   },
+   "persuasion": {
+    "value": 67,
+    "tipo": "secundaria"
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 60,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "",
+  "pv": {
+   "value": 56,
+   "tirada": 6,
+   "dados": 1,
+   "ajuste": 0
+  },
+  "px": {
+   "total": 0,
+   "gastado": 0
+  },
+  "edad": "adulto",
+  "detalles": {
+   "edad": "",
+   "altura": "",
+   "peso": "",
+   "origen": "",
+   "epoca": "",
+   "apariencia": ""
+  },
+  "dinero": {
+   "ahorros": 0,
+   "efectivo": 0,
+   "posesiones": 0
+  },
+  "biografia": ""
+ },
+ "items": [
+  {
+   "_id": "XUooB2ttwhiVNULC",
+   "name": "Médico",
+   "type": "profesion",
+   "img": "systems/hardboiled/icons/prof-medico.svg",
+   "system": {
+    "requisito": "Perspicacia 60",
+    "edad": "adulto",
+    "habilidades": {
+     "conducir": "secundaria",
+     "pelear": "",
+     "primerosAuxilios": "principal",
+     "ocultar": "",
+     "negociar": "secundaria",
+     "disparar": "",
+     "juego": "",
+     "liderazgo": "",
+     "supervivencia": "",
+     "vigilancia": "",
+     "humanidades": "secundaria",
+     "explosivos": "",
+     "disfraz": "",
+     "mantenimiento": "",
+     "presencia": "principal",
+     "hurtar": "",
+     "pilotar": "",
+     "montar": "",
+     "percepcion": "secundaria",
+     "conocimientoAcademico": "principal",
+     "preparacion": "secundaria",
+     "infiltracion": "",
+     "cienciaNatural": "principal",
+     "persuasion": "secundaria"
+    },
+    "eleccion": "",
+    "dotes": "Adulación, Análisis de Datos, Antropología, Antropología Forense, Balística, Biología, Botánica, Burocracia, Consuelo, Detección de Mentiras, Entomología Forense, Fotografía, Idiomas, Investigar, Lengua de Plata, Medicina, Psicología Forense, Recogida de Pruebas, Química, Trivialidades",
+    "dotesFijas": "",
+    "numDotes": 8,
+    "ahorros": "1d10*500",
+    "posesiones": "2d10*2500",
+    "sueldo": "3000",
+    "descripcion": "<p>Los médicos son profesionales respetados, por regla general, aunque algunos individuos de moral distraída acaben cediendo a la ambición o a los vicios para apartar a un lado su ética profesional. Tipos así son también recurrentes en la novela criminal de investigación, ya se trate del buen doctor que salva a nuestro héroe en el momento más oportuno, o bien el internista borracho y adicto a la morfina que trafica con medicamentos, cuando no realiza intervenciones ilegales para el sindicato del crimen local. Sea como fuere, es un personaje que puede dar mucho juego, y cuyos conocimientos de medicina serán de mucha utilidad durante la partida.</p><p>Vamos con algunos ejemplos para glosar esta clase. Recordamos a la doctora Kay Scarpetta, forense trabajando en la ciudad de Richmond, Virginia, protagonista de las novelas firmadas por Patricia Cornwell (más de veinte ya publicadas). También contamos con la antropóloga forense Temperance Brennan, en las novelas de Kathy Reichs, y que servirían de inspiración al personaje homónimo presente en la serie de televisión Bones. Y seguimos con David Hunter, otro antropólogo forense que protagoniza las novelas de Simon Beckett. También Lincoln Rhyme, criminólogo y experto forense en las obras de Jeffery Deaver, algunas de las cuales han dado el salto a la gran pantalla, como El Coleccionista de Huesos, protagonizada por Denzel Washington.</p>"
+   },
+   "folder": null,
+   "sort": 17,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!1NLmRsadEmjyvUrs.XUooB2ttwhiVNULC"
+  },
+  {
+   "_id": "1RpDvxHGOIuRuVug",
+   "name": "Antropología Forense",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-forense.svg",
+   "system": {
+    "habilidades": [
+     "cienciaNatural"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural.</em></p><p>El personaje con esta Dote es capaz de realizar autopsias de individuos fallecidos para determinar la causa de su muerte. En el caso de muertes en circunstancias poco claras, un examen forense puede identificar:</p><ul><li>La naturaleza del arma o armas utilizadas.</li><li>La presencia de venenos u otras sustancias extrañas en el flujo sanguíneo.</li><li>El contenido de la última comida de la víctima.</li></ul><p>En muchos casos, el uso de esta Dote (a veces en conjunción con otras) permitirá reconstruir la secuencia de eventos que llevaron a la muerte de una víctima a partir del conjunto de heridas encontradas en el cuerpo.</p><p>También permite realizar análisis de ADN a partir de muestras encontradas en las escenas del crimen y compararlas con las proporcionadas por los sospechosos.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!1NLmRsadEmjyvUrs.1RpDvxHGOIuRuVug"
+  },
+  {
+   "_id": "cpPKhBdSbZoj9Th1",
+   "name": "Balística",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-balistica.svg",
+   "system": {
+    "habilidades": [
+     "cienciaNatural",
+     "disparar",
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural, Disparar y Percepción.</em></p><p>Representa desde la capacidad para encontrar casquillos de bala en lugares donde se ha disparado, identificar todo tipo de municiones, hasta cómo procesar toda clase de pruebas forenses relacionadas con el uso de armas de fuego. Alguien con esta Dote puede:</p><ul><li>Encontrar proyectiles en lugares donde se han cometido crímenes.</li><li>Identificar el calibre y tipo de bala o cartucho encontrado en la escena de un crimen.</li><li>Identificar un arma que escuche disparar.</li><li>Determinar si una pistola concreta ha disparado una bala en particular.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!1NLmRsadEmjyvUrs.cpPKhBdSbZoj9Th1"
+  },
+  {
+   "_id": "lO6Rrw2AnR4eFKbY",
+   "name": "Burocracia",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-burocracia.svg",
+   "system": {
+    "habilidades": [
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión.</em></p><p>El personaje es capaz de manipular el sistema para conseguir lo que quiera. Sabe cómo hacerlo de manera diligente y sin apenas despeinarse, pudiendo entre otros:</p><ul><li>Convencer a oficiales de que le proporcionen información sensible.</li><li>Obtener credenciales con falsos pretextos.</li><li>Encontrar a la persona que de verdad sabe lo que está pasando dentro de una organización.</li><li>En qué momento usar un soborno y la cantidad indicada de dinero a emplear para ello.</li><li>Encontrar oficinas y archivos.</li><li>Pedir prestado equipamiento o suministros.</li></ul><p>Burocracia no es una Habilidad multiusos para obtener información. Los burócratas desean mantener la apariencia de que están ocupados y agobiados, aunque no lo estén en realidad. La mayoría obtienen un profundo y secreto placer en desviar las preguntas a otro lugar, o por lo menos eso parece en las novelas de género negro. Cuando los jugadores intentan usar Burocracia para obtener información que sería más fácilmente accesible con otras Dotes o Habilidades, sus contactos les aconsejarán sarcásticamente que hagan su jodido trabajo de documentación.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!1NLmRsadEmjyvUrs.lO6Rrw2AnR4eFKbY"
+  },
+  {
+   "_id": "kd28VQHYdjx4zHFf",
+   "name": "Consuelo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-consuelo.svg",
+   "system": {
+    "habilidades": [
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Presencia.</em></p><p>Los personajes que tengan esta Dote saben usar su carisma y su presencia personal para tranquilizar a otros o calmarlos tras situaciones estresantes. Su uso permite:</p><ul><li>Sonsacar información y obtener pequeños favores de las personas a quienes consuelan.</li><li>Calmar el miedo o pánico de otros.</li><li>Insuflar una sensación de calma durante una crisis.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!1NLmRsadEmjyvUrs.kd28VQHYdjx4zHFf"
+  },
+  {
+   "_id": "Vk0Ypda2GxRR59Hg",
+   "name": "Detección de Mentiras",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-mentiras.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>El personaje puede notar cuándo miente la gente. Normalmente debe interactuar con el mentiroso, u observarlo de cerca, pero a veces también es posible detectar a un embustero por televisión. Desafortunadamente, casi todo el mundo miente, especialmente cuando se enfrentan a posibles problemas con las autoridades. A veces el personaje podrá deducir por qué están mintiendo, pero lo más habitual es que resulte complejo discernir el motivo o determinar qué parte se está inventando para ocultar la verdad. Esta Dote no le dice al personaje sobre qué están mintiendo específicamente ni le permite ver la verdad que se oculta tras las mentiras.</p><p>No todas las mentiras son verbales. Es posible notar también cuándo una persona está intentando proyectar una falsa impresión a través de su lenguaje corporal.</p><p>Algunos individuos pueden ser tan expertos mintiendo que nunca hacen saltar el detector de mentiras del personaje, o simplemente se creen sus propias mentiras. Aquellos con personalidad psicopática mienten de manera reflexiva y sin avergonzarse, privándote de los tics y gestos delatores que alguien con esta Dote usa para saber cuándo una persona le está engañando. A veces será necesaria alguna ventaja adicional para sacarles la información a esa clase de personajes: a este respecto volver a hablar con sospechosos a la luz de nuevas pruebas es un clásico del género.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!1NLmRsadEmjyvUrs.Vk0Ypda2GxRR59Hg"
+  },
+  {
+   "_id": "fdPNPJdvaj3vbNWv",
+   "name": "Lengua de Plata",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-lengua-plata.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "presencia"
+    ],
+    "resiste": [
+     "persuasion",
+     "presencia"
+    ],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje es capaz de usar su labia y aprovecharse de su magnetismo personal para salir de muchas situaciones. Permite usar Persuasión y/o Presencia en lugar de Carisma para resistir a intentos de ser convencido por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!1NLmRsadEmjyvUrs.fdPNPJdvaj3vbNWv"
+  },
+  {
+   "_id": "Cx7OGAAFZKKMkLow",
+   "name": "Medicina",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-medicina.svg",
+   "system": {
+    "habilidades": [
+     "cienciaNatural"
+    ],
+    "resiste": [],
+    "accion": "medicina",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural.</em></p><p>Aquellos que tengan esta Dote han recibido formación médica (sin que necesariamente implique haber acabado medicina, pues también pueden tenerla estudiantes o incluso personas que han recibido formación como médico de combate) y gracias a ella están capacitados para llevar a cabo exámenes médicos y realizar diagnósticos en base a sus hallazgos, pudiendo:</p><ul><li>Diagnosticar las posibles causas de una enfermedad o herida (lo que puede requerir acceso a un laboratorio).</li><li>Identificar la gravedad y causa de la lesión de una persona inconsciente.</li><li>Detectar cuándo una persona está sufriendo de una condición debilitante como la adicción a las drogas, el embarazo o la malnutrición.</li><li>Determinar el estado de salud general de una persona.</li><li>Identificar anomalías médicas.</li><li>Siempre que tenga éxito en un control de Ciencia Natural puede curar 2d10+5 heridas. Se puede hacer una tirada al día. Esto supone que tiene acceso como mínimo a un botiquín médico de algún tipo. Si no es el caso solo puede curar 1d10+5 PV.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!1NLmRsadEmjyvUrs.Cx7OGAAFZKKMkLow"
+  },
+  {
+   "_id": "S2joJN3BVLvK7Eym",
+   "name": "Psicología Forense",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-psicologia.svg",
+   "system": {
+    "habilidades": [
+     "conocimientoAcademico"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Conocimiento Académico.</em></p><p>Los que tengan esta Dote saben aplicar conocimientos de psicología para resolver casos criminales. El personaje puede usar su conocimiento y, basándose en casos anteriores de crímenes similares, crear un perfil que detalle la franja de edad, hábitos, actitudes y posible historia personal del delincuente a partir de los detalles de la escena de un crimen.</p><p>También puede deducir información relevante a partir de la observación de un determinado individuo, especialmente cuando reaccionan a la presión.</p><p>Además, la Dote permite confortar, consolar y dar perspectiva a personas con problemas mentales (hacer que un personaje en estado de pánico recupere la calma o tratar una enfermedad mental crónica).</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!1NLmRsadEmjyvUrs.S2joJN3BVLvK7Eym"
+  }
+ ],
+ "effects": [],
+ "folder": "00oOkX3bfXniUxdp",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Havelock MacCormac",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-investigador.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": true
+  }
+ },
+ "_key": "!actors!1NLmRsadEmjyvUrs"
+}

@@ -1,0 +1,50 @@
+{
+ "_id": "k4xOlg2UAZfseSYX",
+ "name": "Luger P-08",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+3",
+  "bocajarro": 5,
+  "alcance": 75,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": "8 o 32"
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "375",
+  "peso": 1.0,
+  "anio": "1902",
+  "notas": "",
+  "descripcion": "<p>La Parabellum o Parabellum-Pistole, popularmente conocida como Luger, es una pistola semiautomática cuyo diseño fue patentado por Georg Luger en 1898 y fue producido por la fábrica alemana de armas Deutsche Waffen und Munitionsfabriken (DWM) a partir del año 1900. El diseño del sistema de Luger se basa en una anterior pistola de Hugo Borchardt, conocida como C-93. Luger rediseñó el sistema de Borchardt, logrando un conjunto de cerrojo y corredera mucho más pequeño. La primera pistola Parabellum fue adoptada por el Ejército Suizo en mayo de 1900. Posteriormente sería adoptada por el Ejército Alemán, con el código P-08, hasta que fue reemplazada por la Walther P-38, que empleaba la misma munición 9 x 19</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 68,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!k4xOlg2UAZfseSYX"
+}

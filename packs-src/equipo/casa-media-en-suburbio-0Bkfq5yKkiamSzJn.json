@@ -1,0 +1,27 @@
+{
+ "_id": "0Bkfq5yKkiamSzJn",
+ "name": "Casa media en suburbio",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/casa.svg",
+ "system": {
+  "categoria": "vivienda",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "30000",
+  "notas": "4 habitaciones, comedor, salón, cocina, despensa y 2 baños. Alquiler: 125 $/semana, 400 $/mes, 4000 $/año.",
+  "descripcion": "<p>4 habitaciones, comedor, salón, cocina, despensa y 2 baños. Alquiler: 125 $/semana, 400 $/mes, 4000 $/año.</p>"
+ },
+ "folder": "B9sHsphFmX8euTe7",
+ "sort": 28,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!0Bkfq5yKkiamSzJn"
+}

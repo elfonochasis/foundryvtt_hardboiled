@@ -1,0 +1,27 @@
+{
+ "_id": "EWxXwYI4wifttTON",
+ "name": "Radio militar (1940)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-radio-militar.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 10.0,
+  "coste": "250",
+  "notas": "Alcance 100 km o el de los repetidores instalados.",
+  "descripcion": "<p>Alcance 100 km o el de los repetidores instalados.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 59,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!EWxXwYI4wifttTON"
+}

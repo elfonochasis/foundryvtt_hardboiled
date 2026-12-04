@@ -1,0 +1,50 @@
+{
+ "_id": "fPdftvq9UIEh6ysp",
+ "name": "PPSh-41",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-subfusil.svg",
+ "system": {
+  "tipo": "subfusil",
+  "danio": "3d10",
+  "bocajarro": 4,
+  "alcance": 150,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 35,
+   "max": 35,
+   "texto": "35 o 70"
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 35,
+   "vaciar": 70
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "900",
+  "peso": 3.8,
+  "anio": "1941",
+  "notas": "",
+  "descripcion": "<p>El PPSh-41 fue diseñado por Georgi Shpagin como una alternativa barata y simplificada del subfusil PPD- 40. Fue una de las principales armas ligeras del Ejército Rojo durante la Segunda Guerra Mundial. La cantidad total de subfusiles PPSh-41 fabricados durante la guerra se estima en más de 6 millones. Manufacturado principalmente de chapa de acero estampada, podía ser alimentado mediante un cargador curvo de 30 proyectiles o uno de tambor con 70. Utiliza munición 7,62 x 25 Tokarev. El PPSh-41 fue ampliamente utilizado durante la Segunda Guerra Mundial y la Guerra de Corea.</p>"
+ },
+ "folder": "s4MUmdHFpFgsapTz",
+ "sort": 122,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!fPdftvq9UIEh6ysp"
+}

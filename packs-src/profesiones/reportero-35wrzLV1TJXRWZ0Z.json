@@ -1,0 +1,57 @@
+{
+ "_id": "35wrzLV1TJXRWZ0Z",
+ "name": "Reportero",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-reportero.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "",
+   "primerosAuxilios": "",
+   "ocultar": "secundaria",
+   "negociar": "secundaria",
+   "disparar": "",
+   "juego": "",
+   "liderazgo": "",
+   "supervivencia": "",
+   "vigilancia": "principal",
+   "humanidades": "secundaria",
+   "explosivos": "",
+   "disfraz": "secundaria",
+   "mantenimiento": "secundaria",
+   "presencia": "principal",
+   "hurtar": "secundaria",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "secundaria",
+   "preparacion": "secundaria",
+   "infiltracion": "principal",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Análisis de Datos, Análisis de Documentos, Callejeo, Cerrajería, Contabilidad Forense, Derecho, Detección de Mentiras, Fotografía, Historia, Idiomas, Interrogatorio, Investigar, Lengua de Plata, Lingüística, Recogida de Pruebas, Trivialidades",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "2d10*200",
+  "posesiones": "3d10*1000",
+  "sueldo": "1500",
+  "descripcion": "<p>Allí donde está la noticia, siempre hay un ávido reportero a la caza de la exclusiva. Se trata de tipos listos y rápidos que se desenvuelven con soltura en todos los ambientes, ya sea en un cóctel de etiqueta en la embajada o en las calles de los barrios más peligrosos de la gran ciudad. Algunos cuentan con una red de soplones que les proporcionan información de lo más variopinta, aunque la mayor de las veces esté adornada con invenciones o puros embustes. Sea como fuere, son capaces de plantarse en el lugar del crimen incluso antes que la policía.</p><p>Bien puede tratarse del típico periodista metomentodo, impertinente y vocinglero que trabaja por un miserable sueldo cubriendo las noticias de sucesos en una gaceta amarillista de segunda. O bien un columnista reputado, con recursos y contactos en lo más alto, siempre en busca del artículo de investigación definitivo que le abra las puertas del premio Pulitzer. Incluso un reportero gráfico por cuenta propia, que vende su trabajo a las principales cabeceras del país, y que estará allí donde salte la noticia antes que nadie, dispuesto a llevarse la exclusiva. De una forma u otra, incluyendo otras muchas posibilidades, el periodista es un arquetipo de personaje recurrente en toda buena historia detectivesca.</p><p>La novela de género nos ha legado buenos representantes de esta profesión, como Joseph “Rouletabille” Joséphin, obra del siempre entretenido Gaston Leroux. Destacamos la que consideramos su más obra lograda, El Misterio del Cuarto Amarillo, pero nuestro amigo ha protagonizado unas ocho novelas y cuenta con películas y hasta una serie de televisión.</p><p>Otro interesante periodista más moderno sería Mikael &quot;Kalle&quot; Blomkvist que, junto a Lisbeth Salander, protagonizan las novelas de Stieg Larsson. Y hay otros buenos ejemplos, como el personaje de Jim Qwilleran, y sus inseparables gatos siameses, Koko y Yum Yum, creados por la autora Lilian Jackson Braun, que los ha emplazado como protagonistas en nada menos que 29 novelas y unos pocos relatos.</p>"
+ },
+ "folder": null,
+ "sort": 22,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!35wrzLV1TJXRWZ0Z"
+}

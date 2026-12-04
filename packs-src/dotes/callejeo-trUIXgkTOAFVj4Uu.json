@@ -1,0 +1,29 @@
+{
+ "_id": "trUIXgkTOAFVj4Uu",
+ "name": "Callejeo",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-callejeo.svg",
+ "system": {
+  "habilidades": [
+   "persuasion",
+   "presencia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje que tenga esta Dote Investigativa sabe cómo comportarse entre timadores, prostitutas, chaperos, pandilleros, borrachos, adictos a sustancias estupefacientes y otros individuos habituales de los bajos fondos. Los personajes que la posean pueden:</p><ul><li>Hacer uso de sus conocimientos de la calle para desenvolverse sin generar problemas, evitando peleas y conflictos.</li><li>Identificar localizaciones poco seguras y gente peligrosa.</li><li>Recibir rumores del submundo o buscar información sobre alguien conocido entre criminales.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!trUIXgkTOAFVj4Uu"
+}

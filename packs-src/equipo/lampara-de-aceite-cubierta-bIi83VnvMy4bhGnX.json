@@ -1,0 +1,27 @@
+{
+ "_id": "bIi83VnvMy4bhGnX",
+ "name": "Lámpara de aceite cubierta",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-lampara.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 1.0,
+  "coste": "2,5",
+  "notas": "Dura 40 horas e ilumina hasta 3 metros. Rellenarla cuesta 1 $.",
+  "descripcion": "<p>Dura 40 horas e ilumina hasta 3 metros. Rellenarla cuesta 1 $.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 46,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!bIi83VnvMy4bhGnX"
+}

@@ -1,0 +1,57 @@
+{
+ "_id": "Ag2tZ7m6xq5wLiTH",
+ "name": "Gran cazador blanco",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-cazador.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "",
+   "pelear": "secundaria",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "",
+   "negociar": "secundaria",
+   "disparar": "principal",
+   "juego": "secundaria",
+   "liderazgo": "principal",
+   "supervivencia": "principal",
+   "vigilancia": "",
+   "humanidades": "secundaria",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "secundaria",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "",
+   "preparacion": "secundaria",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "secundaria",
+   "persuasion": ""
+  },
+  "eleccion": "",
+  "dotes": "Alta Sociedad, Balística, Biología, Botánica, Fotografía, Geología, Idiomas, Intimidación, Jerga Militar, Lengua de Plata, Líder Innato, Lingüística, Medicina, Negociación, Tozudo",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "4d10*500",
+  "posesiones": "2d10*2500",
+  "sueldo": "2000",
+  "descripcion": "<p>Durante la segunda mitad del siglo XIX y la primera del siglo XX, comenzaron a llegar a África no pocos individuos dispuestos a cobrarse las más grandes y peligrosas piezas de caza. Estos tipos (muchas veces personajes adinerados o de ascendencia aristocrática), excéntricos en no pocos casos, siempre dispuestos a correr todo tipo de aventuras enfrentándose a las más fieras criaturas, acabarían convirtiéndose en pintorescas personalidades, en ocasiones adornadas con un halo heroico que no siempre concordaba con la realidad. Algunos de ellos se asentarían por largas temporadas en el continente negro. Sea como fuere, eran hombres duros, con mucha experiencia y conocimientos del terreno, la flora y fauna, así como de los diversos pueblos nativos de la región en la que actúan, llegando a dominar varios idiomas locales y dialectos.</p><p>Quizás el más recordado ejemplo que podemos encontrar en la literatura no sea otro que Allan Quatermain, protagonista de la novela de H.R. Haggard Las Minas del Rey Salomón, publicada por vez primera en 1885. Otro personaje interesante dentro de esta categoría podría ser Denys Finch-Hatton, mencionado por la escritora Karen Blixen en su memorable libro Memorias de África. El marido de Blixen, Bror von Blixen- Finecke, fue otro cazador de renombre. También resulta apasionante la figura de Fritz Joubert Duquesne, soldado alemán que participó en la Segunda Guerra Bóer, gran cazador y espía durante la Primera y Segunda Guerra Mundial. Otros cazadores notorios fueron Alan Black, Bill Judd, Frederik C. Selous, Abel Chapman, Arthur Henry Neumann, Norman Magnus MacLeod of MacLeod, Frederick Russell Burnham, John A. Hunter, Philip H. Percival (quizás el más reconocido de todos ellos) y Frank M. “Bunny” Allen.</p><p>No queremos cerrar esta clase de personaje sin citar a los protagonistas de la película Los Demonios de la Noche (The Ghost and the Darkness, de 1996): el coronel John Henry Patterson (inspirado en el personaje real, representado por Val Kilmer) y Charles Remington, interpretado por Michael Douglas. Una película que siempre nos ha encantado.</p><p>También es muy posible usar este arquetipo para representar a esos pintorescos personajes rudos y expeditivos, que viven en lugares remotos y salvajes, en plena naturaleza y que, por avatares del destino, se ven envueltos en alguna intriga o aventura en la gran ciudad, un entorno muy diferente al que están acostumbrados, provocando todo tipo de situaciones, divertidas en ocasiones. Un buen ejemplo contemporáneo en la ficción podría ser el personaje de Cocodrilo Dundee, en la película del mismo título, protagonizada por Paul Hogan, donde podemos entretenernos con las peripecias de este inclasificable individuo y su gran cuchillo en la Gran Manzana.</p>"
+ },
+ "folder": null,
+ "sort": 15,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Ag2tZ7m6xq5wLiTH"
+}

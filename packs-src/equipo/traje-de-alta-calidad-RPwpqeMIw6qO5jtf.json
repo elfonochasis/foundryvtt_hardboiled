@@ -1,0 +1,27 @@
+{
+ "_id": "RPwpqeMIw6qO5jtf",
+ "name": "Traje de alta calidad",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/ropa-traje.svg",
+ "system": {
+  "categoria": "ropa",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "75",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "59S01neSGHydgH0X",
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!RPwpqeMIw6qO5jtf"
+}

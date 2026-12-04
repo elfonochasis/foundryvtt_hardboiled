@@ -1,0 +1,50 @@
+{
+ "_id": "dnWmA4jvIBsIkIqA",
+ "name": "Cuchillo serrado (1880)",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-serrado.svg",
+ "system": {
+  "tipo": "cuerpo",
+  "danio": "2d10",
+  "bocajarro": 0,
+  "alcance": 0,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 101,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "1",
+  "peso": 1.0,
+  "anio": "",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "wRGYoZ9pU9SIFBVR",
+ "sort": 8,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!dnWmA4jvIBsIkIqA"
+}

@@ -1,0 +1,50 @@
+{
+ "_id": "JrZW0DU8JuHHTkaL",
+ "name": "Mannlicher Carcano M1891",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-rifle.svg",
+ "system": {
+  "tipo": "rifle",
+  "danio": "3d10+5",
+  "bocajarro": 20,
+  "alcance": 500,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "400",
+  "peso": 4.0,
+  "anio": "1891",
+  "notas": "",
+  "descripcion": "<p>El nombre de Carcano es frecuentemente aplicado a una serie de fusiles y carabinas de cerrojo de fabricación italiana. Introducido en 1891, este fusil estaba calibrado para el cartucho sin pestaña Cartuccia Modello 1895 (6,5 x 52 Mannlicher-Carcano). Fue desarrollado en el Arsenal de Turín por el Técnico-Jefe Salvatore Carcano en 1890 y bautizado como Modello 91 (M91). Reemplazó sucesivamente a los anteriores fusiles y carabinas Carcano Mod. 1868 de calibre 17,5 mm, Vetterli M1870 y Vetterli-Vitali M1870/87 de calibre 10,35 mm. Siendo producido desde 1892 hasta 1945, el Carcano M91 fue empleado tanto en versión fusil como carabina por la mayoría de tropas italianas durante la Primera Guerra Mundial y Segunda Guerra Mundial, así como por algunas unidades alemanas durante esta última. Este fusil también fue empleado por Finlandia durante la Guerra de Invierno y por tropas regulares e irregulares en Siria, Túnez y Argelia durante diversos conflictos locales de posguerra.</p><p>Uno de estos fusiles fue empleado por Lee Harvey Oswald para asesinar al presidente Kennedy en Dallas, el 22 de noviembre de 1963. Aunque estamos seguros de que aquel día había otros tiradores desplegados en la Plaza Dealy disparando a la comitiva presidencial. Pero bueno, esta es una historia que podremos tratar en otra ocasión... u otro juego.</p>"
+ },
+ "folder": "1z3Z4jKefjoMbnsx",
+ "sort": 105,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!JrZW0DU8JuHHTkaL"
+}

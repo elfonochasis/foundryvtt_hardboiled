@@ -1,0 +1,57 @@
+{
+ "_id": "4IGeEIQOYSvjG3Fg",
+ "name": "Diletante",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-diletante.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "",
+   "pelear": "",
+   "primerosAuxilios": "",
+   "ocultar": "",
+   "negociar": "principal",
+   "disparar": "",
+   "juego": "",
+   "liderazgo": "principal",
+   "supervivencia": "",
+   "vigilancia": "",
+   "humanidades": "",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "",
+   "conocimientoAcademico": "",
+   "preparacion": "",
+   "infiltracion": "",
+   "cienciaNatural": "",
+   "persuasion": "principal"
+  },
+  "eleccion": "Escoge 10 Habilidades que no sean principales como Habilidades secundarias. Adulación y Alta Sociedad son obligatorias. Escoge Negociación o Negociador Innato y otras 3 Dotes relacionadas con tus Habilidades.",
+  "dotes": "Adulación, Alta Sociedad, Análisis de Datos, Análisis de Documentos, Análisis de Textos, Antropología, Antropología Forense, Arqueología, Arquitectura, Astronomía, Balística, Biología, Botánica, Burocracia, Callejeo, Cerrajería, Consuelo, Contabilidad Forense, Criptografía, Demoliciones, Derecho, Detección de Mentiras, Entomología Forense, Espionaje, Fabricar, Flirtear, Fotografía, Geología, Hipnosis, Historia, Historia del Arte, Historia Oral, Huellas Dactilares, Idiomas, Imitar, Interrogatorio, Intimidación, Investigar, Jerga Militar, Jerga Policial, Jugador Profesional, Lengua de Plata, Líder Innato, Lingüística, Mecánica de Vehículos, Medicina, Negociación, Negociador Innato, Ocultismo, Psicología Forense, Química, Recogida de Pruebas, Religión Comparada, Robar Coches, Tozudo, Trivialidades, Vigilancia Electrónica",
+  "dotesFijas": "Adulación, Alta Sociedad",
+  "numDotes": 4,
+  "ahorros": "2d10*1000",
+  "posesiones": "2d10*5000",
+  "sueldo": "5000",
+  "descripcion": "<p>Otro personaje recurrente del género es el diletante. Generalmente se trata de un individuo pudiente y ocioso, tal vez un rico hacendado o heredero de cascos ligeros, que gusta de las bellas artes y la contemplación, y se solaza en cultivar de manera no profesional algún campo del saber.</p><p>Quizás uno de los más célebres diletantes de la literatura de género no sea otro que la señorita Jane Marple, personaje creado por Agatha Christie, ejemplo paradigmático del investigador aficionado, cuya experiencia vital y fino conocimiento de la naturaleza humana la asisten para descubrir la verdad en los más complicados casos. En esta misma línea, aunque salvando las distancias, tenemos a las tres ancianas, Siiri, Irma y Anna- Lissa, protagonistas de las novelas de Minna Lindgren. Recordemos también el conocido como Club de los Viudos Negros (Isaac Asimov), un heterogéneo grupo de amigos que se reúnen puntualmente una vez al mes en el restaurante Milano de Nueva York para resolver los más intrincados casos. Y unos pocos ejemplos más como la señora Puck Ekstedt y su marido, que ayudan a la policía sueca a resolver casos en las más de cuarenta novelas escritas por Maria Lang.</p><p>Aunque, con su permiso, no podemos dejar de citar al que consideramos el epítome del investigador diletante: el gran Philo Vance, obra de S.S. Van Dine, protagonista de doce magníficas novelas de misterio y un puñado de películas. Vance es un personaje que puede llegar a resultar irritante, debido a su altivez, carácter desenvuelto, su esnobismo recalcitrante, aspecto y maneras atildadas en grado sumo. La arrogancia semoviente, podría decirse. Con todo, su inteligencia y sagacidad no tienen paragón.</p><p>En cierto modo parecido a Vance, tenemos al señor Potter que creara Rae Foley, como un rico heredero joven que disfruta investigando crímenes. Y en esta misma línea también descubrimos al igualmente atildado lord Peter Wimsey, creado por Dorothy Sayers.</p><p>También sería necesario nombrar a los detectives aficionados juveniles, que bien podrían encajar en esta categoría, como Nancy Drew, personaje femenino creado por Edward Stratemeyer, también creador de los Hardy Boys y Tom Swift. Nancy Drew es una detective de unos 16 años de edad que vive en River Heights, junto con su padre, el abogado Carson Drew, y su ama de llaves, Hannah Gruen. Su madre murió cuando ella tenía solamente tres años. Nuestra chica ocupa su tiempo resolviendo misterios, algunos de ellos surgen a su paso de forma casual y otros como parte de uno de los casos de su padre. En la mayoría de sus aventuras le acompañan sus dos mejores amigas, Bess Marvin y George Fayne, y ocasionalmente su novio Ned Nickerson.</p>"
+ },
+ "folder": null,
+ "sort": 10,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!4IGeEIQOYSvjG3Fg"
+}

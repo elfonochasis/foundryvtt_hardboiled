@@ -1,0 +1,50 @@
+{
+ "_id": "l4SrBOx1xeWgoD4Z",
+ "name": "Astra Modelo 400",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+5",
+  "bocajarro": 5,
+  "alcance": 150,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 9,
+   "max": 9,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "400",
+  "peso": 1.0,
+  "anio": "1921",
+  "notas": "",
+  "descripcion": "<p>2d10+6   5/250      9      450   1,1          1943 600 Beretta 1915    2d10+5   10/50      8      350   0,8          1915 Beretta 1935    2d10+6   10/60      8      350   0,9          1935 Bergmann 2d10+2    3/35      5      200   1,2          1896 1896 Bergmann 2d10+4    5/35      8      250    1           1901 Simplex</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 45,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!l4SrBOx1xeWgoD4Z"
+}

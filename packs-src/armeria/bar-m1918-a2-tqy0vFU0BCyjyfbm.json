@@ -1,0 +1,50 @@
+{
+ "_id": "tqy0vFU0BCyjyfbm",
+ "name": "BAR M1918 A2",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+2",
+  "bocajarro": 3,
+  "alcance": 1300,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 20,
+   "max": 20,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 10,
+   "vaciar": 20
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "2300",
+  "peso": 8.8,
+  "anio": "1918",
+  "notas": "",
+  "descripcion": "<p>4d10+2       3/1300      3/10/20        20           2300        8,8              1918 A2 1930. Puede ser recargado por otra Breda M30      4d10+3       3/1000      3/10/20        20           2000        11         persona mientras el portador dispara. Se encasquilla con 90-100</p><p>10,7 o Bren Mk I      4d10+3        3/550      3/20/40     50 o 100        3000                         1935 11,2 Browning 4d10+2        3/650      3/10/30        250          3000        47               1917 M1917 Browning                                         Cinta de balas 4d10+2       2/1800      3/35/70                     3500        58               1918 M2                                               externa Degtyarev 4d10+2        3/800      3/30/60        60           1900       12,5              1928 DP 1901. Se Hotchkiss                                         30 o cinta de 4d10        3/1000      3/15/30                     1500        13        encasquilla con M1909/Mk I                                         balas externa 90-100 Lewis Mk I      4d10         3/800      2/20/40      47 o 96        2900      13 o 14            1911 75 o cinta de MG 34        4d10+3       2/1200      3/37/75                     4800        20               1934 balas externa MG 42        4d10+4       2/1500     5/50/100     75 o 250        4000     20 o 21,5           1942 Maxim 4d10        2/1100      2/20/40        250          2600        69               1908 MG08</p>"
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 126,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!tqy0vFU0BCyjyfbm"
+}

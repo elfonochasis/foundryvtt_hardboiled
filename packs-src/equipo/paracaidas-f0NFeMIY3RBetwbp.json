@@ -1,0 +1,27 @@
+{
+ "_id": "f0NFeMIY3RBetwbp",
+ "name": "Paracaídas",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-paracaidas.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 5.0,
+  "coste": "450",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 56,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!f0NFeMIY3RBetwbp"
+}

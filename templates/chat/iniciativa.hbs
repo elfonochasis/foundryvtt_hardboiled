@@ -1,0 +1,18 @@
+<article class="hb-tarjeta hb-iniciativa hb-iniciativa-{{modo}}">
+  <header class="hb-t-membrete">
+    <span>{{titulo}}</span>
+  </header>
+  <ul class="hb-ini-lista">
+    {{#each filas}}
+    <li>
+      {{#if carta}}
+      <span class="hb-naipe {{#if carta.rojo}}rojo{{/if}} {{#if carta.comodin}}comodin{{/if}}"><img src="{{carta.img}}" alt="{{carta.texto}}"></span>
+      {{else}}
+      <span class="hb-ini-tirada">{{texto}}</span>
+      {{/if}}
+      <span class="hb-ini-nombre">{{nombre}}{{#if detalle}}<small>{{detalle}}</small>{{/if}}</span>
+      {{#if carta}}<span class="hb-ini-valor">{{carta.texto}}</span>{{/if}}
+    </li>
+    {{/each}}
+  </ul>
+</article>

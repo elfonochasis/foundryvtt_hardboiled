@@ -1,0 +1,50 @@
+{
+ "_id": "G069RftalBCqAEkM",
+ "name": "Roth-Steyr M1907",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+4",
+  "bocajarro": 5,
+  "alcance": 45,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 10,
+   "max": 10,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "400",
+  "peso": 1.1,
+  "anio": "1907",
+  "notas": "",
+  "descripcion": "<p>La Roth-Steyr M1907, también conocida como Roth-Krnka M.7, fue una pistola semiautomática suministrada a la Caballería del Ejército Austrohúngaro durante la Primera Guerra Mundial. Fue la primera pistola semiautomática en ser adoptada por el ejército de una de las grandes potencias de la época. La pistola hacía uso de un cartucho específico de 8 mm, denominado 8 x 19 Roth Steyr, en cargadores de 10 proyectiles. Se produjeron aproximadamente 99.000 pistolas desde 1908 hasta 1914. Tras la disolución del Imperio Austrohúngaro, la Roth-Steyr M1907 fue empleada por Yugoslavia; y también, aunque en cantidades limitadas, por austríacos y húngaros durante la Segunda Guerra Mundial. Tras la Primera Guerra Mundial, Italia recibió una cierta cantidad de pistolas como reparación de guerra por parte del Imperio Austrohúngaro, las cuales fueron puestas en servicio por los soldados italianos durante la Segunda Guerra Mundial. También fueron empleadas en Checoslovaquia y Polonia.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 81,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!G069RftalBCqAEkM"
+}

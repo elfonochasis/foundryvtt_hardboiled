@@ -1,0 +1,50 @@
+{
+ "_id": "YlgkPKyOEaUFtc5O",
+ "name": "Bergmann 1896",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+2",
+  "bocajarro": 3,
+  "alcance": 35,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 5,
+   "max": 5,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "200",
+  "peso": 1.2,
+  "anio": "1896",
+  "notas": "",
+  "descripcion": "<p>La Bergmann 1896 fue una pistola semiautomática desarrollada por el diseñador alemán Louis Schmeisser y vendida por la compañía de Theodor Bergmann. Contemporánea de las pistolas Mauser C96 y Borchardt C-93, la Bergmann 1896 no alcanzó el mismo éxito, aunque demostró un buen diseño. El arma se fabricó en varias versiones y empleaba los calibres 5 mm Bergmann o el 6,5 mm Bergmann, en cargadores de 5 cartuchos.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 49,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!YlgkPKyOEaUFtc5O"
+}

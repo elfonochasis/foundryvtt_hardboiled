@@ -1,0 +1,421 @@
+import { HB, PATH, SYSTEM_ID, tableValue, pvData, normalizar, costeProgresion } from "../config.mjs";
+import { control, conSigno } from "../dice/control.mjs";
+import { ataqueCuerpo, ataqueDistancia, detonar, resistirVeneno } from "../dice/combate.mjs";
+import { crearTarjeta } from "../dice/chat.mjs";
+
+export class HBActor extends Actor {
+
+  /* -------------------------------------------- */
+  /*  Creación                                     */
+  /* -------------------------------------------- */
+
+  async _preCreate(data, options, user) {
+    if ((await super._preCreate(data, options, user)) === false) return false;
+    const investigador = this.type === "investigador";
+    const proto = {
+      bar1: { attribute: "pv" },
+      displayBars: CONST.TOKEN_DISPLAY_MODES.OWNER_HOVER,
+      displayName: CONST.TOKEN_DISPLAY_MODES.OWNER_HOVER,
+      actorLink: investigador,
+      disposition: investigador ? CONST.TOKEN_DISPOSITIONS.FRIENDLY : CONST.TOKEN_DISPOSITIONS.HOSTILE,
+      sight: { enabled: investigador }
+    };
+    const cambios = { prototypeToken: foundry.utils.mergeObject(proto, data.prototypeToken ?? {}) };
+    if (!data.img || data.img === CONST.DEFAULT_TOKEN || data.img.includes("mystery-man")) {
+      cambios.img = `${PATH}/icons/${investigador ? "actor-investigador" : "actor-pnj"}.svg`;
+      cambios.prototypeToken.texture = { src: cambios.img };
+    }
+    this.updateSource(cambios);
+  }
+
+  _onUpdate(changed, options, userId) {
+    super._onUpdate(changed, options, userId);
+    if (userId !== game.user.id) return;
+    const pv = foundry.utils.hasProperty(changed, "system.pv") || foundry.utils.hasProperty(changed, "system.atributos.vigor");
+    if (pv) this._sincronizarEstados();
+  }
+
+  /** Activa o desactiva los estados de herida según los PV. */
+  async _sincronizarEstados() {
+    const h = this.system.heridas;
+    if (!h) return;
+    if (this.statuses.has("gravementeHerido") !== h.grave) await this.toggleStatusEffect("gravementeHerido", { active: h.grave });
+    if (this.statuses.has("moribundo") !== h.moribundo) await this.toggleStatusEffect("moribundo", { active: h.moribundo });
+  }
+
+  getRollData() {
+    const data = this.system.toObject(false);
+    for (const k of Object.keys(HB.atributos)) data[k] = this.system.atributo(k);
+    data.pegada = this.system.pegada;
+    return data;
+  }
+
+  /* -------------------------------------------- */
+  /*  Rasgos                                       */
+  /* -------------------------------------------- */
+
+  /** Valor base y etiqueta de un Atributo o Habilidad. */
+  valorRasgo(tipo, clave) {
+    if (tipo === "atributo") {
+      const def = HB.atributos[clave];
+      if (!def) return null;
+      return { tipo, clave, etiqueta: def.label, base: this.system.atributo(clave), sinHabilidad: false };
+    }
+    const def = HB.habilidades[clave];
+    if (!def) return null;
+    const base = this.system.habilidad(clave);
+    return { tipo, clave, etiqueta: def.label, base, sinHabilidad: base <= 0, atributoSugerido: def.atributo };
+  }
+
+  /** Modificadores que se aplican automáticamente por el estado del personaje. */
+  modificadoresAutomaticos(tipo, clave) {
+    const mods = [];
+    const h = this.system.heridas;
+    const fisico = (tipo === "atributo" && ["vigor", "destreza"].includes(clave))
+      || (tipo === "habilidad" && HB.habilidades[clave]?.fisica);
+    if (h?.grave && fisico) mods.push({ label: "Gravemente herido", value: -20 });
+    if (this.statuses.has("fatigado")) mods.push({ label: "Fatigado tras esprintar", value: -20 });
+    if (this.statuses.has("esposado") && tipo === "habilidad" && HB.habilidades[clave]?.fisica) {
+      mods.push({ label: "Esposado", value: -30 });
+    }
+    return mods;
+  }
+
+  /* -------------------------------------------- */
+  /*  Tiradas                                      */
+  /* -------------------------------------------- */
+
+  tirarAtributo(clave, opciones = {}) {
+    return control(this, { tipo: "atributo", clave, ...opciones });
+  }
+
+  tirarHabilidad(clave, opciones = {}) {
+    if (clave === "primerosAuxilios") {
+      opciones.botonesExito ??= [{ accion: "hb-curar", label: "Curar 1d10 PV", datos: { formula: "1d10" } }];
+      opciones.notasExito ??= ["Solo si se aplica hasta 1 hora después de sufrir el daño. Evita la muerte de un moribundo si se hace en el mismo turno o el siguiente."];
+    }
+    return control(this, { tipo: "habilidad", clave, ...opciones });
+  }
+
+  /** Atacar con un arma (o con los puños si no se indica). */
+  atacar(arma = null, { cuerpo = false } = {}) {
+    if (!arma) return ataqueCuerpo(this, null);
+    const s = arma.system;
+    if (s.esCuerpo && !cuerpo) return ataqueCuerpo(this, arma);
+    if (cuerpo && s.esCuerpo) return ataqueCuerpo(this, arma);
+    return ataqueDistancia(this, arma);
+  }
+
+  usarExplosivo(item) {
+    return detonar(this, item);
+  }
+
+  resistirVeneno(item) {
+    return resistirVeneno(this, item);
+  }
+
+  /** Usa una Dote Investigativa: éxito automático en la pista. */
+  async usarDote(dote) {
+    const limitadas = game.settings.get(SYSTEM_ID, "limitarDotes");
+    const conc = this.system.concentracion;
+    if (limitadas) {
+      if (conc.value <= 0) return ui.notifications.warn(`${this.name} no tiene Concentración para usar más Dotes en esta partida.`);
+      await this.update({ "system.concentracion.value": conc.value - 1 });
+    }
+    const habilidades = dote.system.habilidades.map(h => ({
+      label: HB.habilidades[h]?.label ?? h,
+      valor: this.system.habilidad(h)
+    }));
+    const tieneHabilidad = habilidades.some(h => h.valor > 0);
+    const botones = [];
+    const accion = dote.system.accion;
+    if (accion === "medicina") {
+      botones.push({ accion: "hb-control", label: "Curar (Ciencia Natural)", datos: { tipo: "habilidad", clave: "cienciaNatural", contexto: "Medicina: tratar heridas", exito: "medicina" } });
+    }
+    if (accion === "hipnosis") {
+      botones.push(
+        { accion: "hb-control", label: "Trance (Persuasión)", datos: { tipo: "habilidad", clave: "persuasion", contexto: "Hipnosis: estado hipnótico" } },
+        { accion: "hb-control", label: "Recuperar recuerdos (−20%)", datos: { tipo: "habilidad", clave: "persuasion", mod: -20, contexto: "Hipnosis: recuperar recuerdos" } },
+        { accion: "hb-control", label: "Aliviar dolor (−20%)", datos: { tipo: "habilidad", clave: "persuasion", mod: -20, contexto: "Hipnosis: aliviar dolor" } },
+        { accion: "hb-control", label: "Sugestión (−30%)", datos: { tipo: "habilidad", clave: "persuasion", mod: -30, contexto: "Hipnosis: sugestión posthipnótica" } }
+      );
+    }
+    let idiomas = null;
+    if (accion === "idiomas") {
+      const v = Math.max(this.system.habilidad("humanidades"), this.system.habilidad("persuasion"));
+      idiomas = { cantidad: Math.floor(v / 15), lista: dote.system.idiomas };
+    }
+    const desc = await foundry.applications.ux.TextEditor.implementation.enrichHTML(dote.system.descripcion, { relativeTo: dote });
+    return crearTarjeta({
+      tarjeta: "dote",
+      actor: { uuid: this.uuid, nombre: this.name, img: this.img },
+      titulo: dote.name,
+      img: dote.img,
+      habilidades,
+      tieneHabilidad,
+      sinTirada: accion !== "hipnosis",
+      concentracion: limitadas ? { value: conc.value - 1, max: conc.max } : null,
+      descripcion: desc,
+      idiomas,
+      botones
+    }, { actor: this });
+  }
+
+  /* -------------------------------------------- */
+  /*  Heridas                                      */
+  /* -------------------------------------------- */
+
+  /** Aplica daño y emite el parte médico correspondiente. */
+  async aplicarDanio(cantidad, { ko = false, origen = null } = {}) {
+    cantidad = Math.max(0, Math.floor(Number(cantidad) || 0));
+    if (!cantidad) return;
+    const pv = this.system.pv;
+    const antes = pv.value;
+    const despues = antes - cantidad;
+    const mitad = Math.floor(pv.max / 2);
+    await this.update({ "system.pv.value": despues });
+
+    const eventos = [];
+    const botones = [];
+    const suerte = (label, mod, contexto, alfallar) => botones.push({
+      accion: "hb-suerte", label, datos: { mod, contexto, alfallar: alfallar ?? "", actor: this.uuid }
+    });
+
+    const colapso = despues < -10 && antes >= -10;
+    const moribundo = !colapso && antes > 0 && despues <= 0;
+    const grave = antes > mitad && despues <= mitad && despues > 0;
+
+    if (colapso) {
+      eventos.push({ titulo: "Colapso", texto: "El daño supera en más de 10 los Puntos de Vida. Control de Suerte con −20% o muere sin remisión. Si lo supera, queda inconsciente 2d10 minutos y morirá si no recibe atención médica en una hora." });
+      suerte("Suerte −20% (sobrevivir)", -20, "Sobrevivir al colapso", "dead");
+      await this.toggleStatusEffect("inconsciente", { active: true });
+    } else if (moribundo) {
+      eventos.push({ titulo: "Moribundo", texto: "Cae inconsciente 1d10 minutos y debe superar de inmediato un control de Suerte. Si falla, muere, salvo que alguien supere Primeros Auxilios este turno o el siguiente." });
+      suerte("Suerte (evitar la muerte)", 0, "Moribundo: evitar la muerte", "");
+      botones.push({ accion: "hb-tirada", label: "Minutos inconsciente (1d10)", datos: { formula: "1d10", titulo: "Minutos inconsciente" } });
+      await this.toggleStatusEffect("inconsciente", { active: true });
+    } else if (grave) {
+      eventos.push({ titulo: "Gravemente herido", texto: "Movimiento a la mitad, −20% a Vigor, Destreza y Habilidades físicas. Necesita atención médica en 24 horas; si no, control de Suerte cada hora." });
+      if (game.settings.get(SYSTEM_ID, "inconscienciaGrave")) {
+        suerte("Suerte +20% (seguir consciente)", 20, "Evitar caer inconsciente por el shock", "inconsciente");
+      }
+    }
+    if (ko && despues > 0) {
+      eventos.push({ titulo: "Noqueado", texto: "Debe superar un control de Suerte o caerá inconsciente." });
+      suerte("Suerte (evitar el KO)", 0, "Evitar quedar inconsciente", "inconsciente");
+    }
+
+    return crearTarjeta({
+      tarjeta: "parte",
+      actor: { uuid: this.uuid, nombre: this.name, img: this.img },
+      origen,
+      cantidad,
+      antes,
+      despues,
+      max: pv.max,
+      pct: Math.clamp(despues / pv.max, 0, 1) * 100,
+      eventos,
+      botones
+    }, { actor: this, whisper: this.hasPlayerOwner ? null : ChatMessage.getWhisperRecipients("GM") });
+  }
+
+  /** Recupera Puntos de Vida sin superar el máximo. */
+  async curar(cantidad) {
+    cantidad = Math.max(0, Math.floor(Number(cantidad) || 0));
+    const pv = this.system.pv;
+    const nuevo = Math.min(pv.max, pv.value + cantidad);
+    await this.update({ "system.pv.value": nuevo });
+    return nuevo - pv.value;
+  }
+
+  /* -------------------------------------------- */
+  /*  Creación de personajes                       */
+  /* -------------------------------------------- */
+
+  /** Tirada de D100 con modificador de tabla. */
+  static async _tiradaTabla(tabla) {
+    const roll = await new Roll("1d100").evaluate();
+    const mod = tableValue(tabla, roll.total);
+    return { roll, tirada: roll.total, mod, valor: Math.clamp(roll.total + mod, 1, 100) };
+  }
+
+  /** Genera los Atributos al azar según el manual. */
+  async generarAtributos({ edad = null } = {}) {
+    const pnj = this.type === "pnj";
+    edad ??= this.system.edad ?? "adulto";
+    const filas = [];
+    const cambios = {};
+    const rolls = [];
+    for (const k of ["vigor", "destreza", "perspicacia", "carisma"]) {
+      let tabla = HB.tablas.atributos;
+      if (pnj) tabla = HB.tablas.pnjAtributos;
+      else if (edad === "joven") tabla = HB.tablas.atributosJoven[k];
+      else if (edad === "nino") tabla = HB.tablas.atributosNino[k];
+      const r = await HBActor._tiradaTabla(tabla);
+      rolls.push(r.roll);
+      filas.push({ label: HB.atributos[k].label, tirada: r.tirada, mod: conSigno(r.mod), valor: r.valor });
+      cambios[`system.atributos.${k}.value`] = r.valor;
+    }
+    const rs = await new Roll("1d100").evaluate();
+    rolls.push(rs);
+    const extraSuerte = !pnj && edad === "joven" ? 15 : !pnj && edad === "nino" ? 30 : 0;
+    const suerte = Math.clamp(Math.floor(rs.total / 2) + extraSuerte, 1, 100);
+    filas.push({ label: "Suerte", tirada: rs.total, mod: extraSuerte ? `÷2 +${extraSuerte}` : "÷2", valor: suerte });
+    cambios["system.atributos.suerte.value"] = suerte;
+
+    // Puntos de Vida
+    const vig = cambios["system.atributos.vigor.value"];
+    const pv = pvData(vig);
+    const rpv = await new Roll(`${pv.dados}d10`).evaluate();
+    rolls.push(rpv);
+    const pvMax = pv.base + rpv.total;
+    if (pnj) {
+      cambios["system.pv.max"] = pvMax;
+      cambios["system.pv.value"] = pvMax;
+    } else {
+      cambios["system.pv.tirada"] = rpv.total;
+      cambios["system.pv.dados"] = pv.dados;
+      cambios["system.pv.ajuste"] = 0;
+      cambios["system.pv.value"] = pvMax;
+    }
+    await this.update(cambios);
+    const s = this.system;
+
+    return crearTarjeta({
+      tarjeta: "nota",
+      estilo: "ficha",
+      titulo: "Alta en el expediente",
+      actor: { uuid: this.uuid, nombre: this.name, img: this.img },
+      tabla: { cabecera: ["Atributo", "D100", "Mod.", "Valor"], filas: filas.map(f => [f.label, f.tirada, f.mod, f.valor]) },
+      cuerpo: `<dl class="hb-dl">
+        <dt>Puntos de Vida</dt><dd>${pv.formula} → ${pvMax}</dd>
+        <dt>Pegada</dt><dd>+${s.pegada}</dd>
+        <dt>Movimiento</dt><dd>${s.movimientoBase} m</dd>
+        ${pnj ? "" : `<dt>Bonificación de Perspicacia</dt><dd>+${s.bonoPerspicacia}% a repartir entre Habilidades</dd>
+        <dt>Bonificación de Carisma</dt><dd>+${s.bonoCarisma}% a repartir entre Liderazgo, Negociar, Persuasión y Presencia</dd>`}
+      </dl>`
+    }, { actor: this, rolls });
+  }
+
+  /** Tira los dados de PV que falten tras subir el Vigor. */
+  async tirarDadosPendientes() {
+    const pv = this.system.pv;
+    if (!pv.pendientes) return ui.notifications.info("No hay dados de Puntos de Vida pendientes.");
+    const roll = await new Roll(`${pv.pendientes}d10`).evaluate();
+    await this.update({
+      "system.pv.tirada": pv.tirada + roll.total,
+      "system.pv.dados": pv.dados + pv.pendientes,
+      "system.pv.value": pv.value + roll.total
+    });
+    return roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor: this }), flavor: "Dados de Puntos de Vida por el aumento de Vigor" });
+  }
+
+  /** Genera las Habilidades principales y secundarias marcadas. */
+  async generarHabilidades() {
+    const pnj = this.type === "pnj";
+    const marcadas = Object.entries(this.system.habilidades).filter(([, h]) => h.tipo);
+    if (!marcadas.length) return ui.notifications.warn("Asigna primero una profesión o marca Habilidades principales y secundarias.");
+    const cambios = {};
+    const filas = [];
+    const rolls = [];
+    for (const [k, h] of marcadas) {
+      const principal = h.tipo === "principal";
+      const tabla = pnj
+        ? (principal ? HB.tablas.pnjPrincipales : HB.tablas.pnjSecundarias)
+        : (principal ? HB.tablas.habilidadesPrincipales : HB.tablas.habilidadesSecundarias);
+      const r = await HBActor._tiradaTabla(tabla);
+      rolls.push(r.roll);
+      cambios[`system.habilidades.${k}.value`] = r.valor;
+      filas.push([HB.habilidades[k].label, principal ? "P" : "S", r.tirada, conSigno(r.mod), `${r.valor}%`]);
+    }
+    await this.update(cambios);
+    filas.sort((a, b) => a[1].localeCompare(b[1]) || a[0].localeCompare(b[0]));
+    const s = this.system;
+    return crearTarjeta({
+      tarjeta: "nota",
+      estilo: "ficha",
+      titulo: "Habilidades",
+      actor: { uuid: this.uuid, nombre: this.name, img: this.img },
+      tabla: { cabecera: ["Habilidad", "", "D100", "Mod.", "Total"], filas },
+      cuerpo: pnj ? "" : `<p>Ahora reparte <strong>+${s.bonoPerspicacia}%</strong> (Perspicacia) entre cualquier Habilidad y <strong>+${s.bonoCarisma}%</strong> (Carisma) entre Liderazgo, Negociar, Persuasión y Presencia, sin superar el 100%.</p>`
+    }, { actor: this, rolls });
+  }
+
+  /** Ahorros y posesiones iniciales según la profesión. */
+  async generarDinero() {
+    const prof = this.system.profesion;
+    if (!prof) return ui.notifications.warn("El personaje no tiene profesión.");
+    const ra = await new Roll(prof.system.ahorros || "0").evaluate();
+    const rp = await new Roll(prof.system.posesiones || "0").evaluate();
+    await this.update({ "system.dinero.ahorros": ra.total, "system.dinero.posesiones": rp.total });
+    return crearTarjeta({
+      tarjeta: "nota",
+      estilo: "ficha",
+      titulo: "Ahorros y posesiones",
+      actor: { uuid: this.uuid, nombre: this.name, img: this.img },
+      cuerpo: `<dl class="hb-dl">
+        <dt>Ahorros iniciales</dt><dd>${prof.system.ahorros} → <strong>${ra.total} $</strong></dd>
+        <dt>Posesiones iniciales</dt><dd>${prof.system.posesiones} → <strong>${rp.total} $</strong> para gastar en todo lo que tiene, residencia incluida</dd>
+        <dt>Sueldo mensual</dt><dd>${prof.system.sueldo} $</dd>
+      </dl>`
+    }, { actor: this, rolls: [ra, rp] });
+  }
+
+  /** Asigna una profesión: marca Habilidades principales y secundarias. */
+  async aplicarProfesion(item) {
+    const viejas = this.items.filter(i => i.type === "profesion").map(i => i.id);
+    if (viejas.length) await this.deleteEmbeddedDocuments("Item", viejas);
+    const datos = item.toObject();
+    delete datos._id;
+    const [creada] = await this.createEmbeddedDocuments("Item", [datos]);
+    const cambios = {};
+    for (const k of Object.keys(HB.habilidades)) {
+      cambios[`system.habilidades.${k}.tipo`] = item.system.habilidades[k] ?? "";
+    }
+    if (this.type === "pnj") cambios["system.profesionNombre"] = item.name;
+    await this.update(cambios);
+
+    // Requisitos
+    const req = item.system.requisito;
+    if (req) {
+      const valor = Number(req.match(/\d+/)?.[0]) || 0;
+      const faltan = Object.keys(HB.atributos).filter(k => normalizar(req).includes(normalizar(HB.atributos[k].label)) && this.system.atributo(k) < valor);
+      if (faltan.length) ui.notifications.warn(`${item.name} requiere ${req}. ${this.name} no cumple el requisito.`);
+    }
+    // Dotes fijas
+    const fijas = item.system.listaDotesFijas;
+    if (fijas.length) await this.anadirDotesPorNombre(fijas);
+    return creada;
+  }
+
+  /** Busca Dotes por nombre en los compendios y las añade. */
+  async anadirDotesPorNombre(nombres) {
+    const pack = game.packs.get(`${SYSTEM_ID}.dotes`);
+    if (!pack) return;
+    const indice = await pack.getIndex();
+    const existentes = new Set(this.itemTypes.dote.map(d => normalizar(d.name)));
+    const crear = [];
+    for (let n of nombres) {
+      n = HB.aliasDotes[normalizar(n)] ?? n;
+      if (existentes.has(normalizar(n))) continue;
+      const entrada = indice.find(e => normalizar(e.name) === normalizar(n));
+      if (!entrada) continue;
+      const doc = await pack.getDocument(entrada._id);
+      crear.push(doc.toObject());
+    }
+    if (crear.length) await this.createEmbeddedDocuments("Item", crear);
+  }
+
+  /* -------------------------------------------- */
+  /*  Experiencia sin niveles                      */
+  /* -------------------------------------------- */
+
+  async mejorarRasgo(tipo, clave) {
+    const ruta = tipo === "atributo" ? `system.atributos.${clave}.value` : `system.habilidades.${clave}.value`;
+    const valor = foundry.utils.getProperty(this, ruta) ?? 0;
+    if (valor >= 100) return ui.notifications.info("Ya está al 100%.");
+    const coste = costeProgresion(valor, tipo === "atributo");
+    if (this.system.px.disponible < coste) return ui.notifications.warn(`Hacen falta ${coste} PX y solo quedan ${this.system.px.disponible}.`);
+    await this.update({ [ruta]: valor + 1, "system.px.gastado": this.system.px.gastado + coste });
+  }
+}

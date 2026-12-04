@@ -1,0 +1,50 @@
+{
+ "_id": "c0ZVVPxmxkBrMSF2",
+ "name": "Escopeta doble cañón",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-recortada.svg",
+ "system": {
+  "tipo": "escopeta",
+  "danio": "4d10",
+  "bocajarro": 10,
+  "alcance": 20,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 2,
+   "max": 2,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 10,
+  "dobleCanon": true,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "200",
+  "peso": 4.0,
+  "anio": "",
+  "notas": "El daño disminuye en 1d10 cada 10 metros de alcance. Puede disparar los 2 proyectiles con un solo ataque con un -10%, y causa el daño 2 veces si impacta",
+  "descripcion": "<p>Infinidad de empresas y armeros han fabricado escopetas calibre doce con dos cañones en paralelo o superpuestos. Algunos criminales y agentes de la ley modificaban estas armas mediante la variación del largo de los cañones para facilitar su ocultación.</p>"
+ },
+ "folder": "12QUeIiruQ8VVCnO",
+ "sort": 142,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!c0ZVVPxmxkBrMSF2"
+}

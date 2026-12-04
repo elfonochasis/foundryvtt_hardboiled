@@ -1,0 +1,50 @@
+{
+ "_id": "VeKMxM5SyeHbd4P6",
+ "name": "Beretta Modelo 38",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-subfusil.svg",
+ "system": {
+  "tipo": "subfusil",
+  "danio": "3d10",
+  "bocajarro": 4,
+  "alcance": 250,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 25,
+   "max": 25,
+   "texto": "25 o 40"
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 25,
+   "vaciar": 50
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "1000",
+  "peso": 4.0,
+  "anio": "1938",
+  "notas": "",
+  "descripcion": "<p>El Modelo 38 de Beretta y sus variantes fueron los subfusiles estándar del Ejército Italiano durante la Segunda Guerra Mundial. El arma entró en servicio en 1938. El subfusil Beretta también fue empleado por los ejércitos de Alemania y Rumanía durante la Segunda Guerra Mundial.</p><p>Los subfusiles M38 eran sumamente robustos y demostraron ser muy populares, tanto entre las fuerzas del Eje como para los soldados aliados, que no dudaron en emplear ejemplares capturados. Varios soldados alemanes, inclusive unidades de élite como las Waffen-SS y los Fallschirmjäger, preferían emplear el Modelo 38 en combate. Al disparar una versión italiana con mayor carga propulsora del cartucho 9 x 19 mm Parabellum, el Cartuccia Modello 38, el 38 era preciso a mayores distancias que otros subfusiles. En lugar de un selector de fuego, empleaba dos gatillos: uno para fuego semiautomático y otro para fuego automático. El Modelo 38 tenía una culata y un guardamano de madera, pesaba unos 3,3 kg cargado y su alcance efectivo era de unos 200 metros. Disponía de cargadores de unos 40 cartuchos.</p>"
+ },
+ "folder": "s4MUmdHFpFgsapTz",
+ "sort": 116,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!VeKMxM5SyeHbd4P6"
+}

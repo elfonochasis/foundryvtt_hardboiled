@@ -1,0 +1,28 @@
+{
+ "_id": "wvVvUIdcdYlynuTw",
+ "name": "Química",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-quimica.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural.</em></p><p>El personaje que tenga esta Dote tiene formación en análisis químico de toda clase de sustancias, pudiendo:</p><ul><li>Identificar drogas, medicamentos, toxinas y virus, entre otras muchas sustancias.</li><li>Relacionar muestras de tierra o vegetación de una prueba con la de una escena.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!wvVvUIdcdYlynuTw"
+}

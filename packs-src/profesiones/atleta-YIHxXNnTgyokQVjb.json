@@ -1,0 +1,57 @@
+{
+ "_id": "YIHxXNnTgyokQVjb",
+ "name": "Atleta",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-atleta.svg",
+ "system": {
+  "requisito": "Vigor y Destreza 50",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "secundaria",
+   "primerosAuxilios": "principal",
+   "ocultar": "",
+   "negociar": "",
+   "disparar": "secundaria",
+   "juego": "secundaria",
+   "liderazgo": "secundaria",
+   "supervivencia": "principal",
+   "vigilancia": "",
+   "humanidades": "",
+   "explosivos": "",
+   "disfraz": "secundaria",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "secundaria",
+   "montar": "secundaria",
+   "percepcion": "",
+   "conocimientoAcademico": "",
+   "preparacion": "principal",
+   "infiltracion": "",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "Escoge una Habilidad secundaria entre Ciencia Natural o Humanidades. Si es Ciencia Natural puede escoger una Dote entre Biología, Botánica, Geología, Medicina o Química; si es Humanidades, entre Análisis de Textos, Fotografía, Historia, Historia del Arte, Idiomas o Lingüística.",
+  "dotes": "Adulación, Alta Sociedad, Burocracia, Consuelo, Espionaje, Flirtear, Imitar, Intimidación, Trivialidades, Biología, Botánica, Geología, Medicina, Química, Análisis de Textos, Fotografía, Historia, Historia del Arte, Idiomas, Lingüística",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*1500",
+  "sueldo": "2000",
+  "descripcion": "<p>Los atletas son individuos dotados de excepcionales facultades físicas que les permiten participar de manera competitiva en muy diversas actividades deportivas. Pero no solamente estas personas han de descollar en lo físico, sino también a nivel mental, pues precisan de una mente serena y carácter decidido para sobreponerse al dolor físico y anímico y mantenerse más allá, por delante de sus competidores.</p><p>Los atletas siempre han sido personajes admirados, especialmente si se veían tocados por el éxito. Uno de los más importantes y perdurables no fue otro que el sin par estadounidense Jim Thorpe, considerado aún hoy uno de los más versátiles competidores de todos los tiempos. Nuestros personajes podrán ponerse en el papel de atletas poco conocidos, de relumbrón o, por el contrario, encarnar estrellas de fama mundial, como Mickey Mantle, Rocky Marciano, DiMaggio o Joe Louis, por citar unos pocos. Las posibilidades son infinitas, y por sus particulares condiciones, su resistencia y potencial físico, estos personajes pueden añadir mucho sabor a nuestras campañas y aventuras.</p>"
+ },
+ "folder": null,
+ "sort": 8,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!YIHxXNnTgyokQVjb"
+}

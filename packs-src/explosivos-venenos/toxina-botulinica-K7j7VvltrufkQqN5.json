@@ -1,0 +1,30 @@
+{
+ "_id": "K7j7VvltrufkQqN5",
+ "name": "Toxina botulínica",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-lata.svg",
+ "system": {
+  "modVigor": -20,
+  "efectoSupera": "1d10 de daño.",
+  "danioSupera": "1d10",
+  "efectoFalla": "Control de Suerte o muerte; 3d10 de daño si se supera.",
+  "danioFalla": "",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor (-20%).</p><p><strong>Si lo supera:</strong> 1d10 de daño.</p><p><strong>Si falla:</strong> Control de Suerte o muerte; 3d10 de daño si se supera.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 9,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!K7j7VvltrufkQqN5"
+}

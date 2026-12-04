@@ -1,0 +1,26 @@
+<div class="hb-renglones">
+  <div class="hb-renglon">
+    <label>Habilidad</label>
+    <select name="system.habilidad">{{selectOptions config.habilidadesVehiculo selected=system.habilidad}}</select>
+  </div>
+  <div class="hb-renglon hb-renglon-ancho">
+    <label>Maniobrabilidad</label>
+    <select name="system.maniobra" data-dtype="Number">{{selectOptions config.persecucion.maniobra selected=system.maniobra}}</select>
+  </div>
+  <div class="hb-renglon hb-renglon-ancho">
+    <label>Velocidad</label>
+    <select name="system.velocidad" data-dtype="Number">{{selectOptions config.persecucion.velocidad selected=system.velocidad}}</select>
+  </div>
+  <div class="hb-renglon">
+    <label>Coste ($)</label>
+    <input type="text" name="system.coste" value="{{system.coste}}">
+  </div>
+  <div class="hb-renglon">
+    <label>Año</label>
+    <input type="text" name="system.anio" value="{{system.anio}}">
+  </div>
+  <div class="hb-renglon hb-renglon-ancho">
+    <label>Notas</label>
+    <input type="text" name="system.notas" value="{{system.notas}}">
+  </div>
+</div>

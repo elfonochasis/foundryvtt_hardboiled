@@ -1,0 +1,50 @@
+{
+ "_id": "DkfQatGmWBMPLDHA",
+ "name": "Fusil de asalto avanzado",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-rayos.svg",
+ "system": {
+  "tipo": "futurista",
+  "danio": "4d10+5",
+  "bocajarro": 6,
+  "alcance": 600,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 50,
+   "max": 50,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 25,
+   "vaciar": 50
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "1500",
+  "peso": 3.0,
+  "anio": "",
+  "notas": "Modelo avanzado de los fusiles de asalto actuales",
+  "descripcion": ""
+ },
+ "folder": "Er52kaFgje7caE3O",
+ "sort": 168,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!DkfQatGmWBMPLDHA"
+}

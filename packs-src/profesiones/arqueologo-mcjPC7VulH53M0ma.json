@@ -1,0 +1,57 @@
+{
+ "_id": "mcjPC7VulH53M0ma",
+ "name": "Arqueólogo",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-arqueologo.svg",
+ "system": {
+  "requisito": "Perspicacia 60",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "secundaria",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "secundaria",
+   "negociar": "",
+   "disparar": "secundaria",
+   "juego": "",
+   "liderazgo": "",
+   "supervivencia": "principal",
+   "vigilancia": "",
+   "humanidades": "principal",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "secundaria",
+   "presencia": "",
+   "hurtar": "",
+   "pilotar": "secundaria",
+   "montar": "",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "principal",
+   "preparacion": "principal",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Análisis de Documentos, Análisis de Textos, Antropología, Arqueología, Burocracia, Criptografía, Fotografía, Historia, Historia del Arte, Historia Oral, Idiomas, Investigar, Lingüística, Ocultismo, Religión Comparada",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*1500",
+  "sueldo": "1500",
+  "descripcion": "<p>Los arqueólogos son aplicados estudiosos que buscan restos materiales de antiguas civilizaciones ya desaparecidas con objeto de aprender y comprender más sobre las mismas. Los primeros arqueólogos más parecían anticuarios que sesudos académicos, aunque esto fue cambiando con el tiempo. Unos pocos trocaron su vocación en profesión de riesgo, convirtiéndose en aventureros buscavidas, capaces de arriesgarlo todo en pos de extrañas e ignotas reliquias de antaño, algunas más próximas a la pura fantasía que a la realidad.</p><p>Creo que a todos se nos habrá venido a la mente quién es el ejemplo perfecto de personaje que encaja en este perfil. Sí, sin duda, Indiana Jones es el arqueólogo aventurero por antonomasia, un personaje noble y arrojado, capaz de viajar hasta el fin del mundo en busca de los más fabulosos tesoros.</p><p>Y hay otros personajes de novela que podrían encajar aquí, como Amelia Peaboy, creación de Elizabeth Peters. Amelia es una arqueóloga que, junto a su marido y sus hijos, resolverá todo tipo de misterios, principalmente en Egipto a finales del siglo XIX y principios del XX, a lo largo de casi veinte novelas. Incluso nos valdría, con sus licencias evidentes, el arqueólogo protagonista de la película clásica La Momia, de 1932, Frank Whemple, interpretado por David Manners. Y también en la gran pantalla tenemos a Benjamin Gates (Nicholas Cage), en películas como La Búsqueda; y Lara Croft, personaje archiconocido, también presente en videojuegos, al igual que Nathan Drake, otro arqueólogo de armas tomar en la serie de juegos de Uncharted para consola. Y nos valdría incluso el personaje interpretado por Tia Carrere, Sydney Fox, en la serie de televisión Relic Hunter (Cazatesoros).</p><p>Y por último, podríamos emplear como inspiración a alguno de los más reconocidos arqueólogos de verdad, como Howard Carter, descubridor de la tumba de Tutankhamon; o Hiram Bingham III, uno de los primeros arqueólogos en estudiar las ruinas de Machu Picchu.</p>"
+ },
+ "folder": null,
+ "sort": 3,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!mcjPC7VulH53M0ma"
+}

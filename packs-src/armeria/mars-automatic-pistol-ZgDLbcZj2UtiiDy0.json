@@ -1,0 +1,50 @@
+{
+ "_id": "ZgDLbcZj2UtiiDy0",
+ "name": "Mars Automatic Pistol",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+6",
+  "bocajarro": 5,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": -10,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "650",
+  "peso": 1.6,
+  "anio": "1890",
+  "notas": "-10% Disparar",
+  "descripcion": "<p>La pistola Mars, también conocida como Webley-Mars, fue desarrollada en 1900 por el inglés Hugh Gabbet-Fairfax, cuando trabajaba para la empresa Mars Syndicate Limited, sita en Birmingham. Su fabricación cesó en 1907. El arma estaba disponible en una variedad de calibres, desde el 8,5 mm, pasando por el 9 mm y .45 y empleaba un inusual mecanismo de cerrojo giratorio. El arma podía alojar en su cargador 7 cartuchos en calibre 9 mm y 6 en calibre .45.</p><p>La Mars fue rechazada por los expertos militares como posible reemplazo para el revólver Webley &amp; Scott, entonces en servicio en el Ejército Británico, debido al elevado retroceso, su considerable fogonazo y la complejidad mecánica. Solo se fabricaron 80 unidades.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 74,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!ZgDLbcZj2UtiiDy0"
+}

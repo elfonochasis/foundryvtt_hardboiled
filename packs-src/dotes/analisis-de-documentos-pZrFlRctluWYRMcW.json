@@ -1,0 +1,28 @@
+{
+ "_id": "pZrFlRctluWYRMcW",
+ "name": "Análisis de Documentos",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-documentos.svg",
+ "system": {
+  "habilidades": [
+   "conocimientoAcademico"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Conocimiento Académico.</em></p><p>Un personaje con esta Dote es un experto en el estudio de documentos físicos y gracias a ello puede:</p><ul><li>Determinar la antigüedad aproximada de un documento.</li><li>Identificar el fabricante del papel utilizado en un documento.</li><li>Diferenciar documentos falsificados de verdaderos.</li><li>Identificar grafías o trazos distintivos de la escritura.</li><li>Restaurar archivos en papel y libros deteriorados. Relacionar documentos escritos con aquellos que los escribieron.</li><li>Encontrar huellas dactilares en papel (aunque requerirá también tener la Dote Investigativa Huellas</li></ul><p>Dactilares, así como la Habilidad Ciencia Natural o Percepción para esto último).</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!pZrFlRctluWYRMcW"
+}

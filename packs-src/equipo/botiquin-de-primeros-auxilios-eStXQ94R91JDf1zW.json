@@ -1,0 +1,27 @@
+{
+ "_id": "eStXQ94R91JDf1zW",
+ "name": "Botiquín de primeros auxilios",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-botiquin.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 4.0,
+  "coste": "20",
+  "notas": "Permite a los personajes con la Dote Medicina curar 2d10+5 en lugar de 1d10+5 con Ciencia Natural.",
+  "descripcion": "<p>Permite a los personajes con la Dote Medicina curar 2d10+5 en lugar de 1d10+5 con Ciencia Natural.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 7,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!eStXQ94R91JDf1zW"
+}

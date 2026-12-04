@@ -1,0 +1,50 @@
+{
+ "_id": "H2M4SombZpgPJjnt",
+ "name": "Nambu Tipo 11",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+2",
+  "bocajarro": 3,
+  "alcance": 300,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 30,
+   "max": 30,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 15,
+   "vaciar": 30
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "2000",
+  "peso": 10.5,
+  "anio": "1922",
+  "notas": "",
+  "descripcion": "<p>La Tipo 11 era un diseño del conocido diseñador de armas Kijirō Nambu, similar a la ametralladora francesa Hotchkiss M1909 Benet-Mercie, aunque con numerosos cambios en la alimentación, los controles de fuego y el cerrojo del arma. Era una ametralladora enfriada por aire y accionada por los gases del disparo, que empleaba los mismos cartuchos que el fusil Tipo 38 (6,5 x 50 Arisaka). Una notable característica de la Tipo 11 era su tolva fija. En lugar de una cinta o un cargador extraíble, la tolva de la Tipo 11 había sido diseñada para contener 6 peines de 5 cartuchos empleados por el fusil Tipo 38. Los peines de 5 cartuchos eran apilados dentro de la tolva situada encima del cajón de mecanismo y eran presionados por un brazo con resorte. Los cartuchos eran extraídos uno por uno del peine inferior y aceitados por una bomba de aceite, luego este era expulsado y el siguiente peine caía automáticamente en el lugar del anterior mientras el arma disparaba. Más tarde algunas de estas armas serían modificadas para recibir cargadores curvos.</p>"
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 137,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!H2M4SombZpgPJjnt"
+}

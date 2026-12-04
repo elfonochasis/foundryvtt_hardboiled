@@ -1,0 +1,28 @@
+{
+ "_id": "r3xvODoVduypQX8e",
+ "name": "Negociación",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-negociacion.svg",
+ "system": {
+  "habilidades": [
+   "negociar"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Negociar.</em></p><p>El personaje que tenga esta Dote es un experto a la hora de hacer tratos con otros, convenciéndoles de que el mejor acuerdo para él también es el mejor acuerdo para ellos, pudiendo:</p><ul><li>Regatear para conseguir bienes o servicios ilegales o que normalmente estarían fuera de su alcance</li></ul><p>(requiere superar un control de Negociar).</p><ul><li>Mediar en situaciones con rehenes, logrando tiempo para situar a fuerzas especiales.</li><li>Intercambiar favores o información con otros.</li><li>Conseguir más de lo que el otro está dispuesto a entregar, o más barato (requiere superar un control de Negociar).</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!r3xvODoVduypQX8e"
+}

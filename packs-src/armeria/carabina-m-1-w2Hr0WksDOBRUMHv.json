@@ -1,0 +1,50 @@
+{
+ "_id": "w2Hr0WksDOBRUMHv",
+ "name": "Carabina M-1",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-rifle.svg",
+ "system": {
+  "tipo": "rifle",
+  "danio": "3d10+5",
+  "bocajarro": 25,
+  "alcance": 250,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 15,
+   "max": 15,
+   "texto": "15 o 30"
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "600",
+  "peso": 2.6,
+  "anio": "1938",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "1z3Z4jKefjoMbnsx",
+ "sort": 98,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!w2Hr0WksDOBRUMHv"
+}

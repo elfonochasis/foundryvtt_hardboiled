@@ -1,0 +1,50 @@
+{
+ "_id": "qn1L9CDCWTCe2xdM",
+ "name": "Hotchkiss M1909/Mk I",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10",
+  "bocajarro": 3,
+  "alcance": 1000,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 30,
+   "max": 30,
+   "texto": "30 o cinta de balas externa"
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 15,
+   "vaciar": 30
+  },
+  "encasquilla": 90,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "1500",
+  "peso": 13.0,
+  "anio": "1901",
+  "notas": "Se encasquilla con 90-100",
+  "descripcion": ""
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 132,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!qn1L9CDCWTCe2xdM"
+}

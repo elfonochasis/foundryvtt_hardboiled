@@ -1,0 +1,27 @@
+{
+ "_id": "jYwLD5YyY5TtUcNy",
+ "name": "Botas para nieve",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-botas.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 4.0,
+  "coste": "10",
+  "notas": "Permiten moverse por la nieve con facilidad. Sin ellas el Rango de Movimiento en la nieve se reduce a la mitad; con ellas, en 1.",
+  "descripcion": "<p>Permiten moverse por la nieve con facilidad. Sin ellas el Rango de Movimiento en la nieve se reduce a la mitad; con ellas, en 1.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 6,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!jYwLD5YyY5TtUcNy"
+}

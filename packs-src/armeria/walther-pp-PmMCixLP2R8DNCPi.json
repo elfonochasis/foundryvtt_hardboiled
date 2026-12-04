@@ -1,0 +1,50 @@
+{
+ "_id": "PmMCixLP2R8DNCPi",
+ "name": "Walther PP",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+3",
+  "bocajarro": 8,
+  "alcance": 60,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 8,
+   "max": 8,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "450",
+  "peso": 0.8,
+  "anio": "1929",
+  "notas": "",
+  "descripcion": "<p>Los modelos PP y PPK son dos populares y fiables pistolas fabricadas por Walther desde 1935. Las diferencias entre el modelo PP y el PPK son nimias, siendo la pistola PPK (del alemán Polizeipistole Kriminalmodel, pistola policial modelo detective) una versión compacta del modelo hermano PP. Ambas pistolas ganaron gran notoriedad por su diseño, mecanismo fiable y tamaño reducido, característica que facilitaba su ocultación, virtud muy apreciada por detectives y oficiales de policía cuando iban de paisano.</p><p>El Modelo PPK pasaría a la posteridad como el arma empleada por el inolvidable personaje literario y cinematográfico de James Bond, el singular agente secreto 007 creado por Ian Fleming.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 91,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!PmMCixLP2R8DNCPi"
+}

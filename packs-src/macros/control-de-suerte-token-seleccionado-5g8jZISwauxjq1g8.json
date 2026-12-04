@@ -1,0 +1,21 @@
+{
+ "_id": "5g8jZISwauxjq1g8",
+ "name": "Control de Suerte (token seleccionado)",
+ "type": "script",
+ "img": "systems/hardboiled/icons/dote-jugador.svg",
+ "command": "const a = canvas.tokens.controlled[0]?.actor ?? game.user.character;\nif (!a) ui.notifications.warn(\"Selecciona un token.\");\nelse a.tirarAtributo(\"suerte\");",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "author": null,
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!macros!5g8jZISwauxjq1g8"
+}

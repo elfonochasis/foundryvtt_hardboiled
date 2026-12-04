@@ -1,0 +1,21 @@
+{
+  "TYPES": {
+    "Actor": {
+      "investigador": "Investigador",
+      "pnj": "Personaje no jugador"
+    },
+    "Item": {
+      "profesion": "Profesión",
+      "dote": "Dote Investigativa",
+      "arma": "Arma",
+      "equipo": "Equipo",
+      "explosivo": "Explosivo",
+      "veneno": "Veneno",
+      "armadura": "Protección",
+      "vehiculo": "Vehículo"
+    }
+  },
+  "HB": {
+    "Sistema": "Hardboiled"
+  }
+}

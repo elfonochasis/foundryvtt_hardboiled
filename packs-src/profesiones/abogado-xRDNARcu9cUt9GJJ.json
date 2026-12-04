@@ -1,0 +1,57 @@
+{
+ "_id": "xRDNARcu9cUt9GJJ",
+ "name": "Abogado",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-abogado.svg",
+ "system": {
+  "requisito": "Perspicacia 60",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "",
+   "primerosAuxilios": "",
+   "ocultar": "",
+   "negociar": "secundaria",
+   "disparar": "",
+   "juego": "",
+   "liderazgo": "secundaria",
+   "supervivencia": "",
+   "vigilancia": "secundaria",
+   "humanidades": "principal",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "principal",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "secundaria",
+   "conocimientoAcademico": "principal",
+   "preparacion": "secundaria",
+   "infiltracion": "",
+   "cienciaNatural": "",
+   "persuasion": "principal"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Análisis de Datos, Burocracia, Callejeo, Contabilidad Forense, Consuelo, Derecho, Detección de Mentiras, Historia Oral, Interrogatorio, Intimidación, Investigar, Jerga Policial, Lengua de Plata, Negociación, Negociador Innato",
+  "dotesFijas": "",
+  "numDotes": 8,
+  "ahorros": "3d10*500",
+  "posesiones": "2d10*2500",
+  "sueldo": "3000",
+  "descripcion": "<p>Los abogados son aquellos individuos que ejercen profesionalmente la defensa jurídica de alguna de las partes en litigio. Son expertos en leyes y dominan muchos entresijos de los sistemas jurídicos para aprovechar el más mínimo resquicio en su beneficio y el de sus clientes. Muchos abogados, según su talante y moral, acaban entretejiendo peligrosas relaciones con sus más acaudalados y peligrosos clientes, normalmente miembros destacados de organizaciones criminales o empresarios de altos vuelos. Aunque, de normal, tienden a ser individuos honestos y dedicados a su profesión.</p><p>Ejemplo prototípico de estos profesionales en la literatura vendría a ser el inolvidable Perry Mason, célebre y habilidoso letrado con dotes detectivescas, creado por Erle Stanley Gardner. Pero ha habido otros muchos en la historia de la literatura, como Michael “Mickey” Haller, obra del incombustible Michael Connelly, hermanastro del no menos célebre Hieronymus “Harry” Bosch, detective de ficción en la policía de Los Ángeles, también pergeñado por Connelly.</p><p>Y hay más, como el incansable abogado londinense Arthur Crook, obra de Lucy Malleson bajo el seudónimo de Anthony Gilbert, cuyos casos han ocupado más de cincuenta novelas. Y el también londinense Grant Garfield, creado por Charles Franklin; o Mitch McDeere, del conocido John Grisham, protagonistas de la novela La Tapadera (y su versión cinematográfica). Terminamos con Deborah Knott, de Margaret Maron; y Rebecka Martinsson, de Åsa Larsson. Y esto en lo que toca a la ficción novelística, pero el cine y la televisión nos han dejado algunos buenos ejemplos, como Alicia Florrick en la actual serie The Good Wife, o todos los profesionales de la justicia presentes en series como El Abogado, La Ley de los Ángeles, Ley y Orden, y otras tantas. El cine también ha ofrecido muchos buenos abogados, fiscales y jueces, pero con citar uno tan solo creo que podríamos englobarlos a todos: el gran Atticus Finch, modelo de integridad moral donde los haya, protagonista de la novela, y la película, Matar un Ruiseñor. No deberíamos cerrar este apartado sin mentar la posibilidad de incluir abogados notorios en la historia, protagonistas de episodios apasionantes que bien podrían inspirar nuestras aventuras, como por ejemplo el caso de James B. Sullivan, que vemos retratado en la magnífica película El Puente de los Espías, como letrado que defendiera al espía soviético Rudolf Abel y negociara posteriormente su canje por el piloto de U-2 capturado por los soviéticos Francis Gary Powers.</p>"
+ },
+ "folder": null,
+ "sort": 1,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!xRDNARcu9cUt9GJJ"
+}

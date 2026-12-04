@@ -1,0 +1,30 @@
+{
+ "_id": "0DydjDqvdlm8EDIJ",
+ "name": "Arsénico",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-polvo.svg",
+ "system": {
+  "modVigor": 0,
+  "efectoSupera": "−10% a la acción por dolor intestinal y náuseas.",
+  "danioSupera": "",
+  "efectoFalla": "Control de Suerte o muerte. Si se supera, diarrea y malestar 2 días, −20% a la acción.",
+  "danioFalla": "",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor.</p><p><strong>Si lo supera:</strong> −10% a la acción por dolor intestinal y náuseas.</p><p><strong>Si falla:</strong> Control de Suerte o muerte. Si se supera, diarrea y malestar 2 días, −20% a la acción.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 1,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!0DydjDqvdlm8EDIJ"
+}

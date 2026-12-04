@@ -1,0 +1,27 @@
+{
+ "_id": "Bd5V4R3fZ6nWrEs3",
+ "name": "Antorchas",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-antorcha.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.5,
+  "coste": "0,5",
+  "notas": "Dura 2 horas e ilumina hasta 12 metros.",
+  "descripcion": "<p>Dura 2 horas e ilumina hasta 12 metros.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!Bd5V4R3fZ6nWrEs3"
+}

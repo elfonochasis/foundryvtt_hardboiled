@@ -1,0 +1,50 @@
+{
+ "_id": "eZ4Adv4qVNIUTumj",
+ "name": "Lebel Mle 1892",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+2",
+  "bocajarro": 5,
+  "alcance": 90,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "400",
+  "peso": 0.9,
+  "anio": "1892",
+  "notas": "",
+  "descripcion": "<p>El revólver Modelo 1892 (también conocido como revólver Lebel o 8mm St. Etienne) fue un arma de servicio francesa producida por Manufacture d&#x27; Armes de Saint- Étienne como reemplazo para el revólver MAS 1873. Fue el arma estándar de los oficiales en el ejército francés durante la Primera Guerra Mundial, y más tarde la policía francesa adoptaría el arma hasta mediados los años 60. El Lebel estaba bien acabado con materiales de calidad, aunque su calibre era más pequeño que el de muchos otros revólveres militares del período, incluyendo el revólver Webley y su predecesor, el revólver MAS 1873.</p><p>Nagant M1895 El revólver Nagant M1895 es un revólver de doble acción con un tambor para 7 cartuchos en calibre 7,62 Nagant, diseñado y producido por el industrial belga Léon Nagant para el Imperio Ruso, siendo también adoptado por la policía y el ejército de Suecia (el M1887 en calibre 7,5 mm), Noruega (el M1893), Polonia, Francia (en calibre 8 mm) y Grecia (el Peristrofon M1895).</p><p>El M1895 tiene un mecanismo que, mientras es amartillado, el tambor gira primero y luego es empujado hacia delante, cerrando así el espacio entre el tambor y el cañón. El cartucho, también característico, juega un importante papel en sellar y evitar los escapes de gases del arma. La bala se encuentra totalmente dentro del casquillo y este tiene un diámetro ligeramente reducido en la boca. El cañón presenta una sección cónica en la parte posterior, la cual acepta la boca del cartucho y así completa el sello de gases. Al sellarse el espacio, la velocidad de la bala se incrementa entre 15 y 45 metros por segundo. Por todo ello, l os revólveres Nagant debían cargarse cartucho por cartucho a través de una portilla de recarga, lo cual implicaba la extracción manual de cada cartucho disparado, haciendo que la recarga fuese lenta y laboriosa.</p><p>El sistema de fuego cerrado permitía al revólver Nagant, poder ser equipado con un silenciador, cualidad que muy pocos revólveres de la época compartían. Durante la Segunda Guerra Mundial, un pequeño número de revólveres Nagant empleados por las tropas rusas de reconocimiento y observación fueron equipados con un tipo de silenciador conocido como Bramit. La Checa, el NKVD y la KGB son conocidos por haber empleado el Nagant silenciado para asesinatos.</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 34,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!eZ4Adv4qVNIUTumj"
+}

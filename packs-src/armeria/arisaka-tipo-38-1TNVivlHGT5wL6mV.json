@@ -1,0 +1,50 @@
+{
+ "_id": "1TNVivlHGT5wL6mV",
+ "name": "Arisaka Tipo 38",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-rifle.svg",
+ "system": {
+  "tipo": "rifle",
+  "danio": "3d10+5",
+  "bocajarro": 20,
+  "alcance": 400,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 5,
+   "max": 5,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "700",
+  "peso": 4.0,
+  "anio": "1906",
+  "notas": "",
+  "descripcion": "<p>El Arisaka Tipo 38 es un fusil de cerrojo que fue durante un período el fusil estándar del Ejército Imperial Japonés en la Segunda Guerra Mundial. Tiene un cargador interno fijo, que es alimentado mediante peines de 5 balas. También es conocido en Japón como Carabina Tipo 38 de la Era Meiji. Un fusil similar anterior era el Tipo 30, que también fue empleado a la vez que este. Ambos fusiles también son llamados Arisaka por el nombre de su inventor el coronel Nariakira Arisaka.</p><p>Para 1940, más de tres millones de fusiles Tipo 38 se habían suministrado al Ejército Imperial Japonés. Sin embargo, las desventajas del Tipo 38 durante la segunda guerra sino-japonesa llevaron a la introducción del Tipo 99 a partir de 1939. El nuevo fusil disparaba el cartucho 7,70 x 58 Arisaka, que ya era empleado por la ametralladora pesada Tipo 92 y la ametralladora ligera Tipo 97. Sin embargo, no todas las unidades recibieron el nuevo fusil y la combinación de modelos con cartuchos incompatibles produjo considerables problemas de logística durante la Segunda Guerra Mundial. Arisaka Tipo 44 El Tipo 44 es un fusil de cerrojo japonés utilizado en la Segunda Guerra Mundial. Este fusil también es a menudo mencionado como Carabina Tipo 44 o bien Carabina de Caballería Arisaka 44.</p><p>Este fusil era una variante más corta del Fusil de Caballería Tipo 38, siendo su principal diferencia la bayoneta plegable tipo aguja que iba guardada bajo el cañón. En el lado derecho del fusil, debajo del punto de mira, se encontraba un gancho. Este imitaba al de la bayoneta Tipo 30 que se usaba en las técnicas de esgrima con bayoneta que se enseñaban a los soldados japoneses de la época. En la culata del Tipo 44 se halla un compartimiento para almacenar una baqueta de limpieza compuesta por dos piezas. El acceso a este compartimiento se hacía mediante una ingeniosa portilla giratoria.</p><p>El Tipo 44 emplea el cartucho 6,5 x 50 Arisaka y tiene un depósito interno fijo con capacidad de 5</p>"
+ },
+ "folder": "1z3Z4jKefjoMbnsx",
+ "sort": 94,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!1TNVivlHGT5wL6mV"
+}

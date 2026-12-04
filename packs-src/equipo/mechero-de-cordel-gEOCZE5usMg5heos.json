@@ -1,0 +1,27 @@
+{
+ "_id": "gEOCZE5usMg5heos",
+ "name": "Mechero de cordel",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-mechero.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.1,
+  "coste": "0,2",
+  "notas": "Enciende fuegos en 1 minuto.",
+  "descripcion": "<p>Enciende fuegos en 1 minuto.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 50,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!gEOCZE5usMg5heos"
+}

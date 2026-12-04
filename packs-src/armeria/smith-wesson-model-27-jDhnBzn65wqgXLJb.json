@@ -1,0 +1,50 @@
+{
+ "_id": "jDhnBzn65wqgXLJb",
+ "name": "Smith & Wesson Model 27",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+6",
+  "bocajarro": 4,
+  "alcance": 160,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "650",
+  "peso": 1.5,
+  "anio": "1927",
+  "notas": "",
+  "descripcion": "<p>Este reconocible modelo fue producido por primera vez en 1935 y muchas versiones del mismo se mantienen hoy día en producción. El revólver estaba disponible en varias longitudes de cañón y disponía además de miras ajustables. Sin duda, su característica más reseñable era el cartucho empleado, el poderoso . 357 Magnum, aunque también podía acoger el .38 Especial en su tambor para 6 balas.</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 37,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!jDhnBzn65wqgXLJb"
+}

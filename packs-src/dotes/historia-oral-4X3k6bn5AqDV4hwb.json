@@ -1,0 +1,29 @@
+{
+ "_id": "4X3k6bn5AqDV4hwb",
+ "name": "Historia Oral",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-oral.svg",
+ "system": {
+  "habilidades": [
+   "persuasion",
+   "presencia"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>Aquellos que tengan esta Dote son capaces de encontrar fuentes dispuestas a hablar, ganarse su confianza y reunir testimonios orales (normalmente interminables) sobre hechos históricos, tradiciones locales, folclore, leyendas familiares o cotilleos. Esta es una excelente forma de hacer investigación en sociedades analfabetas o casi analfabetas, así como en comunidades rurales o pequeñas ciudades en general. También incluye la toma de notas a mano o la realización de grabaciones sin asustar a nuestras fuentes, aunque para hacerlo sin que se den cuenta se necesitará superar un control de Ocultar.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!4X3k6bn5AqDV4hwb"
+}

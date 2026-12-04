@@ -1,0 +1,50 @@
+{
+ "_id": "E9yfDCASX5fW2Oib",
+ "name": "FN FAL",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-asalto.svg",
+ "system": {
+  "tipo": "moderna",
+  "danio": "4d10+1",
+  "bocajarro": 3,
+  "alcance": 200,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 30,
+   "max": 30,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 15,
+   "vaciar": 30
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "1100",
+  "peso": 4.0,
+  "anio": "1954",
+  "notas": "",
+  "descripcion": ""
+ },
+ "folder": "cBSOf9QgbJ1p8OXK",
+ "sort": 152,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!E9yfDCASX5fW2Oib"
+}

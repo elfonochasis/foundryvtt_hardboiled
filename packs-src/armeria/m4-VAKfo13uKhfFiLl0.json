@@ -1,0 +1,50 @@
+{
+ "_id": "VAKfo13uKhfFiLl0",
+ "name": "M4",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-asalto.svg",
+ "system": {
+  "tipo": "moderna",
+  "danio": "4d10+2",
+  "bocajarro": 5,
+  "alcance": 500,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 30,
+   "max": 30,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 15,
+   "vaciar": 30
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "1100",
+  "peso": 3.7,
+  "anio": "1997",
+  "notas": "fusil de asalto",
+  "descripcion": ""
+ },
+ "folder": "cBSOf9QgbJ1p8OXK",
+ "sort": 159,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!VAKfo13uKhfFiLl0"
+}

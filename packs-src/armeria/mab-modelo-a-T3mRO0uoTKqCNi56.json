@@ -1,0 +1,50 @@
+{
+ "_id": "T3mRO0uoTKqCNi56",
+ "name": "MAB Modelo A",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "2d10+3",
+  "bocajarro": 8,
+  "alcance": 40,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 5,
+   "max": 5,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 10,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "300",
+  "peso": 0.5,
+  "anio": "1921",
+  "notas": "+10% Ocultar",
+  "descripcion": "<p>La MAB modelo A de 6,35 mm es una pistola de bolsillo fabricada en Francia, imitando el modelo FN 1906 de Browning. El arma emplea una bala de calibre 6,35 en un cargador con capacidad para 5 proyectiles.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 69,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!T3mRO0uoTKqCNi56"
+}

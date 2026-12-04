@@ -1,0 +1,50 @@
+{
+ "_id": "F9ceZzKXp3Pec5l1",
+ "name": "FitzGerald Special",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-revolver.svg",
+ "system": {
+  "tipo": "revolver",
+  "danio": "3d10+2",
+  "bocajarro": 10,
+  "alcance": 50,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 6,
+   "max": 6,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "425",
+  "peso": 0.7,
+  "anio": "1918",
+  "notas": "",
+  "descripcion": "<p>El FitzGerald Special, también conocido como Fitz Special o Fitz Colt, es un revólver compacto especialmente modificado para facilitar su ocultación. El concepto fue desarrollado por John Henry Fitzgerald, un empleado de Colt de 1918 a 1944.</p><p>Estos revólveres modificados destacaban por su cañón acortado a dos pulgadas, culata redondeada y la eliminación de la mitad delantera del guardamonte y parte del resalte del martillo percutor. De esta manera, el arma se puede extraer rápidamente con poco riesgo de que se enganche en la ropa. El guardamonte modificado facilita el tiro rápido instintivo, incluso para tiradores con dedos gruesos o guantes. El propio Fitzgerald construiría muchos Fitz Special bajo encargo, la mayoría empleando el calibre .38 Especial. Muchos de sus clientes eran agentes de policía o detectives.</p>"
+ },
+ "folder": "BAOyLSOYEWywbgEb",
+ "sort": 33,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!F9ceZzKXp3Pec5l1"
+}

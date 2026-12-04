@@ -1,0 +1,27 @@
+{
+ "_id": "LmAYaMqY3ooTSbpc",
+ "name": "Binoculares",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-binoculares.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 1.0,
+  "coste": "10",
+  "notas": "Permite distinguir objetos hasta 1 km.",
+  "descripcion": "<p>Permite distinguir objetos hasta 1 km.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 3,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!LmAYaMqY3ooTSbpc"
+}

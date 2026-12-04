@@ -1,0 +1,27 @@
+{
+ "_id": "O1koFEEQmH1a5hiI",
+ "name": "Contador Geiger (1947)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-geiger.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.8,
+  "coste": "100",
+  "notas": "Mide la radioactividad en un cono de 5 metros y 90 grados.",
+  "descripcion": "<p>Mide la radioactividad en un cono de 5 metros y 90 grados.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 20,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!O1koFEEQmH1a5hiI"
+}

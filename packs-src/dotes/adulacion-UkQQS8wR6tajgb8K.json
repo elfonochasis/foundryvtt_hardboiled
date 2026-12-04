@@ -1,0 +1,28 @@
+{
+ "_id": "UkQQS8wR6tajgb8K",
+ "name": "Adulación",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-adulacion.svg",
+ "system": {
+  "habilidades": [
+   "persuasion"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Persuasión.</em></p><p>El investigador es bueno consiguiendo que la gente le ayude, y logra esto a base de halagarlos, algo que pueden hacer de forma muy sutil o muy descarada, según interpretación. Gracias al uso de esta Dote podemos conseguir que:</p><ul><li>Nos revelen información.</li><li>Nos hagan pequeños favores.</li><li>Nos vean como alguien de fiar o como alguien simpático.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!UkQQS8wR6tajgb8K"
+}

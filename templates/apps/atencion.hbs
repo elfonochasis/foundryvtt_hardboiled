@@ -1,0 +1,45 @@
+<div class="hb-app-cuerpo hb-atencion-cuerpo">
+  <header class="hb-app-membrete">
+    <span>Jefatura de policía</span>
+    <span>Registro de incidencias</span>
+  </header>
+
+  <div class="hb-atencion-indicador zona-{{zona}}">
+    <span class="hb-num-enorme">{{valor}}<small>%</small></span>
+    <div class="hb-atencion-regla">
+      <span class="hb-atencion-relleno" style="width:{{valor}}%"></span>
+      {{#each marcas}}<i style="left:{{this}}%"><b>{{this}}</b></i>{{/each}}
+    </div>
+    <p class="hb-dialogo-nota">Si pasa {{intervalo}} sin nuevos incidentes, baja un {{reduccion}}%.</p>
+  </div>
+
+  {{#if esGM}}
+  <div class="hb-botonera">
+    <button type="button" class="hb-boton rojo" data-action="tirar"><i class="fa-solid fa-dice-d10"></i> Tirar atención</button>
+    <button type="button" class="hb-boton" data-action="pasarTiempo"><i class="fa-solid fa-hourglass-half"></i> Pasa {{intervalo}}</button>
+    <label class="hb-campo hb-campo-corto"><input type="number" name="ajuste" value="5" step="5"></label>
+    <button type="button" class="hb-boton" data-action="ajustar">Ajustar</button>
+    <button type="button" class="hb-boton secundario" data-action="limpiar">Archivar</button>
+  </div>
+
+  <div class="hb-atencion-crimenes">
+    <h3 class="hb-rotulo">Delitos cometidos</h3>
+    <ul>
+      {{#each crimenes}}
+      <li><a data-action="sumar" data-mod="{{mod}}" data-texto="{{label}}"><span>{{label}}</span><b>+{{mod}}%</b></a></li>
+      {{/each}}
+    </ul>
+  </div>
+  {{/if}}
+
+  {{#if registro.length}}
+  <div class="hb-atencion-registro">
+    <h3 class="hb-rotulo">Últimas anotaciones</h3>
+    <ol>
+      {{#each registro}}
+      <li><span class="hb-fecha">{{fecha}}</span> <span>{{texto}}</span> {{#if mod}}<b>{{hbSigno mod}}</b>{{/if}}</li>
+      {{/each}}
+    </ol>
+  </div>
+  {{/if}}
+</div>

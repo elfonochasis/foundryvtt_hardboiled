@@ -1,0 +1,28 @@
+{
+ "_id": "myK4xVr6M0dxovFA",
+ "name": "Psicología Forense",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-psicologia.svg",
+ "system": {
+  "habilidades": [
+   "conocimientoAcademico"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Conocimiento Académico.</em></p><p>Los que tengan esta Dote saben aplicar conocimientos de psicología para resolver casos criminales. El personaje puede usar su conocimiento y, basándose en casos anteriores de crímenes similares, crear un perfil que detalle la franja de edad, hábitos, actitudes y posible historia personal del delincuente a partir de los detalles de la escena de un crimen.</p><p>También puede deducir información relevante a partir de la observación de un determinado individuo, especialmente cuando reaccionan a la presión.</p><p>Además, la Dote permite confortar, consolar y dar perspectiva a personas con problemas mentales (hacer que un personaje en estado de pánico recupere la calma o tratar una enfermedad mental crónica).</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!myK4xVr6M0dxovFA"
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "JW3TgLXBKuaKhnim",
+ "name": "Geología",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-geologia.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural.</em></p><p>El personaje es un experto en rocas, en identificar tipos de minerales y en la historia ctónica del planeta. Usando esta Dote se puede:</p><ul><li>Analizar e identificar muestras de tierra, cristales, minerales y cosas por el estilo.</li><li>Determinar la edad de un estrato rocoso.</li><li>Datar e identificar fósiles.</li><li>Evaluar terrenos para la agricultura y la industria.</li><li>Identificar lugares prometedores para instalar minas, pozos petrolíferos o de agua, etc.</li><li>Anticipar eventos volcánicos o sísmicos, avalanchas y otros fenómenos terrestres.</li><li>Saber si la tierra ha sido removida recientemente por muy bien que se haya intentado ocultar.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!JW3TgLXBKuaKhnim"
+}

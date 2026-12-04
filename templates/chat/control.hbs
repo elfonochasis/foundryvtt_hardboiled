@@ -1,0 +1,88 @@
+<article class="hb-tarjeta hb-informe hb-{{clase}}">
+  <header class="hb-t-cabecera">
+    <img class="hb-t-retrato" src="{{actor.img}}" alt="">
+    <div class="hb-t-titulos">
+      <span class="hb-t-sub">{{subtitulo}}</span>
+      <h3 class="hb-t-titulo">{{titulo}}</h3>
+      {{#if contexto}}<span class="hb-t-contexto">{{contexto}}</span>{{/if}}
+      {{#if maniobraTexto}}<span class="hb-t-contexto">{{maniobraTexto}}</span>{{/if}}
+    </div>
+  </header>
+
+  <div class="hb-t-resultado">
+    <div class="hb-t-dados" title="D100: {{tirada}}">
+      <span class="hb-dado">{{hbDecenas tirada}}</span><span class="hb-dado">{{hbUnidades tirada}}</span>
+    </div>
+    <div class="hb-t-contra">
+      <span class="hb-t-etiqueta">contra</span>
+      <span class="hb-t-objetivo">{{objetivo}}</span>
+    </div>
+    <span class="hb-sello {{sello.clase}}">{{sello.texto}}</span>
+  </div>
+
+  <div class="hb-t-ne">
+    {{#if exito}}Nivel de Éxito <strong>{{ne}}</strong>{{else}}Falla por <strong>{{hbSigno margen}}</strong>{{/if}}
+  </div>
+
+  <details class="hb-t-desglose">
+    <summary>Base {{base}}{{#each mods}} · {{label}} {{txt}}{{/each}}</summary>
+    <ul>
+      <li><span>Valor base</span><span>{{base}}</span></li>
+      {{#each mods}}<li><span>{{label}}</span><span>{{txt}}</span></li>{{/each}}
+      <li class="total"><span>Objetivo</span><span>{{objetivo}}</span></li>
+    </ul>
+  </details>
+
+  {{#if notas.length}}
+  <ul class="hb-t-notas">{{#each notas}}<li>{{this}}</li>{{/each}}</ul>
+  {{/if}}
+
+  {{#if opuesto}}
+  <section class="hb-t-opuesto">
+    <h4 class="hb-t-opuesto-titulo">{{#if (hbIgual opuesto.tipo "social")}}Conflicto social{{else if (hbIgual opuesto.tipo "cuerpo")}}Defensa{{else}}Control opuesto{{/if}}</h4>
+    {{#each opuesto.objetivos}}
+    <div class="hb-t-rival {{#if desenlace}}resuelto gana-{{desenlace.ganador}}{{/if}}">
+      <img src="{{img}}" alt="">
+      <div class="hb-t-rival-cuerpo">
+        <span class="hb-t-rival-nombre">{{nombre}}</span>
+        {{#if resultado}}
+          {{#if resultado.sinDefensa}}
+          <span class="hb-t-rival-tirada">sin defensa</span>
+          {{else}}
+          <span class="hb-t-rival-tirada">{{resultado.etiqueta}}: <strong>{{hbDosCifras resultado.tirada}}</strong> contra {{resultado.objetivo}} · {{#if resultado.exito}}NE {{resultado.ne}}{{#if resultado.critico}} · crítico{{/if}}{{else}}falla{{/if}}</span>
+          {{/if}}
+          <span class="hb-t-desenlace">{{desenlace.texto}}</span>
+        {{else}}
+          <span class="hb-t-espera">Esperando respuesta…</span>
+        {{/if}}
+      </div>
+      <div class="hb-acciones hb-acciones-rival">
+        {{#unless resultado}}
+          {{#each ../opuesto.defensas}}
+          <button type="button" class="hb-boton-chat" data-action="hb-defender" data-indice="{{@../index}}" data-defensa="{{id}}">{{label}}</button>
+          {{/each}}
+          {{#if (hbIgual ../opuesto.tipo "cuerpo")}}
+          <button type="button" class="hb-boton-chat secundario" data-action="hb-defender" data-indice="{{@index}}" data-defensa="ninguna">Sin defensa</button>
+          {{/if}}
+        {{else}}
+          {{#if (hbIgual ../opuesto.tipo "cuerpo")}}{{#if (hbIgual desenlace.ganador "atacante")}}{{#if ../hayDanio}}
+          <button type="button" class="hb-boton-chat rojo" data-action="hb-danio" data-indice="{{@index}}">{{#if desenlace.critico}}Daño crítico{{else}}Daño{{/if}}</button>
+          {{/if}}{{/if}}{{/if}}
+          {{#if (hbIgual ../opuesto.tipo "social")}}{{#if (hbIgual desenlace.ganador "defensor")}}
+          <button type="button" class="hb-boton-chat secundario" data-action="hb-invertir" data-indice="{{@index}}">Invertir el conflicto</button>
+          {{/if}}{{/if}}
+        {{/unless}}
+      </div>
+    </div>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  {{#if botones.length}}
+  <div class="hb-acciones">
+    {{#each botones}}
+    <button type="button" class="hb-boton-chat" data-action="{{accion}}" {{#each datos}}data-{{@key}}="{{this}}" {{/each}}>{{label}}</button>
+    {{/each}}
+  </div>
+  {{/if}}
+</article>

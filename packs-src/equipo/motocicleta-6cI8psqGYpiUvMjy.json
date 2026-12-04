@@ -1,0 +1,28 @@
+{
+ "_id": "6cI8psqGYpiUvMjy",
+ "name": "Motocicleta",
+ "type": "vehiculo",
+ "img": "systems/hardboiled/icons/item-vehiculo.svg",
+ "system": {
+  "habilidad": "conducir",
+  "maniobra": 20,
+  "velocidad": 5,
+  "coste": "",
+  "anio": "",
+  "notas": "Se cuela por cualquier hueco.",
+  "descripcion": "<p>Se cuela por cualquier hueco. Vehículo genérico para la regla de carreras y persecuciones: ajusta la maniobrabilidad y la velocidad según la época.</p>"
+ },
+ "folder": "ou8SbtByV2Bg8gkf",
+ "sort": 4,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!6cI8psqGYpiUvMjy"
+}

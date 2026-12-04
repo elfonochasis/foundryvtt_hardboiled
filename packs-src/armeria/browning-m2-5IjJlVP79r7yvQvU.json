@@ -1,0 +1,50 @@
+{
+ "_id": "5IjJlVP79r7yvQvU",
+ "name": "Browning M2",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+2",
+  "bocajarro": 2,
+  "alcance": 1800,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": "Cinta de balas externa"
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 35,
+   "vaciar": 70
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "3500",
+  "peso": 58.0,
+  "anio": "1918",
+  "notas": "",
+  "descripcion": "<p>La M2 o ametralladora Browning calibre .50 es una ametralladora pesada diseñada a finales de la Primera Guerra Mundial por John Browning. Fue apodada Ma Deuce por las tropas estadounidenses o simplemente llamada “fifty-cal” en alusión a su calibre. Es un arma efectiva contra infantería, vehículos y embarcaciones sin blindaje o ligeramente blindadas, fortificaciones livianas y aviones en vuelo rasante.</p><p>La ametralladora Browning M2 ha sido usada por los Estados Unidos como armamento para vehículos, aviones y embarcaciones desde los años 20 hasta el día de hoy. Fue masivamente usada durante la Segunda Guerra Mundial, la Guerra de Corea, la Guerra de Vietnam, la Guerra de las Malvinas, así como durante las operaciones en Irak en 1990 (Guerra del Golfo) y 2003 (Invasión de Irak de 2003). Es la principal ametralladora pesada de los países miembros de la OTAN y ha sido usada por varios países más. Aún sigue en servicio y su diseño es muy similar al de la ametralladora Browning modelo 1919.</p>"
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 130,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!5IjJlVP79r7yvQvU"
+}

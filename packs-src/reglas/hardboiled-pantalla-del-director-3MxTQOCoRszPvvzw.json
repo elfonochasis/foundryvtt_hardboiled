@@ -1,0 +1,189 @@
+{
+ "_id": "3MxTQOCoRszPvvzw",
+ "name": "Hardboiled · Pantalla del Director",
+ "pages": [
+  {
+   "_id": "gniuHyk0NCEa9rox",
+   "name": "Controles y Nivel de Éxito",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "content": "<p>Se tira D100 y se compara con el Atributo o Habilidad más modificadores: igual o menor es éxito. El <strong>Nivel de Éxito</strong> es el propio resultado de la tirada si tiene éxito; cuanto más alto, mejor.</p><p>Sin la Habilidad, se usan las decenas del Atributo que indique el DJ como unidades (Carisma 64 → 6%).</p><table><thead><tr><th>Dificultad</th><th>Modificador</th></tr></thead><tbody><tr><td>Facilísimo</td><td>+30%</td></tr><tr><td>Muy fácil</td><td>+20%</td></tr><tr><td>Fácil</td><td>+10%</td></tr><tr><td>Normal</td><td>+0%</td></tr><tr><td>Difícil</td><td>−10%</td></tr><tr><td>Muy difícil</td><td>−20%</td></tr><tr><td>Dificilísimo</td><td>−30%</td></tr></tbody></table><h3>Controles opuestos</h3><p>Si solo uno supera la tirada, gana. Si ambos la superan, gana el mayor Nivel de Éxito; si empatan, interpreta el DJ.</p><h3>Controles de grupo</h3><p>Cada participante que tiene éxito da +10% al conductor del esfuerzo, y cada fallo −10%.</p><h3>Suerte</h3><p>Para acciones no cubiertas por otro rasgo, para sobrevivir a daño mortal o para salvarse tras fallar un control que pone la vida en juego.</p>",
+    "format": 1
+   },
+   "sort": 100000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   },
+   "_key": "!journal.pages!3MxTQOCoRszPvvzw.gniuHyk0NCEa9rox"
+  },
+  {
+   "_id": "TFe0hz62YsdWErEI",
+   "name": "Dotes Investigativas y conflictos sociales",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "content": "<p>Usar una Dote apropiada en el lugar correcto supera automáticamente el control y entrega la pista básica. Hace falta tener alguna de las Habilidades afectadas.</p><p>Las Dotes que sirven para encontrar pruebas también sirven para no dejarlas.</p><h3>Conflictos sociales</h3><p>Liderazgo (imponerse, interrogar, ordenar), Negociar (tratos, precios, rehenes), Persuasión (argumentar) y Presencia (encanto, engaño) contra Carisma. Lengua de Plata, Líder Innato, Negociador Innato y Tozudo permiten resistir con Habilidades. Si el que inicia falla, el otro puede invertir el conflicto.</p>",
+    "format": 1
+   },
+   "sort": 200000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   },
+   "_key": "!journal.pages!3MxTQOCoRszPvvzw.TFe0hz62YsdWErEI"
+  },
+  {
+   "_id": "QU6prZpVyGusDaGL",
+   "name": "Combate",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "content": "<p>Turnos de 5 segundos con 2 acciones: dos simples, o una simple y una compleja. Iniciativa por Destreza (desempata la Perspicacia).</p><table><thead><tr><th>Acciones simples</th><th>Acciones complejas</th></tr></thead><tbody><tr><td>Moverse, abrir una puerta, desenfundar, recargar, ponerse en pie, apuntar (+10%), hablar hasta 6 palabras</td><td>Atacar, apresar, desarmar, liberarse, curar, arrancar un vehículo, abandonar el cuerpo a cuerpo con cuidado</td></tr></tbody></table><h3>Cuerpo a cuerpo</h3><p>Pelear del atacante contra Destreza (esquivar) o Pelear (parar) del defensor. Defenderse no cuesta acción. Daño: arma + Pegada, o solo Pegada sin armas.</p><p><strong>Crítico</strong> si la tirada queda a 4 puntos o menos del valor modificado; solo lo evita otro crítico del defensor. Sin armas: Pegada ×3 y Suerte o KO. Con arma: daño máximo doblado.</p><p>Dejar inconsciente: mitad de daño y Suerte o inconsciente. Quien huye de un cuerpo a cuerpo recibe ataques inmediatos con −20% sin poder defenderse.</p><h3>Sorpresa</h3><table><thead><tr><th>Tirada de sorpresa − Perspicacia</th><th>Turnos sorprendido (opcional)</th></tr></thead><tbody><tr><td>1-20</td><td>1</td></tr><tr><td>21-40</td><td>2</td></tr><tr><td>41+</td><td>3</td></tr></tbody></table>",
+    "format": 1
+   },
+   "sort": 300000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   },
+   "_key": "!journal.pages!3MxTQOCoRszPvvzw.QU6prZpVyGusDaGL"
+  },
+  {
+   "_id": "x7X07hwi07tK0W5E",
+   "name": "Tiroteos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "content": "<table><thead><tr><th>Distancia</th><th>Mod.</th></tr></thead><tbody><tr><td>A bocajarro o menos</td><td>+10%</td></tr><tr><td>Hasta el alcance básico</td><td>0</td></tr><tr><td>Hasta el doble</td><td>−10%</td></tr><tr><td>Hasta el triple</td><td>−20%</td></tr><tr><td>Hasta el cuádruple</td><td>−30%</td></tr></tbody></table><table><thead><tr><th>Situación del objetivo</th><th>Mod.</th></tr></thead><tbody><tr><td>Inmovilizado</td><td>+10%</td></tr><tr><td>Esprintando o saltando</td><td>−10%</td></tr><tr><td>Arrodillado o gateando</td><td>−10%</td></tr><tr><td>Cuerpo a tierra</td><td>−20%</td></tr><tr><td>Algo de cobertura / vehículo lento</td><td>−10%</td></tr><tr><td>Parcialmente a cubierto / vehículo en marcha</td><td>−20%</td></tr><tr><td>Casi totalmente a cubierto / vehículo veloz</td><td>−30%</td></tr><tr><td>En cuerpo a cuerpo con el atacante</td><td>−20%</td></tr><tr><td>Cada objetivo adicional</td><td>−10%</td></tr></tbody></table><table><thead><tr><th>Situación del tirador</th><th>Mod.</th></tr></thead><tbody><tr><td>Mira telescópica</td><td>+10%</td></tr><tr><td>Apuntar (acción simple)</td><td>+10%</td></tr><tr><td>Desde coche lento / moderado / rápido</td><td>−10 / −20 / −30%</td></tr><tr><td>Ráfaga corta</td><td>+10%</td></tr><tr><td>Ráfaga media</td><td>−10%</td></tr><tr><td>Vaciar el cargador</td><td>−30%</td></tr><tr><td>Dos armas</td><td>−30%</td></tr><tr><td>Contra una pelea</td><td>−30%</td></tr><tr><td>Disparo localizado</td><td>−30%</td></tr></tbody></table><p>Crítico: daño máximo doblado. 99-100: el arma se encasquilla. Ráfaga media: +2 al daño por bala; vaciar: +3 por bala. Si falla y hay alguien adyacente, el DJ tira 1d10 por la bala perdida.</p><p>Arrojar: Destreza; alcance (Vigor + Destreza) ÷ 10 metros en parábola o Vigor ÷ 10 en línea recta.</p>",
+    "format": 1
+   },
+   "sort": 400000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   },
+   "_key": "!journal.pages!3MxTQOCoRszPvvzw.x7X07hwi07tK0W5E"
+  },
+  {
+   "_id": "8nPOaFLANjD1wkj6",
+   "name": "Heridas y curación",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "content": "<p><strong>Gravemente herido</strong> al recibir daño igual o superior a la mitad de los PV: movimiento a la mitad, −20% a Vigor, Destreza y Habilidades físicas; atención médica en 24 horas o Suerte cada hora.</p><p><strong>Moribundo</strong> a 0 PV o menos: inconsciente 1d10 minutos y Suerte inmediata o muere (Primeros Auxilios ese turno o el siguiente lo evita).</p><p>Si el daño supera en más de 10 los PV que quedan: Suerte −20% o muerte; si sobrevive, inconsciente 2d10 minutos y debe ser atendido en una hora.</p><p>Primeros Auxilios: 1d10 PV hasta 1 hora después. Medicina (con Ciencia Natural): 2d10+5 al día con botiquín, 1d10+5 sin él. Curación natural: 1 PV/día, o 2 PV/día bajo cuidados.</p>",
+    "format": 1
+   },
+   "sort": 500000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   },
+   "_key": "!journal.pages!3MxTQOCoRszPvvzw.8nPOaFLANjD1wkj6"
+  },
+  {
+   "_id": "pd5oHxu3zMkRcy1w",
+   "name": "Creación de personajes",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "content": "<table><thead><tr><th>D100</th><th>Atributos</th><th>H. principales</th><th>H. secundarias</th></tr></thead><tbody><tr><td>01-25</td><td>+25</td><td>+45</td><td>+20</td></tr><tr><td>26-50</td><td>+15</td><td>+30</td><td>+10</td></tr><tr><td>51-70</td><td>+10</td><td>+15</td><td>0</td></tr><tr><td>71-90</td><td>+5</td><td>+0</td><td>−10</td></tr><tr><td>91-00</td><td>+0</td><td>+0</td><td>−20</td></tr></tbody></table><p>Suerte: D100 ÷ 2.</p><table><thead><tr><th>Vigor</th><th>PV</th><th>Pegada</th></tr></thead><tbody><tr><td>01-10</td><td>1d10</td><td>1</td></tr><tr><td>11-20</td><td>10+1d10</td><td>2</td></tr><tr><td>21-30</td><td>20+1d10</td><td>3</td></tr><tr><td>31-40</td><td>30+1d10</td><td>4</td></tr><tr><td>41-50</td><td>40+1d10</td><td>5</td></tr><tr><td>51-60</td><td>50+1d10</td><td>6</td></tr><tr><td>61-70</td><td>50+2d10</td><td>7</td></tr><tr><td>71-80</td><td>50+3d10</td><td>8</td></tr><tr><td>81-90</td><td>50+4d10</td><td>9</td></tr><tr><td>91-100</td><td>50+5d10</td><td>10</td></tr></tbody></table><table><thead><tr><th>Vigor + Destreza</th><th>Movimiento</th></tr></thead><tbody><tr><td>01-20</td><td>2</td></tr><tr><td>21-40</td><td>3</td></tr><tr><td>41-100</td><td>4</td></tr><tr><td>101-140</td><td>5</td></tr><tr><td>141-180</td><td>6</td></tr><tr><td>181-190</td><td>7</td></tr><tr><td>191-200</td><td>8</td></tr></tbody></table><table><thead><tr><th>Perspicacia o Carisma</th><th>% por Perspicacia</th><th>% sociales por Carisma</th></tr></thead><tbody><tr><td>01-20</td><td>+10</td><td>+5</td></tr><tr><td>21-40</td><td>+20</td><td>+10</td></tr><tr><td>41-60</td><td>+30</td><td>+15</td></tr><tr><td>61-80</td><td>+40</td><td>+20</td></tr><tr><td>81-90</td><td>+45</td><td>+25</td></tr><tr><td>91-100</td><td>+50</td><td>+30</td></tr></tbody></table><h3>Por puntos (opcional)</h3><p>Atributos a 25% y 150 puntos (Suerte cuesta el doble, máximo 50%). Principales desde 45% con 125 puntos; secundarias desde 20% con 250 puntos (máximo 80%).</p>",
+    "format": 1
+   },
+   "sort": 600000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   },
+   "_key": "!journal.pages!3MxTQOCoRszPvvzw.pd5oHxu3zMkRcy1w"
+  },
+  {
+   "_id": "iwG2iBJDZoOZ1aan",
+   "name": "Experiencia",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "content": "<table><thead><tr><th>Nivel</th><th>PX</th><th>Atributos</th><th>Habilidades</th><th>Dotes</th></tr></thead><tbody><tr><td>1</td><td>10</td><td></td><td>+25</td><td></td></tr><tr><td>2</td><td>25</td><td></td><td>+20</td><td>+1</td></tr><tr><td>3</td><td>50</td><td>+10</td><td>+15</td><td></td></tr><tr><td>4</td><td>100</td><td></td><td>+20</td><td>+1</td></tr><tr><td>5</td><td>150</td><td></td><td>+25</td><td></td></tr><tr><td>6</td><td>200</td><td>+10</td><td>+10</td><td>+1</td></tr><tr><td>7</td><td>250</td><td></td><td>+25</td><td></td></tr><tr><td>8</td><td>350</td><td></td><td>+20</td><td>+1</td></tr><tr><td>9</td><td>450</td><td>+10</td><td>+15</td><td></td></tr><tr><td>10</td><td>600</td><td></td><td>+20</td><td>+1</td></tr></tbody></table><h3>Sin niveles (opcional)</h3><table><thead><tr><th>Valor actual</th><th>PX por 1% de Habilidad</th><th>PX por 1% de Atributo</th></tr></thead><tbody><tr><td>01-19</td><td>1</td><td>2</td></tr><tr><td>20-29</td><td>2</td><td>4</td></tr><tr><td>30-39</td><td>3</td><td>6</td></tr><tr><td>40-49</td><td>4</td><td>8</td></tr><tr><td>50-59</td><td>5</td><td>10</td></tr><tr><td>60-69</td><td>6</td><td>12</td></tr><tr><td>70-79</td><td>7</td><td>14</td></tr><tr><td>80-89</td><td>8</td><td>16</td></tr><tr><td>90-99</td><td>9</td><td>18</td></tr><tr><td>100</td><td>10</td><td>20</td></tr></tbody></table><p>Dote de la profesión: 5 PX; de otra profesión: 10 PX (con al menos 70% en todas sus Habilidades afectadas).</p>",
+    "format": 1
+   },
+   "sort": 700000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   },
+   "_key": "!journal.pages!3MxTQOCoRszPvvzw.iwG2iBJDZoOZ1aan"
+  },
+  {
+   "_id": "2XDhjqSOeZHDg7k1",
+   "name": "Carreras y persecuciones",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "content": "<p>Controles opuestos de Destreza (a pie), Conducir o Pilotar. El Nivel de Éxito se acumula; a pie se suma Movimiento ×5. Cada 25 de Nivel de Éxito da una acción extra.</p><table><thead><tr><th>Lugar</th><th>Mod.</th></tr></thead><tbody><tr><td>Recta y llana</td><td>+10%</td></tr><tr><td>Normal</td><td>0</td></tr><tr><td>Un impedimento</td><td>−10%</td></tr><tr><td>Dos impedimentos</td><td>−20%</td></tr><tr><td>Caos de obstáculos</td><td>−30%</td></tr><tr><td>Lluvia ligera / intensa / tormenta</td><td>−10 / −20 / −30%</td></tr></tbody></table><table><thead><tr><th>Vehículo</th><th>Maniobra</th><th>Velocidad (NE)</th></tr></thead><tbody><tr><td>Extremadamente</td><td>+20%</td><td>+15</td></tr><tr><td>Muy</td><td>+10%</td><td>+10</td></tr><tr><td>Veloz</td><td>—</td><td>+5</td></tr><tr><td>Medio</td><td>0</td><td>0</td></tr><tr><td>Poco / lento</td><td>−10%</td><td>−5</td></tr><tr><td>Muy lento</td><td>—</td><td>−10</td></tr><tr><td>Extremadamente lento</td><td>—</td><td>−15</td></tr></tbody></table><p>Carreras: meta de 100 (corta), 200 (media) o 500 (larga). Persecuciones: el DJ fija la ventaja para perderlos (15 a pie entre callejuelas, 200 en coche por una llanura) y la distancia inicial.</p>",
+    "format": 1
+   },
+   "sort": 800000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   },
+   "_key": "!journal.pages!3MxTQOCoRszPvvzw.2XDhjqSOeZHDg7k1"
+  },
+  {
+   "_id": "DSF9QhfjJE8WKNe5",
+   "name": "Reglas opcionales",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "content": "<h3>Concentración</h3><table><thead><tr><th>Perspicacia</th><th>Usos de Dotes por partida</th></tr></thead><tbody><tr><td>01-10</td><td>1</td></tr><tr><td>11-20</td><td>2</td></tr><tr><td>21-30</td><td>3</td></tr><tr><td>31-40</td><td>4</td></tr><tr><td>41-50</td><td>5</td></tr><tr><td>51-60</td><td>6</td></tr><tr><td>61-70</td><td>7</td></tr><tr><td>71-80</td><td>8</td></tr><tr><td>81-90</td><td>9</td></tr><tr><td>91-100</td><td>10</td></tr></tbody></table><h3>Moralidad e Inmoralidad</h3><p>Suman 100. Una Virtud por cada 30% de Moralidad y un Vicio por cada 30% de Inmoralidad; dan ±20% cuando el DJ lo considere.</p><h3>Armaduras</h3><table><thead><tr><th>RD</th><th>Ejemplos</th></tr></thead><tbody><tr><td>0</td><td>Ropa normal</td></tr><tr><td>1</td><td>Cuero, chaleco antibalas primitivo</td></tr><tr><td>2</td><td>Metal, chaleco moderno</td></tr><tr><td>3</td><td>Chaleco avanzado, coraza</td></tr><tr><td>4</td><td>Chaleco futurista</td></tr><tr><td>5</td><td>Armadura potenciada</td></tr></tbody></table><h3>Personajes secundarios</h3><table><thead><tr><th>D100</th><th>Atributos</th><th>Principales</th><th>Secundarias</th></tr></thead><tbody><tr><td>01-25</td><td>+20</td><td>+40</td><td>+15</td></tr><tr><td>26-50</td><td>+10</td><td>+25</td><td>+5</td></tr><tr><td>51-70</td><td>+5</td><td>+10</td><td>0</td></tr><tr><td>71-90</td><td>0</td><td>+0</td><td>−15</td></tr><tr><td>91-00</td><td>−5</td><td>−5</td><td>−25</td></tr></tbody></table>",
+    "format": 1
+   },
+   "sort": 900000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   },
+   "_key": "!journal.pages!3MxTQOCoRszPvvzw.DSF9QhfjJE8WKNe5"
+  }
+ ],
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!journal!3MxTQOCoRszPvvzw"
+}

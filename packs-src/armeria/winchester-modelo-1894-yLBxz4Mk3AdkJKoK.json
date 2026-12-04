@@ -1,0 +1,50 @@
+{
+ "_id": "yLBxz4Mk3AdkJKoK",
+ "name": "Winchester Modelo 1894",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-winchester.svg",
+ "system": {
+  "tipo": "rifle",
+  "danio": "3d10+5",
+  "bocajarro": 20,
+  "alcance": 400,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 7,
+   "max": 7,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "650",
+  "peso": 3.5,
+  "anio": "1894",
+  "notas": "",
+  "descripcion": "<p>El Winchester Modelo 1894 es uno de los más famosos y populares fusiles deportivos que emplean la tradicional palanca de repetición de Winchester. Fue diseñado por John Moses Browning en 1894 y fue producido por la Winchester Repeating Arms Company hasta 1980 y después por la U.S Repeating Arms bajo la marca Winchester. Se han vendido más millones de estos excelentes rifles fabricados para acoger varios calibres: .32-40 Winchester, .38-55 Winchester, .25-35 Winchester, .30-30 Winchester y .32 Winchester Special. Su depósito tubular puede acoger 6 o 7 balas según su calibre.</p>"
+ },
+ "folder": "1z3Z4jKefjoMbnsx",
+ "sort": 114,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!yLBxz4Mk3AdkJKoK"
+}

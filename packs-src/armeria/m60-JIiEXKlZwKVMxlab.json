@@ -1,0 +1,50 @@
+{
+ "_id": "JIiEXKlZwKVMxlab",
+ "name": "M60",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "moderna",
+  "danio": "4d10+5",
+  "bocajarro": 5,
+  "alcance": 1000,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": "Cinta de balas externa de 200"
+  },
+  "cdf": {
+   "corta": 2,
+   "media": 20,
+   "vaciar": 40
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "2500",
+  "peso": 10.5,
+  "anio": "1957",
+  "notas": "ametralladora",
+  "descripcion": ""
+ },
+ "folder": "cBSOf9QgbJ1p8OXK",
+ "sort": 160,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!JIiEXKlZwKVMxlab"
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "GvSouQyMHePT6B2Z",
+ "name": "Camioneta de reparto",
+ "type": "vehiculo",
+ "img": "systems/hardboiled/icons/item-vehiculo.svg",
+ "system": {
+  "habilidad": "conducir",
+  "maniobra": -10,
+  "velocidad": -5,
+  "coste": "",
+  "anio": "",
+  "notas": "Ideal para el contrabando, poco ágil.",
+  "descripcion": "<p>Ideal para el contrabando, poco ágil. Vehículo genérico para la regla de carreras y persecuciones: ajusta la maniobrabilidad y la velocidad según la época.</p>"
+ },
+ "folder": "ou8SbtByV2Bg8gkf",
+ "sort": 3,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!GvSouQyMHePT6B2Z"
+}

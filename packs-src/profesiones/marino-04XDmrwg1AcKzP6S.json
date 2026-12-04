@@ -1,0 +1,57 @@
+{
+ "_id": "04XDmrwg1AcKzP6S",
+ "name": "Marino",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-marino.svg",
+ "system": {
+  "requisito": "",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "",
+   "pelear": "principal",
+   "primerosAuxilios": "secundaria",
+   "ocultar": "secundaria",
+   "negociar": "",
+   "disparar": "",
+   "juego": "secundaria",
+   "liderazgo": "secundaria",
+   "supervivencia": "principal",
+   "vigilancia": "",
+   "humanidades": "",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "principal",
+   "presencia": "",
+   "hurtar": "secundaria",
+   "pilotar": "principal",
+   "montar": "",
+   "percepcion": "",
+   "conocimientoAcademico": "",
+   "preparacion": "secundaria",
+   "infiltracion": "secundaria",
+   "cienciaNatural": "",
+   "persuasion": "secundaria"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Biología, Callejeo, Cerrajería, Detección de Mentiras, Fabricar, Historia Oral, Idiomas, Intimidación, Mecánica de Vehículos, Tozudo",
+  "dotesFijas": "",
+  "numDotes": 6,
+  "ahorros": "1d10*500",
+  "posesiones": "2d10*1000",
+  "sueldo": "1000",
+  "descripcion": "<p>Otro de los arquetipos clásicos del género negro no es otro que el rudo marino. Suele ser generalmente un capitán de la marina mercante o un sobrecargo con mucho mundo a sus espaldas, pues a lo largo de su ya dilatada vida profesional ha recalado en cientos de ciudades portuarias de medio mundo. Generalmente, estos individuos han bregado en los bajos fondos, alternando en sórdidas tabernas próximas a los atracaderos, o bien lidiado con piquetes de estibadores en los muelles.</p><p>Vamos con algunos ejemplos que podrían ser válidos para glosar esta clase de personajes. Iniciamos este somero listado con uno de nuestros favoritos, el personaje de cómic creado por Hugo Pratt, Corto Maltés. También nos resulta apasionante el personaje de Charlie Marlow en El Corazón de las Tinieblas, obra cumbre de Joseph Conrad. O la que es nuestra novela preferida de todos los tiempos, Moby Dick, con el indómito capitán Ahab e Ismael, creaciones legendarias del genio sin igual de Melville. Sin olvidarnos del capitán Englehorn del S.S. Venture, en la película de King Kong (tanto la clásica de 1933 como la última versión de 2005).</p>"
+ },
+ "folder": null,
+ "sort": 16,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!04XDmrwg1AcKzP6S"
+}

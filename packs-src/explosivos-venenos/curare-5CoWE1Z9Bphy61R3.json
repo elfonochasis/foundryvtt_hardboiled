@@ -1,0 +1,30 @@
+{
+ "_id": "5CoWE1Z9Bphy61R3",
+ "name": "Curare",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-dardo.svg",
+ "system": {
+  "modVigor": 0,
+  "efectoSupera": "−10% a la acción por mareos y náuseas.",
+  "danioSupera": "",
+  "efectoFalla": "2d10 de daño y parálisis. Control de Suerte cada hora: si se supera, cesa la parálisis; tras 16 fallos, muere.",
+  "danioFalla": "2d10",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor.</p><p><strong>Si lo supera:</strong> −10% a la acción por mareos y náuseas.</p><p><strong>Si falla:</strong> 2d10 de daño y parálisis. Control de Suerte cada hora: si se supera, cesa la parálisis; tras 16 fallos, muere.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 6,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!5CoWE1Z9Bphy61R3"
+}

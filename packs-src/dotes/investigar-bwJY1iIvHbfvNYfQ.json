@@ -1,0 +1,30 @@
+{
+ "_id": "bwJY1iIvHbfvNYfQ",
+ "name": "Investigar",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-investigar.svg",
+ "system": {
+  "habilidades": [
+   "cienciaNatural",
+   "conocimientoAcademico",
+   "humanidades"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural, Conocimiento Académico y Humanidades.</em></p><p>Quien tenga esta Dote sabe cómo encontrar información fidedigna en libros, archivos, periódicos y fuentes oficiales. El personaje está igual de cómodo con un catálogo de tarjetas y un lector de microfichas que con un motor de búsqueda de Internet. Sea la época que sea, sabe cómo encontrar información especializada. Si existe en algún lado, él la puede encontrar.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!bwJY1iIvHbfvNYfQ"
+}

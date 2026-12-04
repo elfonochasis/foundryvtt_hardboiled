@@ -1,0 +1,50 @@
+{
+ "_id": "8tyfbXoDG1Sy3qPe",
+ "name": "MP28",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-subfusil.svg",
+ "system": {
+  "tipo": "subfusil",
+  "danio": "3d10",
+  "bocajarro": 4,
+  "alcance": 150,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 30,
+   "max": 30,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 15,
+   "vaciar": 60
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "950",
+  "peso": 4.3,
+  "anio": "1928",
+  "notas": "750 $ si es un Naranjero; los Naranjeros se encasquillan con 96-100",
+  "descripcion": ""
+ },
+ "folder": "s4MUmdHFpFgsapTz",
+ "sort": 119,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!8tyfbXoDG1Sy3qPe"
+}

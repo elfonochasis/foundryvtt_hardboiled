@@ -1,0 +1,50 @@
+{
+ "_id": "k3xNIbLy84EGVb8c",
+ "name": "Cuchillo o daga",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-cuchillo.svg",
+ "system": {
+  "tipo": "cuerpo",
+  "danio": "1d10",
+  "bocajarro": 0,
+  "alcance": 0,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 0,
+   "max": 0,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 101,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "0,2",
+  "peso": 0.2,
+  "anio": "",
+  "notas": "+10% a Ocultar si es plegable (+0,3 al coste).",
+  "descripcion": "<p>+10% a Ocultar si es plegable (+0,3 al coste).</p>"
+ },
+ "folder": "wRGYoZ9pU9SIFBVR",
+ "sort": 6,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!k3xNIbLy84EGVb8c"
+}

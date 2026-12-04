@@ -1,0 +1,29 @@
+{
+ "_id": "4qSrBjU1JZTYlwAv",
+ "name": "Robar Coches",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-robar-coches.svg",
+ "system": {
+  "habilidades": [
+   "infiltracion",
+   "mantenimiento"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Infiltración y Mantenimiento.</em></p><p>Los que tengan esta Dote tienen una gran pericia y conocimientos en el ilegal “arte” de robar vehículos. Permite acceder al interior de un coche y forzar su mecanismo de arranque para encender el motor superando un control de Infiltración o Mantenimiento. Un fallo en la tirada implica que el personaje ha sido incapaz de poner en marcha el coche y podrá repetirla cada 15 segundos, pero como esta clase de acciones llama la atención, dedicarle mucho tiempo no suele ser práctico.</p><p>Sin esta Dote es posible robar un coche, pero requiere un par de controles de Mantenimiento (no de Infiltración), y fallar suele indicar que se ha dañado el vehículo de manera evidente (no se puede ocultar que es un coche robado) o imposibilita de alguna manera su uso.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!4qSrBjU1JZTYlwAv"
+}

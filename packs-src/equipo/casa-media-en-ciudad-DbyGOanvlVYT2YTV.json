@@ -1,0 +1,27 @@
+{
+ "_id": "DbyGOanvlVYT2YTV",
+ "name": "Casa media en ciudad",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/casa.svg",
+ "system": {
+  "categoria": "vivienda",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "21000",
+  "notas": "2 habitaciones, salón/comedor, cocina y baño. Alquiler: 125 $/semana, 400 $/mes, 4000 $/año.",
+  "descripcion": "<p>2 habitaciones, salón/comedor, cocina y baño. Alquiler: 125 $/semana, 400 $/mes, 4000 $/año.</p>"
+ },
+ "folder": "B9sHsphFmX8euTe7",
+ "sort": 30,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!DbyGOanvlVYT2YTV"
+}

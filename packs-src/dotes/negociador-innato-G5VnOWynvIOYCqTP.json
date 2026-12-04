@@ -1,0 +1,32 @@
+{
+ "_id": "G5VnOWynvIOYCqTP",
+ "name": "Negociador Innato",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-negociador.svg",
+ "system": {
+  "habilidades": [
+   "persuasion",
+   "negociar"
+  ],
+  "resiste": [
+   "persuasion",
+   "negociar"
+  ],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Persuasión y Negociar.</em></p><p>El personaje tiene un talento innato para percatarse de cuándo lo intentan convencer de algo y sacar de alguna manera tajada de ello o no cerrar el trato si no le interesa. Para él, todo en la vida es un trato. Permite usar Persuasión y/o Negociar en lugar de Carisma para resistir intentos de convencerlo de algo por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!G5VnOWynvIOYCqTP"
+}

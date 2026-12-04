@@ -1,0 +1,30 @@
+{
+ "_id": "ejZNcrYCMFK3QORu",
+ "name": "Ricina",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-semillas.svg",
+ "system": {
+  "modVigor": -20,
+  "efectoSupera": "Diarrea y malestar 2 días, −10% a la acción.",
+  "danioSupera": "",
+  "efectoFalla": "Control de Suerte a +30% o muerte tras 10 días de diarrea y malestar. Si se supera, malestar 1d10 días, −20% a la acción.",
+  "danioFalla": "",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor (-20%).</p><p><strong>Si lo supera:</strong> Diarrea y malestar 2 días, −10% a la acción.</p><p><strong>Si falla:</strong> Control de Suerte a +30% o muerte tras 10 días de diarrea y malestar. Si se supera, malestar 1d10 días, −20% a la acción.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 8,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!ejZNcrYCMFK3QORu"
+}

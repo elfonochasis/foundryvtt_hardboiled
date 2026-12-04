@@ -1,0 +1,27 @@
+{
+ "_id": "na3kBkZ5hyhzN0IQ",
+ "name": "Casa en el campo",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/casa-campo.svg",
+ "system": {
+  "categoria": "vivienda",
+  "cantidad": 1,
+  "peso": 0,
+  "coste": "55000",
+  "notas": "6 habitaciones, comedor, salón, cocina, despensa y 2 baños, más terreno. Alquiler: 150 $/semana, 500 $/mes, 5000 $/año.",
+  "descripcion": "<p>6 habitaciones, comedor, salón, cocina, despensa y 2 baños, más terreno. Alquiler: 150 $/semana, 500 $/mes, 5000 $/año.</p>"
+ },
+ "folder": "B9sHsphFmX8euTe7",
+ "sort": 26,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!na3kBkZ5hyhzN0IQ"
+}

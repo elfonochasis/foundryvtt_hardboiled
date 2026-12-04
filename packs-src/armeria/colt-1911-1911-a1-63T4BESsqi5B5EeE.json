@@ -1,0 +1,50 @@
+{
+ "_id": "63T4BESsqi5B5EeE",
+ "name": "Colt 1911/1911 A1",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-pistola.svg",
+ "system": {
+  "tipo": "pistola",
+  "danio": "3d10",
+  "bocajarro": 4,
+  "alcance": 100,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 12,
+   "max": 12,
+   "texto": ""
+  },
+  "cdf": {
+   "corta": 0,
+   "media": 0,
+   "vaciar": 0
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": false,
+  "equipada": true,
+  "coste": "400",
+  "peso": 0.9,
+  "anio": "1911",
+  "notas": "",
+  "descripcion": "<p>La M1911 es una pistola semiautomática de acción simple, alimentada por cargador, operada por retroceso directo y que dispara el potente cartucho .45 ACP. Fue el arma auxiliar estándar del Ejército de los Estados Unidos desde 1911 y hasta 1985. Tuvo uso extendido en la Primera Guerra Mundial, en la Segunda Guerra Mundial, en la Guerra de Corea y en la Guerra de Vietnam. En 1924 se modificó discretamente su forma para facilitar su uso. Con esta nueva configuración permaneció en uso hasta 1985 y aún hoy en día se sigue empleando debido a su gran poder de detención.</p><p>La pistola M1911 fue diseñada por John Moses Browning, convirtiéndose en una de las mejores armas jamás fabricadas, destacando por su robustez y fiabilidad.</p>"
+ },
+ "folder": "ZOD35Q2nl9A2wq1f",
+ "sort": 51,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!63T4BESsqi5B5EeE"
+}

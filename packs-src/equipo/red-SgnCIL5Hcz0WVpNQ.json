@@ -1,0 +1,27 @@
+{
+ "_id": "SgnCIL5Hcz0WVpNQ",
+ "name": "Red",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-red.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 3.0,
+  "coste": "2",
+  "notas": "Permite apresar al objetivo, tender trampas o lanzarla con alcance ½.",
+  "descripcion": "<p>Permite apresar al objetivo, tender trampas o lanzarla con alcance ½.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 60,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!SgnCIL5Hcz0WVpNQ"
+}

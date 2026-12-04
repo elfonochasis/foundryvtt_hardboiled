@@ -1,0 +1,30 @@
+{
+ "_id": "cAFzbLxne9JAq90P",
+ "name": "Veneno de viuda negra",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-arana.svg",
+ "system": {
+  "modVigor": -10,
+  "efectoSupera": "1d10 de daño.",
+  "danioSupera": "1d10",
+  "efectoFalla": "3d10 de daño, y otros 3d10 a las 2 horas si no recibe tratamiento.",
+  "danioFalla": "3d10",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor (-10%).</p><p><strong>Si lo supera:</strong> 1d10 de daño.</p><p><strong>Si falla:</strong> 3d10 de daño, y otros 3d10 a las 2 horas si no recibe tratamiento.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 12,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!cAFzbLxne9JAq90P"
+}

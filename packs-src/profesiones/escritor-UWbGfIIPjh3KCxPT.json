@@ -1,0 +1,57 @@
+{
+ "_id": "UWbGfIIPjh3KCxPT",
+ "name": "Escritor",
+ "type": "profesion",
+ "img": "systems/hardboiled/icons/prof-escritor.svg",
+ "system": {
+  "requisito": "Perspicacia 60",
+  "edad": "adulto",
+  "habilidades": {
+   "conducir": "secundaria",
+   "pelear": "secundaria",
+   "primerosAuxilios": "",
+   "ocultar": "",
+   "negociar": "secundaria",
+   "disparar": "",
+   "juego": "",
+   "liderazgo": "",
+   "supervivencia": "",
+   "vigilancia": "",
+   "humanidades": "principal",
+   "explosivos": "",
+   "disfraz": "",
+   "mantenimiento": "",
+   "presencia": "secundaria",
+   "hurtar": "",
+   "pilotar": "",
+   "montar": "",
+   "percepcion": "principal",
+   "conocimientoAcademico": "principal",
+   "preparacion": "secundaria",
+   "infiltracion": "",
+   "cienciaNatural": "secundaria",
+   "persuasion": "principal"
+  },
+  "eleccion": "",
+  "dotes": "Adulación, Alta Sociedad, Análisis de Datos, Análisis de Documentos, Análisis de Textos, Antropología, Arqueología, Astronomía, Balística, Callejeo, Consuelo, Criptografía, Detección de Mentiras, Espionaje, Flirtear, Historia, Historia del Arte, Historia Oral, Idiomas, Investigar, Lengua de Plata, Lingüística, Ocultismo, Religión Comparada, Tozudo, Trivialidades",
+  "dotesFijas": "",
+  "numDotes": 8,
+  "ahorros": "2d10*200",
+  "posesiones": "3d10*1000",
+  "sueldo": "3d10*100",
+  "descripcion": "<p>Han sido muchos los personajes protagonistas de las más entretenidas historias que figuraban como escritores en la ficción, con mayor o menor éxito. Sin duda alguna son tipos interesantes, a veces atormentados, pero de fina inteligencia y maneras desenvueltas que muchas veces cuentan con mucha experiencia social y no poca sabiduría.</p><p>Por ejemplo ¿quién no recuerda al novelista americano Holly Martins en la célebre película de El Tercer Hombre (con magnífico guion de Graham Greene) intentando encontrar a su amigo, Harry Lime, en una devastada Viena de posguerra en 1947? Siempre nos han entusiasmado los protagonistas de no pocas novelas del maestro Stephen King, muchos de ellos escritores. Uno de nuestros preferidos es Ben Mears, el valiente protagonistas del Misterio de Salem&#x27;s Lot, sin olvidarnos de Jack Torrance, en El Resplandor.</p><p>Hay otros muchos escritores de profesión que han protagonizado novelas de misterio y detectivescas, incluso series de televisión, como la recientemente finalizada Castle. También destacar el personaje de Primo Casadei, obra de Carlo Flamigni; o nuestro Samuel Esparza, que es en realidad un trasunto de Sancho Bordaberri, librero y escritor frustrado, personaje genial salido de la mente efervescente de Ramiro Pinilla. No olvidemos tampoco a Daniel Ros Martí, que ha protagonizado cinco o seis novelas, escritas por Jordi Sierra i Fabra. Aunque tal vez Ellery Queen sea el más conocido, pues ha aparecido en más de una treintena de novelas y docenas de relatos, pasando por un puñado de películas y hasta su propia serie de televisión. Solterón irredento y escritor de relatos de misterio (los mismos casos que ha resuelto). Todo un talento observador y dotado de una inteligencia deductiva asombrosa, amén de bien educado; y que dispone de notable independencia económica, fruto de una cuantiosa herencia, que le permite dedicar su tiempo a resolver crímenes por puro placer. En Ellery Queen podríamos encontrar tanto un magnífico ejemplo de investigador diletante, como de escritor. Ah, nuestro amigo es obra de Frederic Dannay y Manfred B. Lee, que firmaba sus obras como Ellery Queen para liar más el asunto. Pero nos quedan otros ejemplos, más aquellos que obviamos o no conocemos y que ustedes seguro que pueden añadir. Sin ir más lejos, no dejen de leer a Anthony Berkeley y su Roger Sheringham, que ha protagonizado al menos 10 novelas; o a la Erica Falck de la escritora sueca Camilla Lackbërg. Y recordarán al personaje de Paul Newman en la película El Premio, en la que interpreta a un escritor un tanto crápula, Andrew Craig, que se ve envuelto en un turbio asunto mientras se encuentra en Estocolmo para recibir el premio Nobel de literatura.</p>"
+ },
+ "folder": null,
+ "sort": 12,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!UWbGfIIPjh3KCxPT"
+}

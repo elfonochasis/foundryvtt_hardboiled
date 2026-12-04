@@ -1,0 +1,27 @@
+{
+ "_id": "aCO4Vh3GuRqw1XHK",
+ "name": "Detector de aparatos espía (1970)",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-detector.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.7,
+  "coste": "80",
+  "notas": "Detecta dispositivos de escucha, también telefónica, a no más de 2 metros.",
+  "descripcion": "<p>Detecta dispositivos de escucha, también telefónica, a no más de 2 metros.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 29,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!aCO4Vh3GuRqw1XHK"
+}

@@ -1,0 +1,359 @@
+{
+ "_id": "vem1HMDtENJPURco",
+ "name": "Eris Barrimore",
+ "type": "investigador",
+ "img": "systems/hardboiled/icons/actor-investigador.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 46
+   },
+   "destreza": {
+    "value": 36
+   },
+   "perspicacia": {
+    "value": 59
+   },
+   "carisma": {
+    "value": 63
+   },
+   "suerte": {
+    "value": 40
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 0,
+    "tipo": ""
+   },
+   "pelear": {
+    "value": 51,
+    "tipo": "secundaria"
+   },
+   "primerosAuxilios": {
+    "value": 0,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 34,
+    "tipo": "secundaria"
+   },
+   "negociar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disparar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "juego": {
+    "value": 45,
+    "tipo": "secundaria"
+   },
+   "liderazgo": {
+    "value": 0,
+    "tipo": ""
+   },
+   "supervivencia": {
+    "value": 56,
+    "tipo": "secundaria"
+   },
+   "vigilancia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "humanidades": {
+    "value": 76,
+    "tipo": "principal"
+   },
+   "explosivos": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 36,
+    "tipo": "secundaria"
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 76,
+    "tipo": "principal"
+   },
+   "hurtar": {
+    "value": 28,
+    "tipo": "secundaria"
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 76,
+    "tipo": "principal"
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 0,
+    "tipo": ""
+   },
+   "infiltracion": {
+    "value": 45,
+    "tipo": "secundaria"
+   },
+   "cienciaNatural": {
+    "value": 62,
+    "tipo": "principal"
+   },
+   "persuasion": {
+    "value": 68,
+    "tipo": "secundaria"
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "",
+  "pv": {
+   "value": 46,
+   "tirada": 6,
+   "dados": 1,
+   "ajuste": 0
+  },
+  "px": {
+   "total": 0,
+   "gastado": 0
+  },
+  "edad": "joven",
+  "detalles": {
+   "edad": "",
+   "altura": "",
+   "peso": "",
+   "origen": "",
+   "epoca": "",
+   "apariencia": ""
+  },
+  "dinero": {
+   "ahorros": 0,
+   "efectivo": 0,
+   "posesiones": 0
+  },
+  "biografia": ""
+ },
+ "items": [
+  {
+   "_id": "r6necfcdu9cyABPh",
+   "name": "Joven",
+   "type": "profesion",
+   "img": "systems/hardboiled/icons/prof-joven.svg",
+   "system": {
+    "requisito": "",
+    "edad": "joven",
+    "habilidades": {
+     "conducir": "",
+     "pelear": "secundaria",
+     "primerosAuxilios": "",
+     "ocultar": "secundaria",
+     "negociar": "",
+     "disparar": "",
+     "juego": "secundaria",
+     "liderazgo": "",
+     "supervivencia": "secundaria",
+     "vigilancia": "",
+     "humanidades": "principal",
+     "explosivos": "",
+     "disfraz": "secundaria",
+     "mantenimiento": "",
+     "presencia": "principal",
+     "hurtar": "secundaria",
+     "pilotar": "",
+     "montar": "",
+     "percepcion": "principal",
+     "conocimientoAcademico": "",
+     "preparacion": "",
+     "infiltracion": "secundaria",
+     "cienciaNatural": "principal",
+     "persuasion": "secundaria"
+    },
+    "eleccion": "",
+    "dotes": "Adulación, Análisis de Textos, Biología, Botánica, Consuelo, Detección de Mentiras, Geología, Historia, Historia del Arte, Historia Oral, Idiomas, Imitar, Interrogatorio, Investigar, Lengua de Plata, Negociador Innato, Química, Recogida de Pruebas, Tozudo, Trivialidades",
+    "dotesFijas": "",
+    "numDotes": 4,
+    "ahorros": "0",
+    "posesiones": "0",
+    "sueldo": "0",
+    "descripcion": "<p>Profesión para personajes juveniles (13 a 17 años, regla opcional). Atributos con la tabla para jóvenes; Suerte: D100 ÷ 2 + 15.</p>"
+   },
+   "folder": null,
+   "sort": 90,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!vem1HMDtENJPURco.r6necfcdu9cyABPh"
+  },
+  {
+   "_id": "JLTlwRiUfnGkUBGQ",
+   "name": "Consuelo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-consuelo.svg",
+   "system": {
+    "habilidades": [
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Presencia.</em></p><p>Los personajes que tengan esta Dote saben usar su carisma y su presencia personal para tranquilizar a otros o calmarlos tras situaciones estresantes. Su uso permite:</p><ul><li>Sonsacar información y obtener pequeños favores de las personas a quienes consuelan.</li><li>Calmar el miedo o pánico de otros.</li><li>Insuflar una sensación de calma durante una crisis.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!vem1HMDtENJPURco.JLTlwRiUfnGkUBGQ"
+  },
+  {
+   "_id": "h2HfJ0Wxv6zSO3BW",
+   "name": "Detección de Mentiras",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-mentiras.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>El personaje puede notar cuándo miente la gente. Normalmente debe interactuar con el mentiroso, u observarlo de cerca, pero a veces también es posible detectar a un embustero por televisión. Desafortunadamente, casi todo el mundo miente, especialmente cuando se enfrentan a posibles problemas con las autoridades. A veces el personaje podrá deducir por qué están mintiendo, pero lo más habitual es que resulte complejo discernir el motivo o determinar qué parte se está inventando para ocultar la verdad. Esta Dote no le dice al personaje sobre qué están mintiendo específicamente ni le permite ver la verdad que se oculta tras las mentiras.</p><p>No todas las mentiras son verbales. Es posible notar también cuándo una persona está intentando proyectar una falsa impresión a través de su lenguaje corporal.</p><p>Algunos individuos pueden ser tan expertos mintiendo que nunca hacen saltar el detector de mentiras del personaje, o simplemente se creen sus propias mentiras. Aquellos con personalidad psicopática mienten de manera reflexiva y sin avergonzarse, privándote de los tics y gestos delatores que alguien con esta Dote usa para saber cuándo una persona le está engañando. A veces será necesaria alguna ventaja adicional para sacarles la información a esa clase de personajes: a este respecto volver a hablar con sospechosos a la luz de nuevas pruebas es un clásico del género.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!vem1HMDtENJPURco.h2HfJ0Wxv6zSO3BW"
+  },
+  {
+   "_id": "7dYiwEGb9fcB7269",
+   "name": "Lengua de Plata",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-lengua-plata.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "presencia"
+    ],
+    "resiste": [
+     "persuasion",
+     "presencia"
+    ],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje es capaz de usar su labia y aprovecharse de su magnetismo personal para salir de muchas situaciones. Permite usar Persuasión y/o Presencia en lugar de Carisma para resistir a intentos de ser convencido por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!vem1HMDtENJPURco.7dYiwEGb9fcB7269"
+  },
+  {
+   "_id": "UWchs7SfAXSZIjSM",
+   "name": "Recogida de Pruebas",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-pruebas.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>Aquellos que tengan esta Dote Investigativa son expertos en encontrar, manipular (sin dañar) y etiquetar pistas importantes, lo que les permite:</p><ul><li>Darse cuenta de la presencia de objetos interesantes en la escena de un crimen u otros lugares de investigación.</li><li>Detectar relaciones entre los objetos presentes en la escena de un crimen, reconstruyendo secuencias de eventos.</li><li>Guardar objetos para su análisis posterior sin contaminar las muestras.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!vem1HMDtENJPURco.UWchs7SfAXSZIjSM"
+  }
+ ],
+ "effects": [],
+ "folder": "ivsqolaCXUESL1WI",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Eris Barrimore",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-investigador.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": true
+  }
+ },
+ "_key": "!actors!vem1HMDtENJPURco"
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "oDnGcqbZBA7iCg7Q",
+ "name": "Contabilidad Forense",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-contabilidad.svg",
+ "system": {
+  "habilidades": [
+   "negociar"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Negociar.</em></p><p>El personaje que tenga esta Dote tiene los conocimientos necesarios para rastrear datos financieros, contables y fiscales y detectar irregularidades en los mismos, sin importar que dichos datos se encuentren en formato físico (como anotaciones de un contable de la mafia) o datos digitales almacenados en un ordenador. Permite:</p><ul><li>Diferenciar un negocio legítimo de una iniciativa criminal.</li><li>Detectar las señales delatoras de la malversación o blanqueo de dinero.</li><li>Seguir el rastro de los pagos hasta su fuente.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!oDnGcqbZBA7iCg7Q"
+}

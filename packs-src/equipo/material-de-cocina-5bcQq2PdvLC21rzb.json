@@ -1,0 +1,27 @@
+{
+ "_id": "5bcQq2PdvLC21rzb",
+ "name": "Material de cocina",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-cocina.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 2.0,
+  "coste": "3",
+  "notas": "Cubiertos, platos, sartén y cazo de viaje.",
+  "descripcion": "<p>Cubiertos, platos, sartén y cazo de viaje.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 47,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!5bcQq2PdvLC21rzb"
+}

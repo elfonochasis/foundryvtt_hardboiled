@@ -1,0 +1,28 @@
+{
+ "_id": "1G47oWfhTXfS4RcG",
+ "name": "Recogida de Pruebas",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-pruebas.svg",
+ "system": {
+  "habilidades": [
+   "percepcion"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>Aquellos que tengan esta Dote Investigativa son expertos en encontrar, manipular (sin dañar) y etiquetar pistas importantes, lo que les permite:</p><ul><li>Darse cuenta de la presencia de objetos interesantes en la escena de un crimen u otros lugares de investigación.</li><li>Detectar relaciones entre los objetos presentes en la escena de un crimen, reconstruyendo secuencias de eventos.</li><li>Guardar objetos para su análisis posterior sin contaminar las muestras.</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!1G47oWfhTXfS4RcG"
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "JndEsTwUUwZimnt5",
+ "name": "Jugador Profesional",
+ "type": "dote",
+ "img": "systems/hardboiled/icons/dote-jugador.svg",
+ "system": {
+  "habilidades": [
+   "juego"
+  ],
+  "resiste": [],
+  "accion": "",
+  "idiomas": "",
+  "descripcion": "<p><em>Habilidades afectadas: Juego.</em></p><p>Este personaje no solo es un experto en juego que conoce las reglas de todos los juegos habidos y por haber, sino que es alguien que se gana la vida profesionalmente con ello, o por lo menos ha llegado a hacerlo en alguna ocasión. Permite:</p><ul><li>Calcular las probabilidades de sucesos regidos por el azar.</li><li>Saber cuándo se van a hacer partidas en las que se vaya a mover mucho dinero, e incluso conseguir una plaza en estas.</li><li>Reconocer a grandes jugadores o a gente del mundo del juego profesional.</li><li>Organizar partidas a juegos o apuestas de alto nivel (tanto legales como al margen de la ley, pero tener a alguien cerca con la Dote Derecho será útil).</li></ul>"
+ },
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!JndEsTwUUwZimnt5"
+}

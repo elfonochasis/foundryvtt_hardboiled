@@ -1,0 +1,30 @@
+{
+ "_id": "2bFikRNoLbpegYkC",
+ "name": "Belladona",
+ "type": "veneno",
+ "img": "systems/hardboiled/icons/veneno-belladona.svg",
+ "system": {
+  "modVigor": 0,
+  "efectoSupera": "−10% a la acción por descoordinación motora.",
+  "danioSupera": "",
+  "efectoFalla": "Alucinaciones y delirios durante 1 día. −20% a la acción.",
+  "danioFalla": "",
+  "cantidad": 1,
+  "coste": "",
+  "peso": 0,
+  "descripcion": "<p>Todos los venenos requieren un control de Vigor.</p><p><strong>Si lo supera:</strong> −10% a la acción por descoordinación motora.</p><p><strong>Si falla:</strong> Alucinaciones y delirios durante 1 día. −20% a la acción.</p>"
+ },
+ "folder": "iV2tP6PS77lUvxKF",
+ "sort": 3,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!2bFikRNoLbpegYkC"
+}

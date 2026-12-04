@@ -1,0 +1,473 @@
+{
+ "_id": "IwK0xfmMh2x6CLZy",
+ "name": "Luise McDormand",
+ "type": "investigador",
+ "img": "systems/hardboiled/icons/actor-investigador.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 72
+   },
+   "destreza": {
+    "value": 76
+   },
+   "perspicacia": {
+    "value": 69
+   },
+   "carisma": {
+    "value": 62
+   },
+   "suerte": {
+    "value": 30
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 62,
+    "tipo": "secundaria"
+   },
+   "pelear": {
+    "value": 83,
+    "tipo": "principal"
+   },
+   "primerosAuxilios": {
+    "value": 76,
+    "tipo": "secundaria"
+   },
+   "ocultar": {
+    "value": 45,
+    "tipo": "secundaria"
+   },
+   "negociar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disparar": {
+    "value": 69,
+    "tipo": "principal"
+   },
+   "juego": {
+    "value": 53,
+    "tipo": "secundaria"
+   },
+   "liderazgo": {
+    "value": 79,
+    "tipo": "principal"
+   },
+   "supervivencia": {
+    "value": 65,
+    "tipo": "secundaria"
+   },
+   "vigilancia": {
+    "value": 47,
+    "tipo": "secundaria"
+   },
+   "humanidades": {
+    "value": 0,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 0,
+    "tipo": ""
+   },
+   "presencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "hurtar": {
+    "value": 38,
+    "tipo": "secundaria"
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 54,
+    "tipo": "secundaria"
+   },
+   "percepcion": {
+    "value": 92,
+    "tipo": "principal"
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 0,
+    "tipo": ""
+   },
+   "infiltracion": {
+    "value": 67,
+    "tipo": "secundaria"
+   },
+   "cienciaNatural": {
+    "value": 0,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 63,
+    "tipo": "secundaria"
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "",
+  "pv": {
+   "value": 65,
+   "tirada": 15,
+   "dados": 3,
+   "ajuste": 0
+  },
+  "px": {
+   "total": 100,
+   "gastado": 0
+  },
+  "edad": "adulto",
+  "detalles": {
+   "edad": "",
+   "altura": "",
+   "peso": "",
+   "origen": "",
+   "epoca": "",
+   "apariencia": ""
+  },
+  "dinero": {
+   "ahorros": 0,
+   "efectivo": 0,
+   "posesiones": 0
+  },
+  "biografia": ""
+ },
+ "items": [
+  {
+   "_id": "Qh8Xxh8cYx9iZrL5",
+   "name": "Sheriff",
+   "type": "profesion",
+   "img": "systems/hardboiled/icons/prof-sheriff.svg",
+   "system": {
+    "requisito": "",
+    "edad": "adulto",
+    "habilidades": {
+     "conducir": "secundaria",
+     "pelear": "principal",
+     "primerosAuxilios": "secundaria",
+     "ocultar": "secundaria",
+     "negociar": "",
+     "disparar": "principal",
+     "juego": "secundaria",
+     "liderazgo": "principal",
+     "supervivencia": "secundaria",
+     "vigilancia": "secundaria",
+     "humanidades": "",
+     "explosivos": "",
+     "disfraz": "",
+     "mantenimiento": "",
+     "presencia": "",
+     "hurtar": "secundaria",
+     "pilotar": "",
+     "montar": "secundaria",
+     "percepcion": "principal",
+     "conocimientoAcademico": "",
+     "preparacion": "",
+     "infiltracion": "secundaria",
+     "cienciaNatural": "",
+     "persuasion": "secundaria"
+    },
+    "eleccion": "",
+    "dotes": "Balística, Biología, Botánica, Burocracia, Consuelo, Detección de Mentiras, Huellas Dactilares, Interrogatorio, Intimidación, Jerga Policial, Líder Innato, Recogida de Pruebas, Robar Coches, Tozudo",
+    "dotesFijas": "",
+    "numDotes": 6,
+    "ahorros": "1d10*500",
+    "posesiones": "2d10*2000",
+    "sueldo": "1500",
+    "descripcion": "<p>En esta categoría hemos decidido incluir a los rudos y curtidos policías y sheriff rurales estadounidenses, sobre todo aquellos de los lugares más apartados y despoblados del Medio Oeste americano y del sur del país. Y hemos decidido crear una clase propia porque este tipo de rudos agentes de la ley puede dar mucho juego, ya tomen el papel del propio sheriff, a cargo de todo un condado, o bien de sus ayudantes y oficiales, o incluso miembros de la Policía del Estado, independientes de la oficina del sheriff. Sea como fuere, la figura de estos funcionarios ha quedado asociada con la historia del Salvaje Oeste, y podríamos asimilarla con la del clásico cowboy, por sus usos y maneras. Aunque la época del western declinó con el cambio de siglo, aún quedan algunos chicos duros ahí fuera, encallecidos por el trabajo en la granja y la brega con el ganado. En definitiva, se trata de representar la figura de la ley lejos de la gran ciudad, en el medio rural, en donde las costumbres y las gentes son bien diferentes, y donde pueden emplazarse grandes y memorables aventuras detectivescas.</p><p>La ficción nos ha dado grandes ejemplos, y aquí hemos escogido unos pocos que seguro resultarán inspiradores. Empezamos con el sheriff Watt Longmire, protagonista de la saga de novelas de misterio escritas por Craig Johnson, que además cuenta con su propia serie de televisión. Otro notorio sheriff televisivo es Sam McCloud, protagonista del serial homónimo, con más de 47 episodios grabados divididos en siete temporadas en la cadena estadounidense NBC. El exitoso novelista Tony Hillerman crearía dos de los personajes más memorables que podrían encajar en esta categoría, los miembros de la Navajo Tribal Police (Policía Tribal de los Navajos), el teniente Joe Leaphorn y su detective adjunto, Jim Chee, cuyas aventuras se pueden disfrutar en sus 20 novelas y una serie de televisión. Y para acabar con algunos otros personajes memorables de la pequeña pantalla, podríamos contar con los protagonistas de las dos primeras temporadas de la serie Fargo, ambientada en los estados de Minnesota y Dakota del Norte, los policías locales novatos Molly Solverson y Gus Grimly en la primera temporada, y el agente de la policía estatal Lou Solverson y el sheriff Hank Larsson en la segunda temporada.</p><p>Y ahora saltamos a la gran pantalla donde se encuentran otros personajes igualmente reseñables, como el interpretado por Clint Eastwood en La Jungla Humana, un duro ayudante del sheriff de un condado de Arizona, Walt Coogan, que se ve envuelto en una intriga criminal en la ciudad de Nueva York. Y la versión cinematográfica de Fargo, anterior a las dos series de televisión, donde seguimos los pasos de Marge Gunderson, jefa de la policía de un pueblo de Minnesota, al tratar de resolver un oscuro crimen.</p><p>Para darle un toque más distendido no podríamos dejar de mencionar a personajes tan icónicos como el sheriff Buford T. Justice, que aparece en las recordadas películas protagonizadas por Burt Reynolds, Los Caraduras o Dos Pícaros con Suerte. O el corrupto sheriff Rosco P. Coltrane, personaje memorable en The Dukes of Hazzard.</p><p>Nos dejamos muchos otros ejemplos que seguro conocen y pueden aportar para enriquecer aún más este pequeño juego. Y, por supuesto, no siempre han de estar emplazados en los Estados Unidos, porque sería posible situar en esta categoría a cualquier agente de la ley que trabaje más allá de los grandes centros urbanos. Sin ir más lejos, nuestra Guardia Civil desempeña en ocasiones su función en apartadas aldeas, entre los cientos de puestos dispersos por nuestro país, desde los años cincuenta. La típica pareja de endurecidos guardias patrullando las sendas en el campo tocados con sus tricornios, los capotes y mosquetones al hombro. ¡Alto a la Guardia Civil!</p>"
+   },
+   "folder": null,
+   "sort": 23,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!IwK0xfmMh2x6CLZy.Qh8Xxh8cYx9iZrL5"
+  },
+  {
+   "_id": "oNszpaskC7pP1Aii",
+   "name": "Biología",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-biologia.svg",
+   "system": {
+    "habilidades": [
+     "cienciaNatural",
+     "supervivencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural y Supervivencia.</em></p><p>El personaje con esta Dote estudia la evolución, comportamiento y biología de las plantas y animales terrestres, sea de manera académica o porque el personaje es un amante de la naturaleza y ha aprendido mucho sobre el tema de manera práctica. El personaje puede:</p><ul><li>Saber cuándo un animal se está comportando de manera extraña.</li><li>Saber si un animal o planta son naturales de una zona determinada.</li><li>Identificar un animal o planta a partir de muestras de pelo, sangre, huesos u otros tejidos.</li><li>Identificar una planta a partir de una pequeña muestra.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!IwK0xfmMh2x6CLZy.oNszpaskC7pP1Aii"
+  },
+  {
+   "_id": "lYIx3zOYKjb4vBJT",
+   "name": "Botánica",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-botanica.svg",
+   "system": {
+    "habilidades": [
+     "cienciaNatural",
+     "supervivencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Ciencia Natural y Supervivencia.</em></p><p>El personaje con esta Dote ha estudiado en profundidad las características, propiedades y relaciones de los vegetales, lo que le permite:</p><ul><li>Identificar el entorno en el que probablemente crecería una planta.</li><li>Identificar plantas que podrían ser tóxicas, carnívoras o peligrosas de alguna otra forma, y en general averiguar cuáles son las propiedades de una planta (para lo que necesitará tiempo ya acceso a equipo científico).</li><li>Detectar síntomas de venenos de origen vegetal.</li><li>Detectar si una persona ha muerto envenenada.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!IwK0xfmMh2x6CLZy.lYIx3zOYKjb4vBJT"
+  },
+  {
+   "_id": "641VdsYsLTXEkrGJ",
+   "name": "Burocracia",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-burocracia.svg",
+   "system": {
+    "habilidades": [
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión.</em></p><p>El personaje es capaz de manipular el sistema para conseguir lo que quiera. Sabe cómo hacerlo de manera diligente y sin apenas despeinarse, pudiendo entre otros:</p><ul><li>Convencer a oficiales de que le proporcionen información sensible.</li><li>Obtener credenciales con falsos pretextos.</li><li>Encontrar a la persona que de verdad sabe lo que está pasando dentro de una organización.</li><li>En qué momento usar un soborno y la cantidad indicada de dinero a emplear para ello.</li><li>Encontrar oficinas y archivos.</li><li>Pedir prestado equipamiento o suministros.</li></ul><p>Burocracia no es una Habilidad multiusos para obtener información. Los burócratas desean mantener la apariencia de que están ocupados y agobiados, aunque no lo estén en realidad. La mayoría obtienen un profundo y secreto placer en desviar las preguntas a otro lugar, o por lo menos eso parece en las novelas de género negro. Cuando los jugadores intentan usar Burocracia para obtener información que sería más fácilmente accesible con otras Dotes o Habilidades, sus contactos les aconsejarán sarcásticamente que hagan su jodido trabajo de documentación.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!IwK0xfmMh2x6CLZy.641VdsYsLTXEkrGJ"
+  },
+  {
+   "_id": "6g1PP7VGCLnpuvgQ",
+   "name": "Consuelo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-consuelo.svg",
+   "system": {
+    "habilidades": [
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Presencia.</em></p><p>Los personajes que tengan esta Dote saben usar su carisma y su presencia personal para tranquilizar a otros o calmarlos tras situaciones estresantes. Su uso permite:</p><ul><li>Sonsacar información y obtener pequeños favores de las personas a quienes consuelan.</li><li>Calmar el miedo o pánico de otros.</li><li>Insuflar una sensación de calma durante una crisis.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!IwK0xfmMh2x6CLZy.6g1PP7VGCLnpuvgQ"
+  },
+  {
+   "_id": "IbdqSdk8lwEdeLnI",
+   "name": "Detección de Mentiras",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-mentiras.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>El personaje puede notar cuándo miente la gente. Normalmente debe interactuar con el mentiroso, u observarlo de cerca, pero a veces también es posible detectar a un embustero por televisión. Desafortunadamente, casi todo el mundo miente, especialmente cuando se enfrentan a posibles problemas con las autoridades. A veces el personaje podrá deducir por qué están mintiendo, pero lo más habitual es que resulte complejo discernir el motivo o determinar qué parte se está inventando para ocultar la verdad. Esta Dote no le dice al personaje sobre qué están mintiendo específicamente ni le permite ver la verdad que se oculta tras las mentiras.</p><p>No todas las mentiras son verbales. Es posible notar también cuándo una persona está intentando proyectar una falsa impresión a través de su lenguaje corporal.</p><p>Algunos individuos pueden ser tan expertos mintiendo que nunca hacen saltar el detector de mentiras del personaje, o simplemente se creen sus propias mentiras. Aquellos con personalidad psicopática mienten de manera reflexiva y sin avergonzarse, privándote de los tics y gestos delatores que alguien con esta Dote usa para saber cuándo una persona le está engañando. A veces será necesaria alguna ventaja adicional para sacarles la información a esa clase de personajes: a este respecto volver a hablar con sospechosos a la luz de nuevas pruebas es un clásico del género.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!IwK0xfmMh2x6CLZy.IbdqSdk8lwEdeLnI"
+  },
+  {
+   "_id": "k7N76Pc3sRVNtr6z",
+   "name": "Intimidación",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-intimidacion.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo.</em></p><p>Esta Dote implica que quien la posea sabe cómo conseguir la cooperación de otras personas aparentando ser físicamente imponente, invadiendo su espacio personal y adoptando modales psicológicamente dominantes. La intimidación puede implicar amenazas tácitas o explícitas de violencia física, pero la realidad es que suele ser solo un acto de dominación mental, un choque de fuerzas de voluntades. Gracias al uso adecuado de esta Dote Investigativa se puede:</p><ul><li>Obtener información.</li><li>Hacer que un sujeto abandone la zona.</li><li>Eliminar el deseo de un sujeto de ejercer violencia sobre quien tenga la Dote o sobre otros.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!IwK0xfmMh2x6CLZy.k7N76Pc3sRVNtr6z"
+  },
+  {
+   "_id": "MyezE1VaWTPhmtF4",
+   "name": "Líder Innato",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-lider.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo",
+     "negociar"
+    ],
+    "resiste": [
+     "liderazgo",
+     "negociar"
+    ],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Negociar.</em></p><p>El personaje tiene un magnetismo personal muy fuerte y la gente que le intenta convencer de algo tiene problemas para superar ese magnetismo y/u ofenderle, pues quieren caerle en gracia. Permite usar Liderazgo y/o Negociar en lugar de Carisma para resistir intentos de ser convencido por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!IwK0xfmMh2x6CLZy.MyezE1VaWTPhmtF4"
+  },
+  {
+   "_id": "r1hPWMwU5Bp6xrva",
+   "name": "Recogida de Pruebas",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-pruebas.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>Aquellos que tengan esta Dote Investigativa son expertos en encontrar, manipular (sin dañar) y etiquetar pistas importantes, lo que les permite:</p><ul><li>Darse cuenta de la presencia de objetos interesantes en la escena de un crimen u otros lugares de investigación.</li><li>Detectar relaciones entre los objetos presentes en la escena de un crimen, reconstruyendo secuencias de eventos.</li><li>Guardar objetos para su análisis posterior sin contaminar las muestras.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!IwK0xfmMh2x6CLZy.r1hPWMwU5Bp6xrva"
+  }
+ ],
+ "effects": [],
+ "folder": "ivsqolaCXUESL1WI",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Luise McDormand",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-investigador.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": true
+  }
+ },
+ "_key": "!actors!IwK0xfmMh2x6CLZy"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "tWhJQSHgdDu70MCD",
+ "name": "Grilletes",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-grilletes.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 2.8,
+  "coste": "6",
+  "notas": "En los pies: movimiento a la mitad. En las manos: −20% a acciones con las manos.",
+  "descripcion": "<p>En los pies: movimiento a la mitad. En las manos: −20% a acciones con las manos.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 42,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!tWhJQSHgdDu70MCD"
+}

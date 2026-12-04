@@ -1,0 +1,27 @@
+{
+ "_id": "1KiQuHCYRx0mCOvP",
+ "name": "Lona de plástico",
+ "type": "equipo",
+ "img": "systems/hardboiled/icons/eq-lona.svg",
+ "system": {
+  "categoria": "general",
+  "cantidad": 1,
+  "peso": 0.2,
+  "coste": "2",
+  "notas": "Un metro cuadrado con cremallera y agujeros remachados.",
+  "descripcion": "<p>Un metro cuadrado con cremallera y agujeros remachados.</p>"
+ },
+ "folder": "P778XBGVTx57hmSV",
+ "sort": 45,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!1KiQuHCYRx0mCOvP"
+}

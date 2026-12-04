@@ -1,0 +1,524 @@
+{
+ "_id": "wTCkzV03WIMReSOy",
+ "name": "Larry Dickman",
+ "type": "investigador",
+ "img": "systems/hardboiled/icons/actor-investigador.svg",
+ "system": {
+  "atributos": {
+   "vigor": {
+    "value": 76
+   },
+   "destreza": {
+    "value": 71
+   },
+   "perspicacia": {
+    "value": 63
+   },
+   "carisma": {
+    "value": 67
+   },
+   "suerte": {
+    "value": 33
+   }
+  },
+  "habilidades": {
+   "conducir": {
+    "value": 56,
+    "tipo": "secundaria"
+   },
+   "pelear": {
+    "value": 77,
+    "tipo": "secundaria"
+   },
+   "primerosAuxilios": {
+    "value": 0,
+    "tipo": ""
+   },
+   "ocultar": {
+    "value": 37,
+    "tipo": "secundaria"
+   },
+   "negociar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disparar": {
+    "value": 71,
+    "tipo": "principal"
+   },
+   "juego": {
+    "value": 28,
+    "tipo": "secundaria"
+   },
+   "liderazgo": {
+    "value": 88,
+    "tipo": "principal"
+   },
+   "supervivencia": {
+    "value": 0,
+    "tipo": ""
+   },
+   "vigilancia": {
+    "value": 83,
+    "tipo": "principal"
+   },
+   "humanidades": {
+    "value": 0,
+    "tipo": ""
+   },
+   "explosivos": {
+    "value": 0,
+    "tipo": ""
+   },
+   "disfraz": {
+    "value": 0,
+    "tipo": ""
+   },
+   "mantenimiento": {
+    "value": 25,
+    "tipo": "secundaria"
+   },
+   "presencia": {
+    "value": 67,
+    "tipo": "secundaria"
+   },
+   "hurtar": {
+    "value": 36,
+    "tipo": "secundaria"
+   },
+   "pilotar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "montar": {
+    "value": 0,
+    "tipo": ""
+   },
+   "percepcion": {
+    "value": 85,
+    "tipo": "principal"
+   },
+   "conocimientoAcademico": {
+    "value": 0,
+    "tipo": ""
+   },
+   "preparacion": {
+    "value": 43,
+    "tipo": "secundaria"
+   },
+   "infiltracion": {
+    "value": 73,
+    "tipo": "secundaria"
+   },
+   "cienciaNatural": {
+    "value": 0,
+    "tipo": ""
+   },
+   "persuasion": {
+    "value": 73,
+    "tipo": "secundaria"
+   }
+  },
+  "concentracion": {
+   "value": 10
+  },
+  "moralidad": 50,
+  "virtudes": "",
+  "vicios": "",
+  "notas": "<p>Equipo: Smith &amp; Wesson Model 29 (Daño 3d10+6, Alcance 5/160, Munición 6).</p>",
+  "pv": {
+   "value": 68,
+   "tirada": 18,
+   "dados": 3,
+   "ajuste": 0
+  },
+  "px": {
+   "total": 100,
+   "gastado": 0
+  },
+  "edad": "adulto",
+  "detalles": {
+   "edad": "",
+   "altura": "",
+   "peso": "",
+   "origen": "",
+   "epoca": "",
+   "apariencia": ""
+  },
+  "dinero": {
+   "ahorros": 0,
+   "efectivo": 0,
+   "posesiones": 0
+  },
+  "biografia": ""
+ },
+ "items": [
+  {
+   "_id": "sdEMupwBUWItEJqF",
+   "name": "Policía",
+   "type": "profesion",
+   "img": "systems/hardboiled/icons/prof-policia.svg",
+   "system": {
+    "requisito": "",
+    "edad": "adulto",
+    "habilidades": {
+     "conducir": "secundaria",
+     "pelear": "secundaria",
+     "primerosAuxilios": "",
+     "ocultar": "secundaria",
+     "negociar": "",
+     "disparar": "principal",
+     "juego": "secundaria",
+     "liderazgo": "principal",
+     "supervivencia": "",
+     "vigilancia": "principal",
+     "humanidades": "",
+     "explosivos": "",
+     "disfraz": "",
+     "mantenimiento": "secundaria",
+     "presencia": "secundaria",
+     "hurtar": "secundaria",
+     "pilotar": "",
+     "montar": "",
+     "percepcion": "principal",
+     "conocimientoAcademico": "",
+     "preparacion": "secundaria",
+     "infiltracion": "secundaria",
+     "cienciaNatural": "",
+     "persuasion": "secundaria"
+    },
+    "eleccion": "",
+    "dotes": "Balística, Burocracia, Callejeo, Consuelo, Detección de Mentiras, Huellas Dactilares, Interrogatorio, Intimidación, Jerga Policial, Líder Innato, Mecánica de Vehículos, Recogida de Pruebas, Robar Coches, Tozudo",
+    "dotesFijas": "",
+    "numDotes": 6,
+    "ahorros": "1d10*500",
+    "posesiones": "2d10*1500",
+    "sueldo": "1000",
+    "descripcion": "<p>Al contrario que en la profesión agente de la ley, que engloba a funcionarios del orden adscritos a instituciones estatales federales o de alto nivel, como el FBI o el Departamento del Tesoro para el caso de los Estados Unidos, la profesión policía se ocupa de los miembros de los departamentos de policía local o estatal, profesionales acostumbrados a patearse las calles, patrullar las carreteras y enfrentarse cara a cara con la delincuencia común.</p><p>Sin lugar a dudas, esta clase de personaje puede acoger a algunos de los más renombrados y conocidos individuos que han dado la literatura y el cine. Son miles los policías en la ficción que han protagonizado memorables sagas de novela y largometrajes legendarios. Hay mucho que citar, pero no podemos nombrar a todos y nos limitaremos a aquellos que más nos han impactado. Y comenzaremos con algunos de los personajes de James Ellroy, uno de los más importantes autores de género negro en la actualidad. Por ejemplo, los tres protagonistas de la novela L.A. Confidential: Bud White, “Cubo de Basura” Vincennes o Edmund J. Exley.</p><p>Y podríamos seguir con el inteligente Jules Maigret de Georges Simenon; o la pareja conformada por los detectives negros de la NYPD (Departamento de Policía de Nueva York) Gravedigger Jones y Coffin Ed Johnson, creación de Chester Himes, protagonistas de nueve novelas que podrían encajar perfectamente en el género hardboiled. Seguimos con más ejemplos, a saber: Charlie Chan (Earl Derr Biggers); y el inspector de policía sueco Kurt Wallander de Henning Mankell; Rubén Bevilacqua, agente de la UCO en la Guardia Civil, creado por Lorenzo Silva; el inspector Ghote, del Departamento de Investigación Criminal de la policía de Bombay, obra de H.R.F. Keating; el policía de homicidios destinado en la ciudad de Estambul, Çetin Íkmen, ideado por la autora británica Barbara Nadel; el agente de la policía metropolitana londinense, Willian Monk, de Anne Perry; el protagonista de la novela Patria, de Robert Harris, el Sturmbannführer de la Kripo Xavier March... Y sin dejar la Alemania nazi, también tenemos a Berhard “Bernie” Gunther, kriminalinspektor de la Kripo, y eje central de la llamada Trilogía Berlinesa del autor Philip Kerr. Y seguimos con unos pocos más, como la Norah Mulcahaney de Lillian O&#x27;Donnell, el inolvidable personaje televisivo encarnado por Peter Falk, el teniente de homicidios de la policía de Los Ángeles, Columbo (Colombo en España); o el teniente Teo Kojak, de la policía de Nueva York, interpretado por Telly Savalas; Camille Verhoeven (Pierre Lemaitre); Reginald Wexford (Ruth Rendell); los protagonistas de la serie de televisión Streets of San Francisco, el teniente Mike Stone (encarnado por Karl Malden) y el joven Steve Keller (Michael Douglas)... ¡Y qué me dicen de Canción Triste de Hill Street! Siguiendo con personajes de la gran pantalla, a nosotros nos parece impresionante el papel de Gene Hackman como “Popeye” Doyle en The French Connection. Destacable la recordada serie de los policías californianos Starsky y Hutch; o Corrupción en Miami, y sus dos protagonistas, Sonny Crockett y Ricardo Tubbs, sin olvidarnos del teniente Castillo, interpretado por Edward James Olmos. Y series más recientes como The Wire, toda una obra maestra, con personajes icónicos como Jimmy McNulty. ¡Ah!, y el mejor de todos: ¡Harry Callahan, más conocido como Harry “El Sucio”! En fin... podríamos seguir así páginas y páginas, pero de seguro que ustedes conocen muchos otros ejemplos que podrán usar para inspirarse y crear historias inolvidables.</p><p>Y llegados a este punto, nos gustaría hacer un inciso, más bien una puntualización. Se habrán percatado de la ilustración elegida para glosar esta clase de personaje: un oficial de nuestra Guardia Civil, en concreto un teniente coronel. Y hemos querido hacerlo así para darle un toque especial, más nuestro, más reconocible si cabe al juego, pues en España se ha escrito y se escribe excelente literatura de género negro. Ya hemos nombrado a un buen puñado de escritores patrios, y seguro que nos hemos dejado no pocos en el tintero. Pero yendo más allá, también nos gustaría incidir en la cantidad de historias, aventuras e incluso campañas que podemos ubicar en nuestro país, especialmente en el convulso pero siempre interesante período comprendido entre los últimos años de la dictadura del general Franco hasta la consolidación de la democracia española durante la Transición. Años de plomo marcados por el incipiente terrorismo de grupos como ETA, el GRAPO o el FRAP, amén de las tensiones políticas inherentes al proceso de cambio de régimen, con momentos de incertidumbre, como el frustrado intento de golpe de estado el 23 de febrero de 1981.</p>"
+   },
+   "folder": null,
+   "sort": 19,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.sdEMupwBUWItEJqF"
+  },
+  {
+   "_id": "XJ8eZvN6ztGtSkmv",
+   "name": "Callejeo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-callejeo.svg",
+   "system": {
+    "habilidades": [
+     "persuasion",
+     "presencia"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Persuasión y Presencia.</em></p><p>El personaje que tenga esta Dote Investigativa sabe cómo comportarse entre timadores, prostitutas, chaperos, pandilleros, borrachos, adictos a sustancias estupefacientes y otros individuos habituales de los bajos fondos. Los personajes que la posean pueden:</p><ul><li>Hacer uso de sus conocimientos de la calle para desenvolverse sin generar problemas, evitando peleas y conflictos.</li><li>Identificar localizaciones poco seguras y gente peligrosa.</li><li>Recibir rumores del submundo o buscar información sobre alguien conocido entre criminales.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.XJ8eZvN6ztGtSkmv"
+  },
+  {
+   "_id": "VBYLNxDc53lpWi8Y",
+   "name": "Detección de Mentiras",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-mentiras.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>El personaje puede notar cuándo miente la gente. Normalmente debe interactuar con el mentiroso, u observarlo de cerca, pero a veces también es posible detectar a un embustero por televisión. Desafortunadamente, casi todo el mundo miente, especialmente cuando se enfrentan a posibles problemas con las autoridades. A veces el personaje podrá deducir por qué están mintiendo, pero lo más habitual es que resulte complejo discernir el motivo o determinar qué parte se está inventando para ocultar la verdad. Esta Dote no le dice al personaje sobre qué están mintiendo específicamente ni le permite ver la verdad que se oculta tras las mentiras.</p><p>No todas las mentiras son verbales. Es posible notar también cuándo una persona está intentando proyectar una falsa impresión a través de su lenguaje corporal.</p><p>Algunos individuos pueden ser tan expertos mintiendo que nunca hacen saltar el detector de mentiras del personaje, o simplemente se creen sus propias mentiras. Aquellos con personalidad psicopática mienten de manera reflexiva y sin avergonzarse, privándote de los tics y gestos delatores que alguien con esta Dote usa para saber cuándo una persona le está engañando. A veces será necesaria alguna ventaja adicional para sacarles la información a esa clase de personajes: a este respecto volver a hablar con sospechosos a la luz de nuevas pruebas es un clásico del género.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.VBYLNxDc53lpWi8Y"
+  },
+  {
+   "_id": "saEjeeftbzdaee5J",
+   "name": "Interrogatorio",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-interrogatorio.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo",
+     "persuasion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Persuasión.</em></p><p>Aquel que tenga esta Dote ha sido entrenado para extraer información de sospechosos y testigos en el contexto de un interrogatorio formal de estilo policial. Dicho interrogatorio debe tener lugar en un lugar oficial, o por lo menos en una situación en la que el sujeto esté confinado o se sienta amenazado con estarlo y reconozca la autoridad del interrogador, sea real o no.</p><p>Tener esta Dote Investigativa no asegura el éxito en todos los interrogatorios, ya que el DJ probablemente querrá tener algunos personajes capaces de resistirlo. Dependiendo del tono de la partida quizás incluso quiera darles la oportunidad de sacar información de esos personajes que resisten los interrogatorios aunque conseguir esa información provoque su muerte, cosa que sin duda debería traer otra clase de problemas a los personajes.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.saEjeeftbzdaee5J"
+  },
+  {
+   "_id": "yiD37Y5LkejZIZZR",
+   "name": "Intimidación",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-intimidacion.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo.</em></p><p>Esta Dote implica que quien la posea sabe cómo conseguir la cooperación de otras personas aparentando ser físicamente imponente, invadiendo su espacio personal y adoptando modales psicológicamente dominantes. La intimidación puede implicar amenazas tácitas o explícitas de violencia física, pero la realidad es que suele ser solo un acto de dominación mental, un choque de fuerzas de voluntades. Gracias al uso adecuado de esta Dote Investigativa se puede:</p><ul><li>Obtener información.</li><li>Hacer que un sujeto abandone la zona.</li><li>Eliminar el deseo de un sujeto de ejercer violencia sobre quien tenga la Dote o sobre otros.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.yiD37Y5LkejZIZZR"
+  },
+  {
+   "_id": "stlPKlI6BvfORpxP",
+   "name": "Jerga Policial",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-policial.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo.</em></p><p>Esta Dote Investigativa implica que el personaje sabe hablar la jerga de los oficiales de policía y sabe hacerles sentir relajados y confiados en su presencia. Puede que en realidad sea un antiguo policía o simplemente el tipo de persona que identifican inmediatamente como un ciudadano recto y digno de confianza. El personaje puede:</p><ul><li>Pedir información confidencial a los policías.</li><li>Ser disculpado por infracciones menores.</li><li>Sugerir que eres un colega autorizado a colaborar en sus casos.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.stlPKlI6BvfORpxP"
+  },
+  {
+   "_id": "fndsjB5RudtC8Dpn",
+   "name": "Recogida de Pruebas",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-pruebas.svg",
+   "system": {
+    "habilidades": [
+     "percepcion"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Percepción.</em></p><p>Aquellos que tengan esta Dote Investigativa son expertos en encontrar, manipular (sin dañar) y etiquetar pistas importantes, lo que les permite:</p><ul><li>Darse cuenta de la presencia de objetos interesantes en la escena de un crimen u otros lugares de investigación.</li><li>Detectar relaciones entre los objetos presentes en la escena de un crimen, reconstruyendo secuencias de eventos.</li><li>Guardar objetos para su análisis posterior sin contaminar las muestras.</li></ul>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.fndsjB5RudtC8Dpn"
+  },
+  {
+   "_id": "tTJEkqLNDeGjx7ly",
+   "name": "Robar Coches",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-robar-coches.svg",
+   "system": {
+    "habilidades": [
+     "infiltracion",
+     "mantenimiento"
+    ],
+    "resiste": [],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Infiltración y Mantenimiento.</em></p><p>Los que tengan esta Dote tienen una gran pericia y conocimientos en el ilegal “arte” de robar vehículos. Permite acceder al interior de un coche y forzar su mecanismo de arranque para encender el motor superando un control de Infiltración o Mantenimiento. Un fallo en la tirada implica que el personaje ha sido incapaz de poner en marcha el coche y podrá repetirla cada 15 segundos, pero como esta clase de acciones llama la atención, dedicarle mucho tiempo no suele ser práctico.</p><p>Sin esta Dote es posible robar un coche, pero requiere un par de controles de Mantenimiento (no de Infiltración), y fallar suele indicar que se ha dañado el vehículo de manera evidente (no se puede ocultar que es un coche robado) o imposibilita de alguna manera su uso.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.tTJEkqLNDeGjx7ly"
+  },
+  {
+   "_id": "Y4nEYN4WRnwd6Ecs",
+   "name": "Tozudo",
+   "type": "dote",
+   "img": "systems/hardboiled/icons/dote-tozudo.svg",
+   "system": {
+    "habilidades": [
+     "liderazgo",
+     "presencia"
+    ],
+    "resiste": [
+     "liderazgo",
+     "presencia"
+    ],
+    "accion": "",
+    "idiomas": "",
+    "descripcion": "<p><em>Habilidades afectadas: Liderazgo y Presencia.</em></p><p>El personaje es un tipo muy tozudo y cuando se le mete una idea en la cabeza es muy difícil disuadirle. Permite usar Liderazgo y/o Presencia en lugar de Carisma para resistir intentos de ser convencido por medio de Liderazgo, Negociar, Persuasión y Presencia en conflictos sociales.</p>"
+   },
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.Y4nEYN4WRnwd6Ecs"
+  },
+  {
+   "_id": "59RicUrZ6TE5kXWX",
+   "name": "Smith & Wesson Model 29",
+   "type": "arma",
+   "img": "systems/hardboiled/icons/arma-revolver.svg",
+   "system": {
+    "tipo": "revolver",
+    "danio": "3d10+6",
+    "bocajarro": 5,
+    "alcance": 160,
+    "alcanceCuerpo": 1,
+    "municion": {
+     "value": 6,
+     "max": 6,
+     "texto": ""
+    },
+    "cdf": {
+     "corta": 0,
+     "media": 0,
+     "vaciar": 0
+    },
+    "encasquilla": 99,
+    "encasquillada": false,
+    "reduccion": 0,
+    "dobleCanon": false,
+    "parada": 0,
+    "ocultar": 0,
+    "penalizador": 0,
+    "dosManos": false,
+    "equipada": true,
+    "coste": "700",
+    "peso": 1.4,
+    "anio": "1955",
+    "notas": "revólver .44 Magnum",
+    "descripcion": ""
+   },
+   "folder": null,
+   "sort": 166,
+   "flags": {},
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "systemId": "hardboiled",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.345"
+   },
+   "_key": "!actors.items!wTCkzV03WIMReSOy.59RicUrZ6TE5kXWX"
+  }
+ ],
+ "effects": [],
+ "folder": "ivsqolaCXUESL1WI",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "prototypeToken": {
+  "name": "Larry Dickman",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/hardboiled/icons/actor-investigador.svg"
+  },
+  "bar1": {
+   "attribute": "pv"
+  },
+  "displayBars": 20,
+  "displayName": 20,
+  "sight": {
+   "enabled": true
+  }
+ },
+ "_key": "!actors!wTCkzV03WIMReSOy"
+}

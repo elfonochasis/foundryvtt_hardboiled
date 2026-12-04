@@ -1,0 +1,50 @@
+{
+ "_id": "iBho83L5j4aEN1Vl",
+ "name": "Nambu Tipo 92",
+ "type": "arma",
+ "img": "systems/hardboiled/icons/arma-ametralladora.svg",
+ "system": {
+  "tipo": "ametralladora",
+  "danio": "4d10+3",
+  "bocajarro": 2,
+  "alcance": 800,
+  "alcanceCuerpo": 1,
+  "municion": {
+   "value": 30,
+   "max": 30,
+   "texto": "30 o cinta de balas externa"
+  },
+  "cdf": {
+   "corta": 3,
+   "media": 15,
+   "vaciar": 30
+  },
+  "encasquilla": 99,
+  "encasquillada": false,
+  "reduccion": 0,
+  "dobleCanon": false,
+  "parada": 0,
+  "ocultar": 0,
+  "penalizador": 0,
+  "dosManos": true,
+  "equipada": true,
+  "coste": "4000",
+  "peso": 55.5,
+  "anio": "1932",
+  "notas": "",
+  "descripcion": "<p>La Tipo 92 entró en servicio en 1932 y fue la ametralladora pesada japonesa estándar durante la Segunda Guerra Mundial. Fue ampliamente utilizada por el Ejército Imperial Japonés y las fuerzas colaboracionistas chinas. Las ametralladoras capturadas también fueron muy empleadas por el Ejército Nacional Revolucionario chino y el Ejército Norcoreano durante la Guerra de Corea. La denominación Tipo 92 hace referencia al año imperial japonés 2592, o 1932 según el calendario gregoriano, año en el cual esta ametralladora entró en servicio. Fue fabricada por Hino Motors e Hitachi, con una producción total de 45.000 unidades.</p>"
+ },
+ "folder": "47RkiLc4aR30XuIj",
+ "sort": 138,
+ "flags": {},
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!items!iBho83L5j4aEN1Vl"
+}
