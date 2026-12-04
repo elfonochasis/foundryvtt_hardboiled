@@ -38,8 +38,6 @@ function plano(nombre, color) {
 /** Mapa nombre de archivo -> glifo de game-icons. */
 export const ICONOS = {
   // Actores y tipos genéricos
-  "actor-investigador": "fedora",
-  "actor-pnj": "spy",
   "item-profesion": "id-card",
   "item-dote": "magnifying-glass",
   "item-equipo": "knapsack",

@@ -42,6 +42,11 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       anadirDote: HBActorSheet.#anadirDote,
       recuperarConcentracion: HBActorSheet.#recuperarConcentracion,
       alternarEdicion: HBActorSheet.#alternarEdicion,
+      reposo: HBActorSheet.#reposo,
+      porPuntos: HBActorSheet.#porPuntos,
+      cerrarCreacion: HBActorSheet.#cerrarCreacion,
+      fatiga: HBActorSheet.#fatiga,
+      tirarMoral: HBActorSheet.#tirarMoral,
       abrirCompendio: HBActorSheet.#abrirCompendio,
       editarImagen: HBActorSheet.#editarImagen
     }
@@ -76,6 +81,11 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       penalizado: s.heridas.grave && ["vigor", "destreza"].includes(key)
     }));
 
+    // Dotes del personaje que afectan a cada Habilidad
+    const dotesPorHab = {};
+    for (const d of actor.itemTypes.dote ?? []) {
+      for (const h of d.system.habilidades) (dotesPorHab[h] ??= []).push(d.name);
+    }
     const habilidades = Object.entries(HB.habilidades).map(([key, def]) => {
       const h = s.habilidades[key];
       return {
@@ -88,7 +98,9 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         penalizada: s.heridas.grave && def.fisica,
         ruta: `system.habilidades.${key}.value`,
         coste: mejorar ? costeProgresion(h.value) : null,
-        vacia: !h.value && !h.tipo
+        vacia: !h.value && !h.tipo,
+        dotes: (dotesPorHab[key] ?? []).join(", "),
+        numDotes: dotesPorHab[key]?.length ?? 0
       };
     });
 
@@ -129,6 +141,8 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       config: HB,
       ajustes,
       mejorar,
+      fatigado: actor.statuses.has("fatigado"),
+      creacion: actor.estadoCreacion,
       edicion: this._edicion,
       editable: this.isEditable,
       tabs: this.constructor.TABS?.primary ? this._prepareTabs("primary") : {},
@@ -199,6 +213,22 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         let valor = el.type === "checkbox" ? el.checked : el.value;
         if (el.type === "number") valor = Number(valor) || 0;
         await item.update({ [el.dataset.itemCampo]: valor });
+      });
+    });
+
+    // Daño o curación rápida desde la cabecera
+    html.querySelectorAll("[data-pv-rapido]").forEach(el => {
+      el.addEventListener("change", ev => ev.stopPropagation());
+      el.addEventListener("keydown", async ev => {
+        if (ev.key !== "Enter") return;
+        ev.preventDefault();
+        ev.stopPropagation();
+        const txt = el.value.trim().replace("−", "-");
+        const n = Math.abs(parseInt(txt, 10));
+        el.value = "";
+        if (!n) return;
+        if (txt.startsWith("+")) await this.actor.curar(n);
+        else await this.actor.aplicarDanio(n, { origen: "Ajuste manual" });
       });
     });
 
@@ -358,6 +388,34 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   static #alternarEdicion() {
     this._edicion = !this._edicion;
     return this.render();
+  }
+
+  static async #reposo(event) {
+    const pv = this.actor.system.pv;
+    if (pv.value <= 0) return ui.notifications.warn("Un personaje moribundo necesita atención médica, no reposo.");
+    const curado = await this.actor.curar(event.shiftKey ? 2 : 1);
+    if (curado) ui.notifications.info(`${this.actor.name} recupera ${curado} PV con un día de reposo.`);
+  }
+
+  static async #porPuntos() {
+    const ok = await DialogV2.confirm({
+      window: { title: "Creación por puntos" },
+      classes: ["hardboiled", "hb-dialogo"],
+      content: `<p class="hb-dialogo-texto">Los Atributos empiezan en 25%, las Habilidades principales en 45% y las secundarias en 20%. Reparte 150 puntos entre Atributos (la Suerte cuesta el doble y no pasa de 50%), 125 entre principales y 250 entre secundarias. ${this.actor.system.profesion ? "" : "<strong>Asigna antes una profesión.</strong>"}</p>`
+    });
+    if (ok) return this.actor.creacionPorPuntos();
+  }
+
+  static #cerrarCreacion() {
+    return this.actor.cerrarCreacion();
+  }
+
+  static #fatiga() {
+    return this.actor.toggleStatusEffect("fatigado");
+  }
+
+  static #tirarMoral(event, target) {
+    return this.actor.tirarMoral(target.dataset.clave);
   }
 
   static #abrirCompendio(event, target) {

@@ -64,6 +64,12 @@ export function registrarAjustes() {
     type: Boolean, default: false
   });
 
+  reg("sorpresaProlongada", {
+    name: "Más turnos sorprendido",
+    hint: "Al fallar la tirada de sorpresa, los turnos sorprendido dependen de la tirada menos la Perspicacia (1-20: 1 turno, 21-40: 2, 41+: 3).",
+    type: Boolean, default: false
+  });
+
   reg("armaduras", {
     name: "Armaduras (RD)",
     hint: "Cada punto de RD resta 1d10 al daño, sin anular los bonificadores numéricos ni la Pegada.",

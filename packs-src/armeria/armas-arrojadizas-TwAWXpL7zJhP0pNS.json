@@ -1,0 +1,12 @@
+{
+ "_id": "TwAWXpL7zJhP0pNS",
+ "name": "Armas arrojadizas",
+ "type": "Item",
+ "sorting": "a",
+ "sort": 10500,
+ "color": "#1d1b18",
+ "folder": null,
+ "description": "",
+ "flags": {},
+ "_key": "!folders!TwAWXpL7zJhP0pNS"
+}

@@ -29,5 +29,13 @@ Foundry avisará de las actualizaciones cuando se publique una release nueva.
 - **Reglas opcionales** en Configuración: Concentración, Moralidad, Virtudes y Vicios, armaduras (RD), letalidad, iniciativa, experiencia sin niveles, etc.
 - **Compendios**: 27 profesiones, 57 Dotes, 174 armas, equipo y coste de la vida, explosivos y venenos, PNJ, personajes icónicos y pregenerados, pantalla del Director y macros.
 
-Arrastra cualquier objeto de la hoja a la barra de macros para usarlo con un clic.
+### Comodidades
+- PV, Pegada, Movimiento, Concentración y Moralidad siempre visibles en la cabecera, desde cualquier pestaña.
+- Daño o curación rápida: escribe `7` (resta 7 PV con su parte médico) o `+7` (cura) en la casilla de PV y pulsa Intro.
+- «Un día de reposo» aplica la curación natural (+1 PV; Mayús: +2 bajo cuidados). «Esprintar» marca la fatiga (−20%).
+- Cada Habilidad indica cuántas Dotes tuyas la usan y cuáles, en el tooltip.
+- Aviso automático en el chat al subir de nivel con los puntos a repartir.
+- Mesa de creación: contadores de puntos para la creación por puntos, y de las bonificaciones de Perspicacia y Carisma pendientes tras generar las Habilidades.
+- Controles de grupo (+10%/−10% por ayudante), tiradas de sorpresa con turnos sorprendido, tiradas de Moralidad e Inmoralidad y ±20% por Virtudes y Vicios.
+- Arrastra cualquier objeto de la hoja a la barra de macros para usarlo con un clic.
 Licencias y créditos en `LICENSE.txt`.

@@ -1,0 +1,21 @@
+{
+ "_id": "d01mWt4KB5hmSL3W",
+ "name": "Tirada de Moralidad (token seleccionado)",
+ "type": "script",
+ "img": "systems/hardboiled/icons/dote-religion.svg",
+ "command": "const a = canvas.tokens.controlled[0]?.actor ?? game.user.character;\nif (a) a.tirarMoral(\"moralidad\");",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "author": null,
+ "_stats": {
+  "systemId": "hardboiled",
+  "systemVersion": "1.0.0",
+  "coreVersion": "13.345"
+ },
+ "_key": "!macros!d01mWt4KB5hmSL3W"
+}

@@ -1,9 +1,9 @@
 {
  "_id": "tHfv56KweURGtp9T",
- "name": "Percepción del grupo (sorpresa)",
+ "name": "Tirada de sorpresa (tokens seleccionados)",
  "type": "script",
  "img": "systems/hardboiled/icons/dote-mentiras.svg",
- "command": "for (const t of canvas.tokens.controlled) await t.actor?.tirarHabilidad(\"percepcion\", { rapido: true, contexto: \"Tirada de sorpresa\" });",
+ "command": "for (const t of canvas.tokens.controlled) await t.actor?.tirarHabilidad(\"percepcion\", { rapido: true, sorpresa: true, contexto: \"Tirada de sorpresa\" });",
  "scope": "global",
  "folder": null,
  "sort": 0,

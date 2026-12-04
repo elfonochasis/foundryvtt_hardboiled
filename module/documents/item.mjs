@@ -20,6 +20,17 @@ export class HBItem extends Item {
     }
   }
 
+  /** Si se edita la profesión de un personaje, sus Habilidades se marcan de nuevo. */
+  _onUpdate(changed, options, userId) {
+    super._onUpdate(changed, options, userId);
+    if (userId !== game.user.id || this.type !== "profesion" || !this.actor) return;
+    const habs = changed.system?.habilidades;
+    if (!habs) return;
+    const cambios = {};
+    for (const [k, t] of Object.entries(habs)) cambios[`system.habilidades.${k}.tipo`] = t;
+    this.actor.update(cambios);
+  }
+
   /** Acción principal del objeto desde la hoja o una macro. */
   async usar() {
     const actor = this.actor;

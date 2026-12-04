@@ -1568,3 +1568,214 @@ body.hb-noir .chat-message:not(.hb-mensaje) .message-content a { color: var(--hb
 .hardboiled .hb-campo select,
 .hardboiled .hb-campo input { min-width: 0; width: 100%; }
 .hb-pista-carrera { flex-shrink: 0; overflow: hidden; }
+
+/* --------------------------------------------------------------------------
+   Compatibilidad con los estilos del núcleo v13 y centrado
+   -------------------------------------------------------------------------- */
+
+.application.hardboiled > .window-content { gap: 0; }
+.application.hardboiled.hb-dialogo > .window-content { gap: 10px; }
+.application.hardboiled form { gap: 0; }
+
+/* Casillas nativas: v13 las redibuja con iconos que no encajan sobre papel */
+.hardboiled input[type="checkbox"],
+.hardboiled input[type="radio"] {
+  -webkit-appearance: auto;
+  appearance: auto;
+  background: none;
+  border: none;
+  box-shadow: none;
+  flex: 0 0 auto;
+  height: 14px;
+  width: 14px;
+  vertical-align: middle;
+}
+.hardboiled input[type="checkbox"]::before,
+.hardboiled input[type="checkbox"]::after,
+.hardboiled input[type="radio"]::before,
+.hardboiled input[type="radio"]::after { content: none; display: none; }
+
+/* Botones: texto siempre centrado en ambos ejes */
+.hardboiled .hb-boton,
+.hardboiled .hb-boton-sello,
+.hb-mensaje .hb-boton-chat {
+  align-items: center;
+  display: inline-flex;
+  justify-content: center;
+  min-height: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+.hb-mensaje .hb-boton-chat { line-height: 1.15; min-height: 24px; white-space: normal; }
+.hardboiled .hb-boton i,
+.hb-mensaje .hb-boton-chat i { margin: 0; }
+
+/* Nombre de atributo: el icono del dado no desplaza el texto */
+.hardboiled .hb-atributo-nombre {
+  display: block;
+  position: relative;
+  text-align: center;
+  line-height: 21px;
+}
+.hardboiled .hb-atributo-nombre::after {
+  margin: 0;
+  position: absolute;
+  right: 2px;
+  top: 0;
+}
+.hardboiled .hb-atributo input.hb-num-grande,
+.hardboiled .hb-atributo .hb-num-grande {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  line-height: 1;
+  padding: 0;
+  text-align: center;
+  height: auto;
+}
+
+/* Marcas P / S centradas ópticamente */
+.hardboiled .hb-hab-marca {
+  align-items: center;
+  align-self: center;
+  display: inline-flex;
+  justify-content: center;
+  line-height: 1;
+  padding-top: 1px;
+}
+.hardboiled .hb-hab { align-items: center; }
+.hardboiled .hb-guiones { align-self: flex-end; margin-bottom: 7px; transform: none; }
+.hardboiled input.hb-hab-valor { height: 22px; line-height: 22px; }
+
+/* Dados de la tarjeta: la cifra en el centro visual de la cometa */
+.hb-dado {
+  align-items: center;
+  display: inline-flex;
+  justify-content: center;
+  line-height: 1;
+  padding-top: 5px;
+}
+
+/* Rótulos y pestañas */
+.hardboiled .hb-pestana {
+  align-items: center;
+  display: inline-flex;
+  justify-content: center;
+  line-height: 1;
+  min-height: 26px;
+}
+.hardboiled .hb-rotulo { align-items: baseline; flex-wrap: wrap; }
+.hardboiled .hb-rotulo-nota { flex: 1 1 auto; }
+.hardboiled .hb-rotulo-accion:first-of-type { margin-left: 0; }
+
+/* Sellos: texto centrado dentro del marco */
+.hb-sello { text-align: center; }
+.hb-t-resultado .hb-sello { align-self: center; }
+
+/* Inputs numéricos del núcleo con altura fija */
+.hardboiled input[type="number"],
+.hardboiled input[type="text"] { height: auto; line-height: 1.3; }
+.hardboiled select { height: auto; line-height: 1.3; padding-right: 16px; }
+
+/* --------------------------------------------------------------------------
+   Cabecera con filiación (rasgos derivados siempre visibles)
+   -------------------------------------------------------------------------- */
+
+.hb-cabecera { align-items: start; padding-bottom: 10px; }
+.hb-cabecera-datos { display: flex; flex-direction: column; padding-bottom: 0; }
+.hb-cabecera .hb-renglones { margin-bottom: 10px; }
+.hardboiled .hb-filiacion {
+  background: rgba(244, 237, 220, 0.55);
+  border: 1px solid var(--hb-linea-fuerte);
+  box-shadow: inset 0 0 0 3px rgba(244, 237, 220, 0.6), inset 0 0 0 4px var(--hb-linea);
+  display: flex;
+  margin-top: auto;
+}
+.hardboiled .hb-filiacion > div {
+  border-right: 1px dashed var(--hb-linea-fuerte);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 7px 12px 6px;
+}
+.hardboiled .hb-filiacion > div:last-child { border-right: none; }
+.hardboiled .hb-filiacion .hb-derivado { align-items: center; min-width: 92px; text-align: center; }
+.hardboiled .hb-filiacion .hb-derivado .hb-num-grande { align-items: baseline; display: flex; justify-content: center; }
+.hardboiled .hb-filiacion .hb-num-grande { font-size: 1.65rem; }
+.hardboiled .hb-filiacion .hb-pv { flex: 1 1 auto; min-width: 210px; }
+.hardboiled .hb-filiacion .hb-pv-cifras input.hb-num-grande { flex: 0 0 64px; font-size: 1.65rem; width: 64px; }
+.hardboiled .hb-filiacion .hb-pv-barra-sep { font-size: 1.2rem; }
+.hardboiled input.hb-pv-rapido {
+  background: rgba(255, 255, 255, 0.35);
+  border: 1px dashed var(--hb-linea-fuerte);
+  font-size: 0.75rem;
+  margin-left: auto;
+  padding: 2px 5px;
+  text-align: center;
+  width: 92px;
+}
+.hardboiled input.hb-pv-rapido::placeholder { color: var(--hb-grafito); font-style: italic; }
+.hardboiled .hb-filiacion .hb-pv-pie { flex-wrap: wrap; row-gap: 0; }
+.hardboiled .hb-derivado-pie { margin-top: 2px; white-space: nowrap; }
+.hardboiled .hb-enlace.alerta { color: var(--hb-rojo); font-weight: 700; text-decoration-style: solid; }
+.hardboiled .hb-filiacion .hb-moral-barra { width: 100%; }
+.hb-sello-conf {
+  bottom: auto;
+  font-size: 1.05rem;
+  left: 118px;
+  opacity: 0.62;
+  right: auto;
+  top: 20px;
+  transform: rotate(11deg);
+}
+.hardboiled .hb-hab-dotes {
+  color: var(--hb-rojo);
+  font-family: var(--hb-f-maquina);
+  font-size: 0.62rem;
+  font-style: normal;
+  margin-left: 2px;
+}
+.hardboiled .hb-hab-nombre { display: inline-flex; align-items: baseline; }
+@container (max-width: 760px) {
+  .hardboiled .hb-filiacion { flex-wrap: wrap; }
+  .hardboiled .hb-filiacion .hb-pv { flex-basis: 100%; border-right: none; border-bottom: 1px dashed var(--hb-linea-fuerte); }
+  .hb-sello-conf { display: none; }
+}
+
+/* Mesa de creación */
+.hardboiled .hb-mesa { display: flex; flex: 1 1 auto; flex-direction: column; gap: 4px; min-width: 0; }
+.hardboiled .hb-bolsas { display: flex; flex-wrap: wrap; gap: 8px; }
+.hardboiled .hb-bolsa {
+  align-items: center;
+  background: var(--hb-papel-claro);
+  border: 1px solid var(--hb-linea-fuerte);
+  display: flex;
+  gap: 6px;
+  padding: 3px 8px;
+}
+.hardboiled .hb-bolsa-num { font-family: var(--hb-f-maquina); font-size: 1.3rem; line-height: 1; min-width: 2ch; text-align: right; }
+.hardboiled .hb-bolsa-txt { color: var(--hb-tinta-suave); font-size: 0.72rem; line-height: 1.2; }
+.hardboiled .hb-bolsa.excedida { border-color: var(--hb-rojo); }
+.hardboiled .hb-bolsa.excedida .hb-bolsa-num { color: var(--hb-rojo); }
+.hardboiled .hb-bolsa.cuadrada .hb-bolsa-num { color: var(--hb-verde); }
+.hardboiled .hb-aviso-mesa { color: var(--hb-rojo); font-size: 0.75rem; margin: 0; }
+/* Ajustes de la franja de filiación */
+.hardboiled .hb-filiacion { flex-wrap: wrap; min-width: 0; }
+.hardboiled .hb-filiacion > div { padding: 6px 9px 5px; }
+.hardboiled .hb-filiacion .hb-pv { flex: 1 1 200px; min-width: 190px; }
+.hardboiled .hb-filiacion .hb-derivado { flex: 1 0 74px; min-width: 74px; }
+.hardboiled .hb-filiacion .hb-num-grande { font-size: 1.5rem; }
+.hardboiled .hb-filiacion .hb-derivado input { width: 1.5em; }
+.hardboiled .hb-pv-titulo { align-items: baseline; display: flex; justify-content: space-between; }
+.hardboiled .hb-pv-titulo .hb-ajuste { color: var(--hb-grafito); font-size: 0.66rem; margin: 0; }
+.hardboiled .hb-filiacion input.hb-pv-rapido { margin-left: auto; width: 96px; }
+.hardboiled .hb-filiacion .hb-pv-pie { align-items: center; gap: 8px; }
+.hb-sello-conf { left: 52px; top: 226px; transform: rotate(-8deg); }
+.hb-sello-conf { top: 200px; z-index: 3; }
+.hardboiled .hb-moral .hb-rotulo-mini { white-space: nowrap; }
+.hb-tarjeta { overflow-wrap: break-word; }
+.hb-ini-valor, .hb-t-cantidad, .hb-t-objetivo, .hb-dado, .hb-t-danio-total { white-space: nowrap; overflow-wrap: normal; }
+.hb-sello-conf { mix-blend-mode: normal; opacity: 0.8; top: 150px; left: 70px; background: rgba(235, 225, 200, 0.55); }
+.hb-pista-cuerpo > div { flex: 1 1 auto; min-width: 0; }
+.hb-pista-cuerpo .hb-sello { flex: 0 0 auto; font-size: 0.85rem; }
+.hb-sello-conf { left: 30px; top: 158px; font-size: 0.95rem; }

@@ -17,7 +17,7 @@ import { HBPersecucion } from "./module/apps/persecucion.mjs";
 import { registrarAjustes } from "./module/settings.mjs";
 import { activarSocket } from "./module/dice/chat.mjs";
 import { prepararMensaje } from "./module/dice/listeners.mjs";
-import { control } from "./module/dice/control.mjs";
+import { control, controlGrupo } from "./module/dice/control.mjs";
 
 /* -------------------------------------------- */
 /*  Inicialización                               */
@@ -31,6 +31,7 @@ Hooks.once("init", () => {
     config: HB,
     apps: {},
     control,
+    controlGrupo,
     abrirPersecucion,
     abrirAtencion,
     usarObjeto
@@ -101,6 +102,15 @@ Hooks.on("getSceneControlButtons", controls => {
     visible: true,
     onChange: () => abrirPersecucion()
   };
+  tokens.tools.hbGrupo = {
+    name: "hbGrupo",
+    title: "Control de grupo (tokens seleccionados)",
+    icon: "fa-solid fa-people-group",
+    order: 92,
+    button: true,
+    visible: true,
+    onChange: () => controlGrupo()
+  };
   if (game.settings.get(SYSTEM_ID, "atencionPolicial")) {
     tokens.tools.hbAtencion = {
       name: "hbAtencion",
@@ -159,6 +169,7 @@ function registrarHelpers() {
     return n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : "±0";
   });
   Handlebars.registerHelper("hbIgual", (a, b) => a === b);
+  Handlebars.registerHelper("hbAbs", n => Math.abs(Number(n) || 0));
   Handlebars.registerHelper("hbMayor", (a, b) => Number(a) > Number(b));
   Handlebars.registerHelper("hbRango", n => Array.from({ length: Number(n) || 0 }, (_, i) => i));
   Handlebars.registerHelper("hbDecenas", n => String(Math.floor((Number(n) || 0) / 10) % 10));

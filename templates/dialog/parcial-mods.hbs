@@ -1,24 +1,6 @@
-{{#if automaticos.length}}
-<fieldset class="hb-grupo">
-  <legend>Circunstancias</legend>
-  {{#each automaticos}}
-  <label class="hb-casilla"><input type="checkbox" name="auto{{@index}}" checked> {{label}} <span class="hb-mod">{{hbSigno value}}</span></label>
-  {{/each}}
-</fieldset>
-{{/if}}
-<div class="hb-fila-campos">
-  <label class="hb-campo">
-    <span>Dificultad</span>
-    <select name="dificultad">
-      {{#each dificultades}}<option value="{{@key}}" {{#if (hbIgual @key "normal")}}selected{{/if}}>{{label}} ({{hbSigno mod}})</option>{{/each}}
-    </select>
-  </label>
-  <label class="hb-campo hb-campo-corto">
-    <span>Modificador</span>
-    <input type="number" name="mod" value="0" step="5">
-  </label>
-  <label class="hb-campo">
-    <span>Visibilidad</span>
-    <select name="rollMode">{{selectOptions rollModes selected=rollMode localize=true}}</select>
-  </label>
+{{#if virtudesVicios}}
+<div class="hb-fila-campos hb-virtud">
+  <label class="hb-casilla"><input type="checkbox" name="virtudFavor"> Virtud o vicio a favor (+20%)</label>
+  <label class="hb-casilla"><input type="checkbox" name="virtudContra"> Virtud o vicio en contra (−20%)</label>
 </div>
+{{/if}}

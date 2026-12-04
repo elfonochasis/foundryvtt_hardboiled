@@ -28,11 +28,36 @@ export class HBActor extends Actor {
     this.updateSource(cambios);
   }
 
+  async _preUpdate(changed, options, user) {
+    if ((await super._preUpdate(changed, options, user)) === false) return false;
+    if (this.type === "investigador" && foundry.utils.hasProperty(changed, "system.px.total")) {
+      options.hbNivelAnterior = this.system.nivel;
+    }
+  }
+
   _onUpdate(changed, options, userId) {
     super._onUpdate(changed, options, userId);
     if (userId !== game.user.id) return;
+    if (options.hbNivelAnterior !== undefined && this.system.nivel > options.hbNivelAnterior) {
+      this._anunciarAscenso(options.hbNivelAnterior, this.system.nivel);
+    }
     const pv = foundry.utils.hasProperty(changed, "system.pv") || foundry.utils.hasProperty(changed, "system.atributos.vigor");
     if (pv) this._sincronizarEstados();
+  }
+
+  /** Tarjeta con los beneficios de los niveles ganados. */
+  _anunciarAscenso(de, a) {
+    if (game.settings.get(SYSTEM_ID, "experiencia") === "sinNiveles") return;
+    const filas = HB.niveles.filter(n => n.nivel > de && n.nivel <= a)
+      .map(n => [`Nivel ${n.nivel}`, n.atributos ? `+${n.atributos}` : "—", n.habilidades ? `+${n.habilidades}` : "—", n.dotes ? `+${n.dotes}` : "—"]);
+    return crearTarjeta({
+      tarjeta: "nota",
+      estilo: "ficha",
+      titulo: `Ascenso: nivel ${a}`,
+      actor: { uuid: this.uuid, nombre: this.name, img: this.img },
+      tabla: { cabecera: ["", "Atributos", "Habilidades", "Dotes"], filas },
+      cuerpo: "<p>Reparte los puntos sin superar el 100%. Las Dotes nuevas deben ser de la profesión. Si sube Vigor o Destreza, revisa PV, Pegada y Movimiento: la hoja te ofrecerá tirar los dados de PV pendientes.</p>"
+    }, { actor: this });
   }
 
   /** Activa o desactiva los estados de herida según los PV. */
@@ -56,6 +81,10 @@ export class HBActor extends Actor {
 
   /** Valor base y etiqueta de un Atributo o Habilidad. */
   valorRasgo(tipo, clave) {
+    if (tipo === "moral") {
+      const inmoral = clave === "inmoralidad";
+      return { tipo, clave, etiqueta: inmoral ? "Inmoralidad" : "Moralidad", base: inmoral ? this.system.inmoralidad : this.system.moralidad, sinHabilidad: false };
+    }
     if (tipo === "atributo") {
       const def = HB.atributos[clave];
       if (!def) return null;
@@ -70,6 +99,7 @@ export class HBActor extends Actor {
   /** Modificadores que se aplican automáticamente por el estado del personaje. */
   modificadoresAutomaticos(tipo, clave) {
     const mods = [];
+    if (tipo === "moral") return mods;
     const h = this.system.heridas;
     const fisico = (tipo === "atributo" && ["vigor", "destreza"].includes(clave))
       || (tipo === "habilidad" && HB.habilidades[clave]?.fisica);
@@ -87,6 +117,17 @@ export class HBActor extends Actor {
 
   tirarAtributo(clave, opciones = {}) {
     return control(this, { tipo: "atributo", clave, ...opciones });
+  }
+
+  /** Tirada de Moralidad (actúa de forma moral) o de Inmoralidad (la tentación pesa más). */
+  tirarMoral(clave = "moralidad", opciones = {}) {
+    return control(this, {
+      tipo: "moral", clave,
+      contexto: clave === "inmoralidad" ? "¿Cede a la tentación?" : "¿Actúa de forma moral?",
+      notasExito: [clave === "inmoralidad" ? "La tentación vence: actúa de forma inmoral." : "Actúa de forma moral."],
+      notasFallo: [clave === "inmoralidad" ? "Resiste la tentación." : "Actúa de forma inmoral."],
+      ...opciones
+    });
   }
 
   tirarHabilidad(clave, opciones = {}) {
@@ -329,6 +370,10 @@ export class HBActor extends Actor {
       filas.push([HB.habilidades[k].label, principal ? "P" : "S", r.tirada, conSigno(r.mod), `${r.valor}%`]);
     }
     await this.update(cambios);
+    if (!pnj) {
+      const base = Object.fromEntries(Object.entries(this.system.habilidades).map(([k, h]) => [k, h.value]));
+      await this.setFlag(SYSTEM_ID, "creacion", { modo: "aleatoria", base });
+    }
     filas.sort((a, b) => a[1].localeCompare(b[1]) || a[0].localeCompare(b[0]));
     const s = this.system;
     return crearTarjeta({
@@ -339,6 +384,66 @@ export class HBActor extends Actor {
       tabla: { cabecera: ["Habilidad", "", "D100", "Mod.", "Total"], filas },
       cuerpo: pnj ? "" : `<p>Ahora reparte <strong>+${s.bonoPerspicacia}%</strong> (Perspicacia) entre cualquier Habilidad y <strong>+${s.bonoCarisma}%</strong> (Carisma) entre Liderazgo, Negociar, Persuasión y Presencia, sin superar el 100%.</p>`
     }, { actor: this, rolls });
+  }
+
+  /** Regla opcional: creación de personajes por puntos. */
+  async creacionPorPuntos() {
+    const cambios = {};
+    for (const k of Object.keys(HB.atributos)) cambios[`system.atributos.${k}.value`] = 25;
+    for (const [k, h] of Object.entries(this.system.habilidades)) {
+      cambios[`system.habilidades.${k}.value`] = h.tipo === "principal" ? 45 : h.tipo === "secundaria" ? 20 : 0;
+    }
+    await this.update(cambios);
+    await this.update({ "system.pv.value": this.system.pv.max });
+    await this.setFlag(SYSTEM_ID, "creacion", { modo: "puntos" });
+  }
+
+  /** Cierra la mesa de creación. */
+  cerrarCreacion() {
+    return this.unsetFlag(SYSTEM_ID, "creacion");
+  }
+
+  /** Estado de la mesa de creación para la hoja. */
+  get estadoCreacion() {
+    const c = this.getFlag(SYSTEM_ID, "creacion");
+    if (!c) return null;
+    const s = this.system;
+    const habs = Object.entries(s.habilidades);
+    if (c.modo === "puntos") {
+      const a = k => s.atributo(k);
+      const gastoAttr = ["vigor", "destreza", "perspicacia", "carisma"].reduce((t, k) => t + a(k) - 25, 0) + 2 * (a("suerte") - 25);
+      const gastoP = habs.filter(([, h]) => h.tipo === "principal").reduce((t, [, h]) => t + h.value - 45, 0);
+      const gastoS = habs.filter(([, h]) => h.tipo === "secundaria").reduce((t, [, h]) => t + h.value - 20, 0);
+      const avisos = [];
+      if (a("suerte") > 50) avisos.push("La Suerte no puede pasar de 50%.");
+      if (habs.some(([, h]) => h.tipo === "secundaria" && h.value > 80)) avisos.push("Las secundarias no pueden pasar de 80%.");
+      if (habs.some(([, h]) => h.tipo && h.value < (h.tipo === "principal" ? 46 : 21))) avisos.push("Cada Habilidad debe recibir al menos un punto.");
+      return {
+        modo: "puntos",
+        bolsas: [
+          { label: "Atributos", total: 150, resto: 150 - gastoAttr, nota: "Suerte cuesta el doble" },
+          { label: "Principales", total: 125, resto: 125 - gastoP, nota: "desde 45%" },
+          { label: "Secundarias", total: 250, resto: 250 - gastoS, nota: "desde 20%, máx. 80%" }
+        ],
+        avisos
+      };
+    }
+    const base = c.base ?? {};
+    let social = 0, total = 0;
+    for (const [k, h] of habs) {
+      const d = Math.max(0, h.value - (base[k] ?? 0));
+      total += d;
+      if (HB.habilidadesSociales.includes(k)) social += d;
+    }
+    const usadoCar = Math.min(social, s.bonoCarisma);
+    return {
+      modo: "aleatoria",
+      bolsas: [
+        { label: "Perspicacia", total: s.bonoPerspicacia, resto: s.bonoPerspicacia - (total - usadoCar), nota: "cualquier Habilidad" },
+        { label: "Carisma", total: s.bonoCarisma, resto: s.bonoCarisma - usadoCar, nota: "solo sociales" }
+      ],
+      avisos: habs.some(([, h]) => h.value > 100) ? ["Ninguna Habilidad puede pasar de 100%."] : []
+    };
   }
 
   /** Ahorros y posesiones iniciales según la profesión. */

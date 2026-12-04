@@ -10,51 +10,6 @@
     {{/each}}
   </div>
 
-  <div class="hb-derivados">
-    <div class="hb-pv {{#if system.heridas.grave}}grave{{/if}} {{#if system.heridas.moribundo}}moribundo{{/if}}">
-      <span class="hb-rotulo-mini">Puntos de Vida</span>
-      <div class="hb-pv-cifras">
-        <input class="hb-num-grande" type="number" name="system.pv.value" value="{{system.pv.value}}">
-        <span class="hb-pv-barra-sep">/</span>
-        <span class="hb-num-grande hb-pv-max" title="{{system.pv.formula}} · dados tirados: {{system.pv.tirada}}{{#if system.pv.ajuste}} · ajuste {{hbSigno system.pv.ajuste}}{{/if}}">{{system.pv.max}}</span>
-      </div>
-      <div class="hb-pv-barra"><span style="width:{{system.pv.pct}}%"></span><i style="left:50%"></i></div>
-      <div class="hb-pv-pie">
-        <span>Grave a {{system.pv.mitad}}</span>
-        {{#if system.pv.pendientes}}<a class="hb-enlace" data-action="dadosPV">tirar {{system.pv.pendientes}}d10 pendientes</a>{{/if}}
-        <label class="hb-ajuste">ajuste <input type="number" name="system.pv.ajuste" value="{{system.pv.ajuste}}"></label>
-      </div>
-    </div>
-
-    <div class="hb-derivado">
-      <span class="hb-rotulo-mini">Pegada</span>
-      <span class="hb-num-grande">+{{#if ajustes.ultra}}{{system.pegadaUltra}}{{else}}{{system.pegada}}{{/if}}</span>
-      <a class="hb-enlace hb-derivado-pie" data-action="punos">dar un puñetazo</a>
-    </div>
-
-    <div class="hb-derivado" title="Esprint {{system.esprint}} m · Carrera {{system.carrera}} m/min · Salto {{system.salto}} m · Escalar {{system.escalar}} m · Lanzar {{system.lanzamiento.parabola}} m">
-      <span class="hb-rotulo-mini">Movimiento</span>
-      <span class="hb-num-grande">{{system.movimiento}}<small>m</small></span>
-      <span class="hb-derivado-pie">{{#if system.carga.pesada}}carga pesada{{else if system.heridas.grave}}reducido por heridas{{else}}esprint {{system.esprint}} m{{/if}}</span>
-    </div>
-
-    {{#if ajustes.limitarDotes}}
-    <div class="hb-derivado">
-      <span class="hb-rotulo-mini">Concentración</span>
-      <span class="hb-num-grande"><input type="number" name="system.concentracion.value" value="{{system.concentracion.value}}" min="0">/{{system.concentracion.max}}</span>
-      <a class="hb-enlace hb-derivado-pie" data-action="recuperarConcentracion">nueva partida</a>
-    </div>
-    {{/if}}
-
-    {{#if ajustes.moralidad}}
-    <div class="hb-derivado hb-moral">
-      <span class="hb-rotulo-mini">Moral · Inmoral</span>
-      <span class="hb-num-grande"><input type="number" name="system.moralidad" value="{{system.moralidad}}" min="0" max="100"><small>/{{system.inmoralidad}}</small></span>
-      <span class="hb-moral-barra"><span style="width:{{system.moralidad}}%"></span></span>
-    </div>
-    {{/if}}
-  </div>
-
   <div class="hb-bloque">
     <h3 class="hb-rotulo">
       Habilidades
@@ -66,14 +21,31 @@
   </div>
 
   <footer class="hb-pie-ficha">
+    {{#if creacion}}
+    <div class="hb-mesa">
+      <span class="hb-rotulo-mini">{{#if (hbIgual creacion.modo "puntos")}}Creación por puntos{{else}}Bonificaciones por repartir{{/if}}</span>
+      <div class="hb-bolsas">
+        {{#each creacion.bolsas}}
+        <div class="hb-bolsa {{#if (hbMayor 0 resto)}}excedida{{else if (hbIgual resto 0)}}cuadrada{{/if}}">
+          <span class="hb-bolsa-num">{{resto}}</span>
+          <span class="hb-bolsa-txt"><strong>{{label}}</strong> de {{total}} · {{nota}}</span>
+        </div>
+        {{/each}}
+      </div>
+      {{#each creacion.avisos}}<p class="hb-aviso-mesa">{{this}}</p>{{/each}}
+    </div>
+    {{else}}
     <p class="hb-bonos">
       Perspicacia: <strong>+{{system.bonoPerspicacia}}%</strong> a repartir entre Habilidades ·
       Carisma: <strong>+{{system.bonoCarisma}}%</strong> entre Liderazgo, Negociar, Persuasión y Presencia
     </p>
+    {{/if}}
     {{#if editable}}
     <div class="hb-botonera">
-      <button type="button" class="hb-boton" data-action="generarAtributos"><i class="fa-solid fa-dice-d10"></i> Generar Atributos</button>
-      <button type="button" class="hb-boton" data-action="generarHabilidades"><i class="fa-solid fa-dice"></i> Generar Habilidades</button>
+      <button type="button" class="hb-boton secundario" data-action="porPuntos" data-tooltip="Regla opcional: reparto de puntos">Por puntos</button>
+      <button type="button" class="hb-boton" data-action="generarAtributos"><i class="fa-solid fa-dice-d10"></i> Atributos</button>
+      <button type="button" class="hb-boton" data-action="generarHabilidades"><i class="fa-solid fa-dice"></i> Habilidades</button>
+      {{#if creacion}}<button type="button" class="hb-boton rojo" data-action="cerrarCreacion" data-tooltip="Oculta los contadores de creación">Cerrar creación</button>{{/if}}
     </div>
     {{/if}}
   </footer>

@@ -74,6 +74,7 @@ export async function ataqueCuerpo(actor, arma = null) {
   const dif = HB.dificultades[r.dificultad];
   if (dif?.mod) mods.push({ label: dif.label, value: dif.mod });
   if (Number(r.mod)) mods.push({ label: "Modificador", value: Number(r.mod) });
+  mods.push(...(r.modsVirtud ?? []));
 
   let base = rasgo.base;
   const notas = [];
@@ -211,6 +212,7 @@ export async function ataqueDistancia(actor, arma) {
   const dif = HB.dificultades[r.dificultad];
   add(dif?.mod, dif?.label, dif?.mod);
   add(Number(r.mod), "Modificador", Number(r.mod));
+  mods.push(...(r.modsVirtud ?? []));
 
   // Munición
   let gasto = 0;
@@ -493,6 +495,7 @@ export async function detonar(actor, item) {
       ${s.arrojadizo && actor ? `<dt>Alcance de lanzamiento</dt><dd>${actor.system.lanzamiento.parabola} m</dd>` : ""}
     </dl>${s.notas ? `<p>${s.notas}</p>` : ""}`,
     botones: [
+      ...(s.arrojadizo && actor ? [{ accion: "hb-control", label: `Lanzar (Destreza, ${actor.system.lanzamiento.parabola} m)`, datos: { tipo: "atributo", clave: "destreza", contexto: `Lanzar ${item.name}: si falla, cae desviado a criterio del DJ` } }] : []),
       { accion: "hb-explosion-suerte", label: "Suerte (radio principal)", datos: { mod: s.suerteMod } },
       ...(s.danioPrincipal ? [{ accion: "hb-explosion-danio", label: `Daño ${s.danioPrincipal}`, datos: { formula: s.danioPrincipal } }] : []),
       ...(s.danioSecundario ? [{ accion: "hb-explosion-danio", label: `Daño secundario ${s.danioSecundario}`, datos: { formula: s.danioSecundario } }] : [])

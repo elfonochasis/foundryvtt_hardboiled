@@ -1,8 +1,8 @@
 <ol class="hb-habilidades">
   {{#each this}}
   <li class="hb-hab {{tipo}} {{#if penalizada}}penalizada{{/if}} {{#if social}}social{{/if}}">
-    <a class="hb-hab-marca" data-action="tipoHabilidad" data-clave="{{key}}" title="Principal / Secundaria">{{#if marca}}{{marca}}{{else}}·{{/if}}</a>
-    <a class="hb-hab-nombre" data-action="tirarHabilidad" data-clave="{{key}}" title="Tirar {{label}} (Mayús: sin diálogo)">{{label}}</a>
+    <a class="hb-hab-marca" data-action="tipoHabilidad" data-clave="{{key}}" data-tooltip="Principal / Secundaria / ninguna">{{#if marca}}{{marca}}{{else}}·{{/if}}</a>
+    <a class="hb-hab-nombre" data-action="tirarHabilidad" data-clave="{{key}}" data-tooltip="{{#if dotes}}Dotes: {{dotes}}<br>{{/if}}Clic: tirar · Mayús+clic: sin diálogo">{{label}}{{#if dotes}}<sup class="hb-hab-dotes">{{numDotes}}</sup>{{/if}}</a>
     <span class="hb-guiones" aria-hidden="true"></span>
     <input class="hb-hab-valor" type="number" name="{{ruta}}" value="{{value}}" min="0" max="100">
     <span class="hb-pct">%</span>

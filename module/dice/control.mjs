@@ -1,4 +1,4 @@
-import { HB, PATH, SYSTEM_ID } from "../config.mjs";
+import { HB, PATH, SYSTEM_ID, tableValue } from "../config.mjs";
 import {
   crearTarjeta, refrescarTarjeta, registrarAccionGM, ejecutarComoGM,
   actorDesdeUuid, objetivosActuales, mostrarDados
@@ -52,6 +52,12 @@ export function conSigno(n) {
   return n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : "±0";
 }
 
+/** Modos de tirada como {clave: etiqueta} (en v13 son objetos {label, icon}). */
+export function modosDeTirada() {
+  return Object.fromEntries(Object.entries(CONFIG.Dice.rollModes).map(([k, v]) =>
+    [k, game.i18n.localize(typeof v === "string" ? v : v.label)]));
+}
+
 /* -------------------------------------------- */
 /*  Diálogo                                      */
 /* -------------------------------------------- */
@@ -64,8 +70,9 @@ export async function dialogo(titulo, plantilla, contexto, { etiquetaBoton = "Ti
   const content = await renderTemplate(plantilla, {
     ...contexto,
     dificultades: HB.dificultades,
-    rollModes: CONFIG.Dice.rollModes,
-    rollMode: game.settings.get("core", "rollMode")
+    rollModes: modosDeTirada(),
+    rollMode: game.settings.get("core", "rollMode"),
+    virtudesVicios: game.settings.get(SYSTEM_ID, "virtudesVicios")
   });
   return DialogV2.wait({
     window: { title: titulo, icon: "fa-solid fa-dice-d10" },
@@ -83,7 +90,13 @@ export async function dialogo(titulo, plantilla, contexto, { etiquetaBoton = "Ti
       label: "Cancelar"
     }],
     rejectClose: false
-  }).then(r => (r && typeof r === "object") ? r : null);
+  }).then(r => {
+    if (!r || typeof r !== "object") return null;
+    r.modsVirtud = [];
+    if (r.virtudFavor) r.modsVirtud.push({ label: "Virtud o vicio a favor", value: 20 });
+    if (r.virtudContra) r.modsVirtud.push({ label: "Virtud o vicio en contra", value: -20 });
+    return r;
+  });
 }
 
 /** Lee del formulario los modificadores automáticos marcados. */
@@ -96,6 +109,7 @@ function modsDesdeFormulario(datos, automaticos) {
   if (dif && dif.mod) mods.push({ label: dif.label, value: dif.mod });
   const libre = Number(datos.mod) || 0;
   if (libre) mods.push({ label: "Modificador", value: libre });
+  mods.push(...(datos.modsVirtud ?? []));
   return mods;
 }
 
@@ -169,7 +183,7 @@ export async function control(actor, opciones = {}) {
     clase: tipo,
     actor: { uuid: actor.uuid, nombre: actor.name, img: actor.img },
     titulo: rasgo.etiqueta,
-    subtitulo: tipo === "atributo" ? "Control de Atributo" : "Control de Habilidad",
+    subtitulo: tipo === "atributo" ? "Control de Atributo" : tipo === "moral" ? "Moralidad e Inmoralidad" : "Control de Habilidad",
     contexto: opciones.contexto ?? null,
     rasgo: { tipo, clave },
     base,
@@ -182,6 +196,14 @@ export async function control(actor, opciones = {}) {
     opuesto: null
   };
 
+  if (opciones.sorpresa && !res.exito) {
+    const prolongada = game.settings.get(SYSTEM_ID, "sorpresaProlongada");
+    const turnos = prolongada ? tableValue(HB.tablas.sorpresa, roll.total - actor.system.atributo("perspicacia")) : 1;
+    datos.notas.push(`Sorprendido durante ${turnos} turno${turnos > 1 ? "s" : ""}: no puede actuar, aunque sí parar o esquivar${prolongada ? " (salvo en el primer turno, si el DJ lo decide)" : ""}.`);
+    await aplicarConsecuencia(actor, "sorprendido");
+  } else if (opciones.sorpresa) {
+    datos.notas.push("No le pillan desprevenido: actúa con normalidad en el primer turno.");
+  }
   if (res.exito && opciones.notasExito) datos.notas.push(...opciones.notasExito);
   if (!res.exito && opciones.notasFallo) datos.notas.push(...opciones.notasFallo);
   if (datos.alFallar && !res.exito) await aplicarConsecuencia(actor, datos.alFallar);
@@ -292,6 +314,7 @@ export async function defender(message, indice, idDefensa) {
   const dif = HB.dificultades[r.dificultad];
   if (dif?.mod) mods.push({ label: dif.label, value: dif.mod });
   if (Number(r.mod)) mods.push({ label: "Modificador", value: Number(r.mod) });
+  mods.push(...(r.modsVirtud ?? []));
 
   const objetivo = base + sumaMods(mods);
   const roll = await new Roll("1d100").evaluate();
@@ -406,5 +429,57 @@ export async function invertirConflicto(message, indice) {
       nombre: iniciador.name,
       img: iniciador.img
     }]
+  });
+}
+
+/* -------------------------------------------- */
+/*  Controles de grupo                           */
+/* -------------------------------------------- */
+
+/**
+ * Control de grupo: cada participante que tiene éxito da +10% al conductor
+ * del esfuerzo y cada fallo resta −10%. Usa los tokens seleccionados; el primero conduce.
+ */
+export async function controlGrupo() {
+  const tokens = (canvas.tokens?.controlled ?? []).filter(t => t.actor);
+  if (tokens.length < 2) return ui.notifications.warn("Selecciona al menos dos tokens: el conductor del esfuerzo y quienes le ayudan.");
+  const rasgos = [
+    ...Object.entries(HB.atributos).map(([k, a]) => ({ id: `atributo.${k}`, label: a.label })),
+    ...Object.entries(HB.habilidades).map(([k, h]) => ({ id: `habilidad.${k}`, label: h.label }))
+  ];
+  const r = await DialogV2.wait({
+    window: { title: "Control de grupo", icon: "fa-solid fa-people-group" },
+    classes: ["hardboiled", "hb-dialogo"],
+    position: { width: 400 },
+    content: `<div class="hb-dialogo-cuerpo">
+      <label class="hb-campo"><span>Conductor del esfuerzo</span><select name="lider">${tokens.map(t => `<option value="${t.id}">${t.name}</option>`).join("")}</select></label>
+      <label class="hb-campo"><span>Rasgo</span><select name="rasgo">${rasgos.map(x => `<option value="${x.id}">${x.label}</option>`).join("")}</select></label>
+      <p class="hb-dialogo-nota">Los demás tiran primero: +10% por cada éxito y −10% por cada fallo para el conductor.</p>
+    </div>`,
+    buttons: [{ action: "ok", label: "Tirar", default: true, callback: (e, b) => new FormDataExtended(b.form).object }, { action: "cancelar", label: "Cancelar" }],
+    rejectClose: false
+  });
+  if (!r?.rasgo) return null;
+  const [tipo, clave] = r.rasgo.split(".");
+  const lider = tokens.find(t => t.id === r.lider) ?? tokens[0];
+  const notas = [];
+  let mod = 0;
+  for (const t of tokens.filter(x => x !== lider)) {
+    const rasgo = t.actor.valorRasgo(tipo, clave);
+    let base = rasgo.base;
+    if (rasgo.sinHabilidad) base = Math.floor(t.actor.system.atributo(HB.habilidades[clave].atributo) / 10);
+    const objetivo = base + sumaMods(t.actor.modificadoresAutomaticos(tipo, clave));
+    const roll = await new Roll("1d100").evaluate();
+    await mostrarDados(roll);
+    const ok = roll.total <= objetivo;
+    mod += ok ? 10 : -10;
+    notas.push(`${t.name}: ${roll.total} contra ${objetivo} → ${ok ? "ayuda (+10%)" : "estorba (−10%)"}`);
+  }
+  return control(lider.actor, {
+    tipo, clave,
+    contexto: `Control de grupo (${tokens.length} participantes)`,
+    mods: mod ? [{ label: "Ayuda del grupo", value: mod }] : [],
+    notasExito: notas,
+    notasFallo: notas
   });
 }

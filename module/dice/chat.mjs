@@ -30,8 +30,8 @@ export async function crearTarjeta(datos, { actor = null, rolls = [], rollMode =
     flags: { [SYSTEM_ID]: datos }
   };
   if (rolls.length && sonido) msg.sound = CONFIG.sounds.dice;
-  if (whisper) msg.whisper = whisper;
-  ChatMessage.applyRollMode(msg, rollMode ?? game.settings.get("core", "rollMode"));
+  if (whisper?.length) msg.whisper = whisper.map(u => u.id ?? u);
+  else ChatMessage.applyRollMode(msg, rollMode ?? game.settings.get("core", "rollMode"));
   return ChatMessage.create(msg);
 }
 
