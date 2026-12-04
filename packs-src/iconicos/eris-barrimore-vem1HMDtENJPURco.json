@@ -2,7 +2,7 @@
  "_id": "vem1HMDtENJPURco",
  "name": "Eris Barrimore",
  "type": "investigador",
- "img": "systems/hardboiled/icons/retrato-investigador.svg",
+ "img": "systems/hardboiled/icons/actor-detective.svg",
  "system": {
   "atributos": {
    "vigor": {
@@ -344,7 +344,7 @@
   "actorLink": true,
   "disposition": 1,
   "texture": {
-   "src": "systems/hardboiled/icons/retrato-investigador.svg"
+   "src": "systems/hardboiled/icons/actor-detective.svg"
   },
   "bar1": {
    "attribute": "pv"

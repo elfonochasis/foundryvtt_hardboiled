@@ -2,7 +2,7 @@
  "_id": "sIbi7sYK2o2G23bQ",
  "name": "Jules Popeau",
  "type": "investigador",
- "img": "systems/hardboiled/icons/retrato-investigador.svg",
+ "img": "systems/hardboiled/icons/actor-detective.svg",
  "system": {
   "atributos": {
    "vigor": {
@@ -459,7 +459,7 @@
   "actorLink": true,
   "disposition": 1,
   "texture": {
-   "src": "systems/hardboiled/icons/retrato-investigador.svg"
+   "src": "systems/hardboiled/icons/actor-detective.svg"
   },
   "bar1": {
    "attribute": "pv"

@@ -2,7 +2,7 @@
  "_id": "01LR7hQRaVlTc0ei",
  "name": "Matón Fuerte",
  "type": "pnj",
- "img": "systems/hardboiled/icons/retrato-pnj.svg",
+ "img": "systems/hardboiled/icons/actor-sospechoso.svg",
  "system": {
   "atributos": {
    "vigor": {
@@ -153,7 +153,7 @@
   "actorLink": false,
   "disposition": -1,
   "texture": {
-   "src": "systems/hardboiled/icons/retrato-pnj.svg"
+   "src": "systems/hardboiled/icons/actor-sospechoso.svg"
   },
   "bar1": {
    "attribute": "pv"

@@ -2,7 +2,7 @@
  "_id": "eKB3d96yo7gifJAt",
  "name": "Frank Leland",
  "type": "investigador",
- "img": "systems/hardboiled/icons/retrato-investigador.svg",
+ "img": "systems/hardboiled/icons/actor-detective.svg",
  "system": {
   "atributos": {
    "vigor": {
@@ -508,7 +508,7 @@
   "actorLink": true,
   "disposition": 1,
   "texture": {
-   "src": "systems/hardboiled/icons/retrato-investigador.svg"
+   "src": "systems/hardboiled/icons/actor-detective.svg"
   },
   "bar1": {
    "attribute": "pv"

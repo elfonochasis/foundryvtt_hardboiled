@@ -5,7 +5,7 @@
   "description": "Sistema Hardboiled para Foundry VTT",
   "scripts": {
     "packs": "node tools/compilar-packs.mjs",
-    "iconos": "node tools/iconos.mjs",
+    "iconos": "node tools/iconos.mjs && node tools/retratos.mjs",
     "check": "for f in hardboiled.mjs $(find module -name '*.mjs'); do node --check \"$f\" || exit 1; done"
   },
   "devDependencies": {

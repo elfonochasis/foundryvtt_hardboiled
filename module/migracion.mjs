@@ -1,10 +1,10 @@
 import { PATH, SYSTEM_ID } from "./config.mjs";
-import { RETRATOS_ANTIGUOS } from "./documents/actor.mjs";
+import { RETRATOS_ANTIGUOS, RETRATO_ACTUAL } from "./documents/actor.mjs";
 
 /** Sustituye una ruta de retrato antiguo por la nueva. */
 function rutaNueva(ruta) {
   const m = ruta?.match(RETRATOS_ANTIGUOS);
-  return m ? `${PATH}/icons/retrato-${m[1]}.svg` : null;
+  return m ? `${PATH}/icons/${RETRATO_ACTUAL[m[1]]}.svg` : null;
 }
 
 /**

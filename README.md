@@ -69,7 +69,7 @@ Dinero con ahorros y posesiones tirados según la profesión, carga con aviso de
 
 La ficha de PNJ es compacta: muestra solo las Habilidades que tiene (el lápiz muestra todas) y genera Atributos y Habilidades con la tabla de personajes secundarios. Los antagonistas llevan el sello de «Peligroso».
 
-Retratos por defecto para investigadores y PNJ:
+Retratos por defecto para investigadores y PNJ, compuestos con iconos de game-icons.net (`spy` con lupa y `mustache` con revólver):
 
 ![Retratos por defecto](docs/capturas/retratos.jpg)
 
@@ -124,7 +124,7 @@ Se activan en **Configuración → Configurar ajustes → Hardboiled**: regla de
 
 - Cada commit en `main` ejecuta el workflow **Release**: comprueba la sintaxis, compila los compendios (`packs-src/` → LevelDB), empaqueta `hardboiled.zip` y publica la release `vX.Y.N` (N es el número de ejecución; `X.Y` sale de `version` en `system.json`).
 - Los compendios se editan como JSON en `packs-src/`. Para probar en local: `npm install && npm run packs` y enlaza esta carpeta como `Data/systems/hardboiled`.
-- `npm run iconos` regenera los iconos desde game-icons.net; `tools/retratos.py` genera los retratos por defecto.
+- `npm run iconos` regenera los iconos y los retratos por defecto desde game-icons.net (`tools/iconos.mjs` y `tools/retratos.mjs`).
 - Al cargar un mundo, el DJ migra automáticamente los retratos por defecto de versiones anteriores.
 
 ## Licencias
