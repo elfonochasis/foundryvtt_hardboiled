@@ -1,41 +1,132 @@
-# Hardboiled · Foundry VTT (v13)
+# Hardboiled · Foundry VTT
 
-Sistema completo para **Hardboiled**, el juego de rol de investigación noir. Interfaz en español.
+Sistema para **Foundry VTT v13** de *Hardboiled*, el juego de rol de investigación noir de Mysterious Milk Productions (The Maltese Falcon System). Interfaz en español.
+
+![Hoja del investigador y tarjetas de chat](docs/capturas/portada.jpg)
 
 ## Instalación
+
 En Foundry VTT: **Configuración → Sistemas de juego → Instalar sistema** y pega la URL de manifiesto:
 
 ```
 https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json
 ```
 
-Foundry avisará de las actualizaciones cuando se publique una release nueva.
+Cada commit en `main` publica una release nueva, y Foundry avisa de la actualización.
 
-## Desarrollo y releases
-- Cada commit en `main` lanza el workflow `Release`: comprueba la sintaxis, compila los compendios (`packs-src/` → LevelDB), empaqueta `hardboiled.zip` y publica la release `vX.Y.N` (N = número de ejecución). La parte `X.Y` se toma de `version` en `system.json`.
-- Los compendios se editan como JSON en `packs-src/`. Para probarlos en local: `npm install && npm run packs`, y enlaza esta carpeta como `Data/systems/hardboiled`.
-- `npm run iconos` regenera los iconos desde game-icons.net.
+---
 
-## Qué incluye
-- **Expediente del investigador**: foto de reseña (en blanco y negro; color al pasar el ratón), atributos en fichas de cartulina, PV con umbral de herida grave, Pegada, Movimiento, Habilidades principales/secundarias (clic en la marca P/S), Dotes, Arsenal, Pertenencias e Historial.
-- **Ficha de PNJ** compacta (secundario o antagonista) con generación por la tabla de personajes secundarios.
-- **Creación**: arrastra una profesión a la hoja → marca Habilidades y lista sus Dotes; botones para generar Atributos (adulto, juvenil o infantil), PV y Habilidades, y para tirar ahorros y posesiones. Avisa si no se cumple el requisito.
-- **Tiradas D100**: Nivel de Éxito, críticos, uso sin Habilidad (decenas del Atributo), penalizaciones automáticas por heridas o fatiga. Mayús+clic omite el diálogo.
-- **Controles opuestos desde el chat**: el objetivo responde desde la tarjeta (sin permisos, lo resuelve el DJ vía socket). Conflictos sociales con resistencia por Carisma o por Lengua de Plata, Líder Innato, Negociador Innato o Tozudo, e inversión del conflicto.
-- **Combate**: maniobras cuerpo a cuerpo (golpear, dejar inconsciente, desarmar, arrebatar, apresar…), esquivar o parar con escudos; tiroteos con bandas de distancia medidas en el mapa, apuntar, coberturas, ráfagas con gasto de munición, encasquillamientos, escopetas que pierden dados con la distancia, bala perdida, daño con críticos y aplicación con un clic.
-- **Parte médico** automático: gravemente herido, moribundo, colapso, KO y las tiradas de Suerte correspondientes. Primeros Auxilios y Medicina curan desde el chat.
-- **Iniciativa** por Destreza, aleatoria o con cartas de póquer (comodín incluido).
-- **Herramientas del DJ** (botones en los controles de token): tablero de carreras y persecuciones y registro de atención policial.
-- **Reglas opcionales** en Configuración: Concentración, Moralidad, Virtudes y Vicios, armaduras (RD), letalidad, iniciativa, experiencia sin niveles, etc.
-- **Compendios**: 27 profesiones, 57 Dotes, 174 armas, equipo y coste de la vida, explosivos y venenos, PNJ, personajes icónicos y pregenerados, pantalla del Director y macros.
+## El expediente del investigador
 
-### Comodidades
-- PV, Pegada, Movimiento, Concentración y Moralidad siempre visibles en la cabecera, desde cualquier pestaña.
-- Daño o curación rápida: escribe `7` (resta 7 PV con su parte médico) o `+7` (cura) en la casilla de PV y pulsa Intro.
-- «Un día de reposo» aplica la curación natural (+1 PV; Mayús: +2 bajo cuidados). «Esprintar» marca la fatiga (−20%).
-- Cada Habilidad indica cuántas Dotes tuyas la usan y cuáles, en el tooltip.
-- Aviso automático en el chat al subir de nivel con los puntos a repartir.
-- Mesa de creación: contadores de puntos para la creación por puntos, y de las bonificaciones de Perspicacia y Carisma pendientes tras generar las Habilidades.
-- Controles de grupo (+10%/−10% por ayudante), tiradas de sorpresa con turnos sorprendido, tiradas de Moralidad e Inmoralidad y ±20% por Virtudes y Vicios.
-- Arrastra cualquier objeto de la hoja a la barra de macros para usarlo con un clic.
-Licencias y créditos en `LICENSE.txt`.
+La hoja imita un expediente policial de los años 30: foto de reseña en blanco y negro (recupera el color al pasar el ratón), cartel con el nombre, atributos en fichas de cartulina y pestañas de carpeta.
+
+![Pestaña Ficha](docs/capturas/hoja-ficha.jpg)
+
+- **Filiación siempre visible**: Puntos de Vida, Pegada, Movimiento, Concentración y Moralidad están en la cabecera y se ven desde cualquier pestaña.
+- **Clic en un Atributo o Habilidad** para tirar; **Mayús+clic** tira sin diálogo.
+- **P / S**: clic en la marca para alternar Habilidad principal, secundaria o ninguna. El número rojo indica cuántas de tus Dotes usan esa Habilidad (el tooltip dice cuáles).
+- **Daño o curación rápida**: escribe `7` (resta 7 PV y genera el parte médico) o `+7` (cura) en la casilla de PV y pulsa Intro.
+- **Un día de reposo** aplica la curación natural (+1 PV; Mayús: +2 bajo cuidados). **Esprintar** marca la fatiga (−20%).
+- Las penalizaciones por estar gravemente herido se aplican solas en Vigor, Destreza y Habilidades físicas.
+
+### Creación de personajes
+
+Arrastra una profesión desde el compendio: marca sus Habilidades principales y secundarias, lista sus Dotes disponibles y avisa si no cumples el requisito. Después:
+
+- **Atributos**: tira Vigor, Destreza, Perspicacia, Carisma y Suerte con las tablas del manual (adulto, juvenil o infantil) y los Puntos de Vida.
+- **Habilidades**: tira principales y secundarias y abre la mesa de reparto de las bonificaciones de Perspicacia y Carisma.
+- **Por puntos** (regla opcional): pone las bases y lleva la cuenta de las tres bolsas, con avisos si te pasas.
+
+![Mesa de creación por puntos](docs/capturas/creacion-puntos.jpg)
+
+### Dotes Investigativas
+
+![Pestaña Dotes](docs/capturas/hoja-dotes.jpg)
+
+Las Dotes de la profesión aparecen como etiquetas: clic para añadirlas. **Pista** obtiene la pista automáticamente, como dicta el manual, y gasta Concentración si esa regla opcional está activa. Medicina, Hipnosis e Idiomas tienen acciones propias.
+
+### Arsenal
+
+![Pestaña Arsenal](docs/capturas/hoja-arsenal.jpg)
+
+Munición dibujada bala a bala, cadencia de fuego, armas encasquilladas, culatazos con armas de mano, explosivos que se lanzan y detonan, venenos que se resisten con Vigor y armaduras (regla opcional).
+
+### Pertenencias e historial
+
+| Pertenencias | Historial |
+|---|---|
+| ![Pestaña Pertenencias](docs/capturas/hoja-pertenencias.jpg) | ![Pestaña Historial](docs/capturas/hoja-historial.jpg) |
+
+Dinero con ahorros y posesiones tirados según la profesión, carga con aviso de carga pesada, vehículos para las persecuciones, señas particulares, antecedentes, libreta de notas y Virtudes y Vicios.
+
+---
+
+## Personajes no jugadores y objetos
+
+| Ficha de antecedentes (PNJ) | Fichas de prueba (objetos) |
+|---|---|
+| ![Hoja de PNJ](docs/capturas/hoja-pnj.jpg) | ![Hojas de objeto](docs/capturas/objetos.jpg) |
+
+La ficha de PNJ es compacta: muestra solo las Habilidades que tiene (el lápiz muestra todas) y genera Atributos y Habilidades con la tabla de personajes secundarios. Los antagonistas llevan el sello de «Peligroso».
+
+Retratos por defecto para investigadores y PNJ:
+
+![Retratos por defecto](docs/capturas/retratos.jpg)
+
+---
+
+## Tiradas, combate y heridas en el chat
+
+| Combate | Investigación |
+|---|---|
+| ![Tarjetas de combate](docs/capturas/chat-combate.jpg) | ![Tarjetas de investigación](docs/capturas/chat-investigacion.jpg) |
+
+- **Informes de tirada** con los dos dados de diez (decenas y unidades), el objetivo y un sello: Éxito, Fracaso, Crítico o Encasquillada. El desglose de modificadores se despliega.
+- **Controles opuestos desde el chat**: el objetivo pulsa Esquivar, Parar, Resistir u Oponerse en la tarjeta. Si el jugador no tiene permisos, lo resuelve el DJ automáticamente.
+- **Cuerpo a cuerpo** con maniobras (golpear, dejar inconsciente, desarmar, arrebatar, apresar, liberarse) y críticos que solo se evitan con otro crítico.
+- **Conflictos sociales** contra Carisma, o contra la Habilidad que permitan Lengua de Plata, Líder Innato, Negociador Innato o Tozudo, con opción de invertir el conflicto.
+- **Parte de lesiones** con botón para aplicar el daño a cada objetivo (o ×1, ×½ y curar a los tokens seleccionados).
+- **Parte médico** automático: gravemente herido, moribundo, colapso y KO con sus tiradas de Suerte.
+- **Pistas** de las Dotes, **iniciativa con cartas de póquer** y **altas en el expediente** al generar personajes.
+
+### Diálogo de disparo
+
+![Diálogo de disparo](docs/capturas/dialogo-disparo.jpg)
+
+La distancia se mide en el mapa y se convierte en su banda de alcance. Incluye apuntar, mira telescópica, coberturas, disparar desde vehículos, ráfagas que gastan munición, dos armas, disparos localizados y objetivos adicionales. En todos los diálogos se puede elegir la dificultad, un modificador libre, la visibilidad de la tirada y, con la regla opcional, ±20% por Virtudes y Vicios.
+
+---
+
+## Herramientas del Director de Juego
+
+Están en los controles de token (barra izquierda) y en el compendio de macros.
+
+| Carreras y persecuciones | Atención policial |
+|---|---|
+| ![Persecuciones](docs/capturas/persecucion.jpg) | ![Atención policial](docs/capturas/atencion-policial.jpg) |
+
+- **Carreras y persecuciones**: añade los tokens seleccionados, elige el lugar y el clima, la maniobrabilidad y la velocidad de cada vehículo, y tira rondas. Cada participante avanza por su carril; el tablero indica quién llega a la meta, quién escapa y quién es alcanzado, y cuántas acciones extra gana cada uno.
+- **Atención policial** (regla opcional): delitos con un clic, tirada de la jefatura, paso del tiempo según la tabla de reducciones y registro de anotaciones.
+- **Control de grupo**: el primer token seleccionado conduce el esfuerzo y los demás suman +10% o −10%.
+- **Tirada de sorpresa** para los tokens seleccionados, con turnos sorprendido (regla opcional).
+
+## Reglas opcionales
+
+Se activan en **Configuración → Configurar ajustes → Hardboiled**: regla del crítico, iniciativa (Destreza, aleatoria o cartas), experiencia por niveles o sin niveles, Concentración, Moralidad, Virtudes y Vicios, inconsciencia al quedar gravemente herido, defensa con Suerte, más turnos sorprendido, armaduras, letalidad del cuerpo a cuerpo, daño reducido de las armas de fuego, armas automáticas menos letales, atención policial y ambientación noir del chat.
+
+## Compendios
+
+27 profesiones (incluidas Niño y Joven), 57 Dotes Investigativas, 178 armas (blancas, arrojadizas, revólveres, pistolas, rifles, subfusiles, ametralladoras, escopetas, modernas y futuristas), equipo y coste de la vida, explosivos y venenos, protecciones y vehículos, PNJ, personajes icónicos y pregenerados de *La Pantera de Jade*, la pantalla del Director con las tablas y macros para el DJ.
+
+---
+
+## Desarrollo
+
+- Cada commit en `main` ejecuta el workflow **Release**: comprueba la sintaxis, compila los compendios (`packs-src/` → LevelDB), empaqueta `hardboiled.zip` y publica la release `vX.Y.N` (N es el número de ejecución; `X.Y` sale de `version` en `system.json`).
+- Los compendios se editan como JSON en `packs-src/`. Para probar en local: `npm install && npm run packs` y enlaza esta carpeta como `Data/systems/hardboiled`.
+- `npm run iconos` regenera los iconos desde game-icons.net; `tools/retratos.py` genera los retratos por defecto.
+- Al cargar un mundo, el DJ migra automáticamente los retratos por defecto de versiones anteriores.
+
+## Licencias
+
+Texto del juego © Pedro Gil y Jaime Conill Querol, CC BY-SA 4.0. Iconos de game-icons.net, CC BY 3.0. Tipografías bajo SIL OFL 1.1. Detalles en [`LICENSE.txt`](LICENSE.txt).

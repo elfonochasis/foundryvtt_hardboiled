@@ -117,6 +117,10 @@ export function registrarAjustes() {
     onChange: () => game.hardboiled?.apps?.persecucion?.render()
   });
 
+  game.settings.register(SYSTEM_ID, "versionMigrada", {
+    scope: "world", config: false, type: String, default: ""
+  });
+
   game.settings.register(SYSTEM_ID, "temaNoir", {
     name: "Ambientación noir en el chat y las ventanas",
     hint: "Aplica el estilo de papel mecanografiado a todos los mensajes del chat y a las ventanas del sistema.",

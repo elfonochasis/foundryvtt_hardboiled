@@ -3,6 +3,9 @@ import { control, conSigno } from "../dice/control.mjs";
 import { ataqueCuerpo, ataqueDistancia, detonar, resistirVeneno } from "../dice/combate.mjs";
 import { crearTarjeta } from "../dice/chat.mjs";
 
+/** Retratos por defecto de versiones anteriores. */
+export const RETRATOS_ANTIGUOS = /systems\/hardboiled\/icons\/actor-(investigador|pnj)\.svg$/;
+
 export class HBActor extends Actor {
 
   /* -------------------------------------------- */
@@ -21,8 +24,8 @@ export class HBActor extends Actor {
       sight: { enabled: investigador }
     };
     const cambios = { prototypeToken: foundry.utils.mergeObject(proto, data.prototypeToken ?? {}) };
-    if (!data.img || data.img === CONST.DEFAULT_TOKEN || data.img.includes("mystery-man")) {
-      cambios.img = `${PATH}/icons/${investigador ? "actor-investigador" : "actor-pnj"}.svg`;
+    if (!data.img || data.img === CONST.DEFAULT_TOKEN || data.img.includes("mystery-man") || RETRATOS_ANTIGUOS.test(data.img)) {
+      cambios.img = `${PATH}/icons/${investigador ? "retrato-investigador" : "retrato-pnj"}.svg`;
       cambios.prototypeToken.texture = { src: cambios.img };
     }
     this.updateSource(cambios);

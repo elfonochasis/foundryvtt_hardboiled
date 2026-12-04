@@ -1,4 +1,4 @@
-# Genera los retratos por defecto (icons/actor-investigador.svg y icons/actor-pnj.svg). Ejecutar desde icons/.
+# Genera los retratos por defecto (icons/retrato-investigador.svg y icons/retrato-pnj.svg). Ejecutar desde icons/.
 # Proporciones de busto: cabeza 160×224 (1:1,4), orejas entre cejas y nariz,
 # cuello ≈ 0,75 de la mandíbula, hombros ≈ 2,6 cabezas, ala del sombrero ≈ 1,7 cabezas.
 CABEZA = ("M256 104 C300 104 334 134 336 184 C338 206 336 222 334 234 "
@@ -71,5 +71,5 @@ pnj = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <path d="M212 330 L238 430 L256 360 Z M300 330 L274 430 L256 360 Z" fill="#131313"/>
   <rect width="512" height="512" fill="url(#vineta)"/>
 </svg>'''
-open("actor-investigador.svg","w").write(investigador)
-open("actor-pnj.svg","w").write(pnj)
+open("retrato-investigador.svg","w").write(investigador)
+open("retrato-pnj.svg","w").write(pnj)

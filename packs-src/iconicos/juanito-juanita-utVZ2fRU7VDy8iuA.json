@@ -2,7 +2,7 @@
  "_id": "utVZ2fRU7VDy8iuA",
  "name": "Juanito/Juanita",
  "type": "investigador",
- "img": "systems/hardboiled/icons/actor-investigador.svg",
+ "img": "systems/hardboiled/icons/retrato-investigador.svg",
  "system": {
   "atributos": {
    "vigor": {
@@ -288,7 +288,7 @@
   "actorLink": true,
   "disposition": 1,
   "texture": {
-   "src": "systems/hardboiled/icons/actor-investigador.svg"
+   "src": "systems/hardboiled/icons/retrato-investigador.svg"
   },
   "bar1": {
    "attribute": "pv"

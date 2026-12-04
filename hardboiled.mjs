@@ -15,6 +15,7 @@ import { HBItemSheet } from "./module/apps/item-sheet.mjs";
 import { HBAtencionPolicial } from "./module/apps/atencion.mjs";
 import { HBPersecucion } from "./module/apps/persecucion.mjs";
 import { registrarAjustes } from "./module/settings.mjs";
+import { migrarMundo } from "./module/migracion.mjs";
 import { activarSocket } from "./module/dice/chat.mjs";
 import { prepararMensaje } from "./module/dice/listeners.mjs";
 import { control, controlGrupo } from "./module/dice/control.mjs";
@@ -77,6 +78,7 @@ Hooks.once("init", () => {
 Hooks.once("ready", () => {
   activarSocket();
   document.body.classList.toggle("hb-noir", game.settings.get(SYSTEM_ID, "temaNoir"));
+  if (game.settings.get(SYSTEM_ID, "versionMigrada") !== game.system.version) migrarMundo();
 });
 
 /* -------------------------------------------- */

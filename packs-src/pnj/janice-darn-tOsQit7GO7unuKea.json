@@ -2,7 +2,7 @@
  "_id": "tOsQit7GO7unuKea",
  "name": "Janice Darn",
  "type": "pnj",
- "img": "systems/hardboiled/icons/actor-pnj.svg",
+ "img": "systems/hardboiled/icons/retrato-pnj.svg",
  "system": {
   "atributos": {
    "vigor": {
@@ -242,7 +242,7 @@
   "actorLink": false,
   "disposition": -1,
   "texture": {
-   "src": "systems/hardboiled/icons/actor-pnj.svg"
+   "src": "systems/hardboiled/icons/retrato-pnj.svg"
   },
   "bar1": {
    "attribute": "pv"

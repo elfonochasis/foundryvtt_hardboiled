@@ -1779,3 +1779,19 @@ body.hb-noir .chat-message:not(.hb-mensaje) .message-content a { color: var(--hb
 .hb-pista-cuerpo > div { flex: 1 1 auto; min-width: 0; }
 .hb-pista-cuerpo .hb-sello { flex: 0 0 auto; font-size: 0.85rem; }
 .hb-sello-conf { left: 30px; top: 158px; font-size: 0.95rem; }
+/* Sello CONFIDENCIAL en el membrete, fuera de la foto */
+.hardboiled .hb-membrete { position: relative; }
+.hb-sello-conf {
+  background: none;
+  bottom: auto;
+  font-size: 0.95rem;
+  left: auto;
+  mix-blend-mode: multiply;
+  opacity: 0.7;
+  position: absolute;
+  right: 150px;
+  top: -6px;
+  transform: rotate(-5deg);
+  z-index: 1;
+}
+@container (max-width: 760px) { .hb-sello-conf { display: none; } }
