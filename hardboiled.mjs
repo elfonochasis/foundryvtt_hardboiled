@@ -19,6 +19,9 @@ import { migrarMundo } from "./module/migracion.mjs";
 import { activarSocket } from "./module/dice/chat.mjs";
 import { prepararMensaje } from "./module/dice/listeners.mjs";
 import { control, controlGrupo } from "./module/dice/control.mjs";
+import { registrarSoporte } from "./module/soporte.mjs";
+
+registrarSoporte({ id: "hardboiled", tipo: "system", titulo: "Hardboiled", repo: "https://github.com/elfonochasis/foundryvtt_hardboiled" });
 
 /* -------------------------------------------- */
 /*  Inicialización                               */

@@ -118,6 +118,14 @@ Se activan en **Configuración → Configurar ajustes → Hardboiled**: regla de
 
 27 profesiones (incluidas Niño y Joven), 57 Dotes Investigativas, 178 armas (blancas, arrojadizas, revólveres, pistolas, rifles, subfusiles, ametralladoras, escopetas, modernas y futuristas), equipo y coste de la vida, explosivos y venenos, protecciones y vehículos, PNJ, personajes icónicos y pregenerados de *La Pantera de Jade*, la pantalla del Director con las tablas y macros para el DJ.
 
+## Soporte y otros sistemas
+
+¿Has encontrado un problema o tienes una sugerencia? Dentro de Foundry, en **Configurar ajustes → Hardboiled → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, puedes:
+
+- **Abrir una incidencia** en [GitHub](https://github.com/elfonochasis/foundryvtt_hardboiled/issues) con las versiones ya rellenadas.
+- **Escribir un correo** a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) si no tienes cuenta de GitHub.
+- **Descubrir el resto de sistemas y módulos** del autor en el [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt).
+
 ---
 
 ## Desarrollo
