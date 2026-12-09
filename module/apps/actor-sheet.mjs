@@ -337,7 +337,7 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
 
   static #editarItem(event, target) {
-    return this._item(target)?.sheet.render(true);
+    return this._item(target)?.sheet.render({ force: true });
   }
 
   static #mostrarItem(event, target) {
@@ -361,7 +361,7 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const datos = { name: nombres[tipo] ?? "Nuevo", type: tipo };
     if (tipo === "arma" && target.dataset.subtipo) datos.system = { tipo: target.dataset.subtipo };
     const [item] = await this.actor.createEmbeddedDocuments("Item", [datos]);
-    return item?.sheet.render(true);
+    return item?.sheet.render({ force: true });
   }
 
   static async #generarAtributos() {
@@ -422,7 +422,7 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
 
   static #abrirCompendio(event, target) {
-    return game.packs.get(`${SYSTEM_ID}.${target.dataset.pack}`)?.render(true);
+    return game.packs.get(`${SYSTEM_ID}.${target.dataset.pack}`)?.render({ force: true });
   }
 
   static async #editarImagen(event, target) {

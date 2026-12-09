@@ -160,12 +160,12 @@ async function usarObjeto(uuid) {
 
 function abrirPersecucion() {
   game.hardboiled.apps.persecucion ??= new HBPersecucion();
-  return game.hardboiled.apps.persecucion.render(true);
+  return game.hardboiled.apps.persecucion.render({ force: true });
 }
 
 function abrirAtencion() {
   game.hardboiled.apps.atencion ??= new HBAtencionPolicial();
-  return game.hardboiled.apps.atencion.render(true);
+  return game.hardboiled.apps.atencion.render({ force: true });
 }
 
 /* -------------------------------------------- */
