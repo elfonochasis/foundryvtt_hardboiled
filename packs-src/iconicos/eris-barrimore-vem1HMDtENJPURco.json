@@ -205,8 +205,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!vem1HMDtENJPURco.r6necfcdu9cyABPh"
   },
@@ -233,8 +238,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!vem1HMDtENJPURco.JLTlwRiUfnGkUBGQ"
   },
@@ -261,8 +271,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!vem1HMDtENJPURco.h2HfJ0Wxv6zSO3BW"
   },
@@ -293,8 +308,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!vem1HMDtENJPURco.7dYiwEGb9fcB7269"
   },
@@ -321,8 +341,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!vem1HMDtENJPURco.UWchs7SfAXSZIjSM"
   }
@@ -336,8 +361,13 @@
  },
  "_stats": {
   "systemId": "hardboiled",
-  "systemVersion": "1.0.0",
-  "coreVersion": "13.345"
+  "systemVersion": "1.1.0",
+  "coreVersion": "14.371",
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "createdTime": 1765238400000,
+  "modifiedTime": 1765238400000,
+  "lastModifiedBy": null
  },
  "prototypeToken": {
   "name": "Eris Barrimore",

@@ -159,8 +159,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!tOsQit7GO7unuKea.Zqe0KuEi5GQ0YqqF"
   },
@@ -187,8 +192,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!tOsQit7GO7unuKea.CXUBl1LSIRY2sTaU"
   },
@@ -219,8 +229,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!tOsQit7GO7unuKea.iZRwzIkyXddMN372"
   }
@@ -234,8 +249,13 @@
  },
  "_stats": {
   "systemId": "hardboiled",
-  "systemVersion": "1.0.0",
-  "coreVersion": "13.345"
+  "systemVersion": "1.1.0",
+  "coreVersion": "14.371",
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "createdTime": 1765238400000,
+  "modifiedTime": 1765238400000,
+  "lastModifiedBy": null
  },
  "prototypeToken": {
   "name": "Janice Darn",

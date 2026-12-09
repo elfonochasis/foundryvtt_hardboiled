@@ -159,8 +159,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!VLehoXSTOO2Rzfvd.Oxz2r2elws8OJKmo"
   },
@@ -188,8 +193,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!VLehoXSTOO2Rzfvd.BbG43Wip4OhcphhG"
   },
@@ -217,8 +227,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!VLehoXSTOO2Rzfvd.Ak5IH0UdevOPxLvS"
   },
@@ -245,8 +260,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!VLehoXSTOO2Rzfvd.uqQ6Twus1GIVrCdx"
   },
@@ -274,8 +294,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!VLehoXSTOO2Rzfvd.SFqeeR77ISTr979M"
   },
@@ -306,8 +331,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!VLehoXSTOO2Rzfvd.Rhga9G7XSAFgsQK9"
   }
@@ -321,8 +351,13 @@
  },
  "_stats": {
   "systemId": "hardboiled",
-  "systemVersion": "1.0.0",
-  "coreVersion": "13.345"
+  "systemVersion": "1.1.0",
+  "coreVersion": "14.371",
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "createdTime": 1765238400000,
+  "modifiedTime": 1765238400000,
+  "lastModifiedBy": null
  },
  "prototypeToken": {
   "name": "El Gordo",

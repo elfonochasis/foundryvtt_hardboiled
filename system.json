@@ -1,8 +1,9 @@
 {
   "id": "hardboiled",
   "title": "Hardboiled",
+  "type": "system",
   "description": "Sistema completo para Hardboiled, el juego de rol de investigación noir de Mysterious Milk Productions (The Maltese Falcon System). Fichas, tiradas D100, combate, persecuciones, atención policial y compendios con profesiones, dotes investigativas, armería, equipo y PNJ.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "authors": [
     {
       "name": "Adaptación a Foundry VTT"
@@ -10,7 +11,7 @@
   ],
   "compatibility": {
     "minimum": "13",
-    "verified": "13"
+    "verified": "14"
   },
   "esmodules": [
     "hardboiled.mjs"

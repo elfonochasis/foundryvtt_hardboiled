@@ -262,7 +262,7 @@ export class HBActor extends Actor {
       pct: Math.clamp(despues / pv.max, 0, 1) * 100,
       eventos,
       botones
-    }, { actor: this, whisper: this.hasPlayerOwner ? null : ChatMessage.getWhisperRecipients("GM") });
+    }, { actor: this, whisper: this.hasPlayerOwner ? null : game.users.filter(u => u.isGM) });
   }
 
   /** Recupera Puntos de Vida sin superar el máximo. */

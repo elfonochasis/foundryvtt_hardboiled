@@ -159,8 +159,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!aliEiDpU13kHYZ1l.SoH4WwWvTKVibjOQ"
   },
@@ -187,8 +192,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!aliEiDpU13kHYZ1l.JJ1zvKxpuoBksSn1"
   },
@@ -215,8 +225,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!aliEiDpU13kHYZ1l.uoHBx6gjRFB7GlwL"
   },
@@ -247,8 +262,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!aliEiDpU13kHYZ1l.jVivAMEzSOvKc1T3"
   }
@@ -262,8 +282,13 @@
  },
  "_stats": {
   "systemId": "hardboiled",
-  "systemVersion": "1.0.0",
-  "coreVersion": "13.345"
+  "systemVersion": "1.1.0",
+  "coreVersion": "14.371",
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "createdTime": 1765238400000,
+  "modifiedTime": 1765238400000,
+  "lastModifiedBy": null
  },
  "prototypeToken": {
   "name": "Brigid O'Shaughnessy",

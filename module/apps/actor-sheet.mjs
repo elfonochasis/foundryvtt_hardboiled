@@ -257,7 +257,10 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   async _onDrop(event) {
     if (!this.isEditable) return;
     const data = TextEditor.getDragEventData(event);
-    if (data?.type !== "Item") return;
+    // Lo que no sea un objeto lo gestiona la hoja base (efectos, carpetas…)
+    if (data?.type !== "Item") return super._onDrop?.(event);
+    // Respeta el hook estándar para que los módulos puedan interceptar el soltado
+    if (Hooks.call("dropActorSheetData", this.actor, this, data) === false) return;
     const item = await Item.implementation.fromDropData(data);
     if (!item) return;
     if (item.parent?.uuid === this.actor.uuid) return;

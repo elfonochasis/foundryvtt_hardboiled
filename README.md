@@ -1,6 +1,6 @@
 # Hardboiled · Foundry VTT
 
-Sistema para **Foundry VTT v13** de *Hardboiled*, el juego de rol de investigación noir de Mysterious Milk Productions (The Maltese Falcon System). Interfaz en español.
+Sistema para **Foundry VTT v14** (también funciona en v13) de *Hardboiled*, el juego de rol de investigación noir de Mysterious Milk Productions (The Maltese Falcon System). Interfaz en español.
 
 ![Hoja del investigador y tarjetas de chat](docs/capturas/portada.jpg)
 

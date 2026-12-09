@@ -205,8 +205,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!i9kUJAScBOLuy3wF.SZOQvMhsGXGXAomb"
   },
@@ -234,8 +239,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!i9kUJAScBOLuy3wF.flUaNMyF61d6vxFJ"
   },
@@ -262,8 +272,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!i9kUJAScBOLuy3wF.zIeGA98td6NK5m47"
   },
@@ -291,8 +306,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!i9kUJAScBOLuy3wF.dIr1L4utBXSRMbNl"
   },
@@ -321,8 +341,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!i9kUJAScBOLuy3wF.ROPd86NvNbkDLiHv"
   },
@@ -349,8 +374,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!i9kUJAScBOLuy3wF.g55V8JHw4zLjv6o7"
   },
@@ -377,8 +407,13 @@
    },
    "_stats": {
     "systemId": "hardboiled",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.345"
+    "systemVersion": "1.1.0",
+    "coreVersion": "14.371",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1765238400000,
+    "modifiedTime": 1765238400000,
+    "lastModifiedBy": null
    },
    "_key": "!actors.items!i9kUJAScBOLuy3wF.7LwhdduoIykWXuVj"
   }
@@ -392,8 +427,13 @@
  },
  "_stats": {
   "systemId": "hardboiled",
-  "systemVersion": "1.0.0",
-  "coreVersion": "13.345"
+  "systemVersion": "1.1.0",
+  "coreVersion": "14.371",
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "createdTime": 1765238400000,
+  "modifiedTime": 1765238400000,
+  "lastModifiedBy": null
  },
  "prototypeToken": {
   "name": "Sam Shovel",

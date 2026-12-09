@@ -64,7 +64,11 @@ Hooks.once("init", () => {
   CONFIG.Combat.initiative = { formula: "@atributos.destreza.value + (@atributos.perspicacia.value / 1000)", decimals: 3 };
 
   // Estados
-  CONFIG.statusEffects = HB.estados.map(e => ({ ...e }));
+  // v13 usa un array; v14 un registro indexado por id. Se respeta la forma del núcleo.
+  const estados = HB.estados.map(e => ({ ...e }));
+  CONFIG.statusEffects = Array.isArray(CONFIG.statusEffects)
+    ? estados
+    : Object.fromEntries(estados.map(e => [e.id, e]));
   CONFIG.specialStatusEffects.DEFEATED = "dead";
 
   // Hojas

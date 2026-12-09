@@ -213,6 +213,6 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
       titulo: `${carrera ? "Carrera" : "Persecución"} · Tirada ${e.ronda}`,
       tabla: { cabecera: ["Participante", "D100", "NE", "Acumulado", "Acciones"], filas },
       cuerpo: `${desenlace ? `<p class="hb-desenlace">${desenlace}</p>` : ""}<p class="hb-pie">Cada 25 puntos de Nivel de Éxito (sin contar la velocidad) permiten una acción adicional.</p>`
-    }, { rolls, rollMode: "publicroll" });
+    }, { rolls, modo: "public" });
   }
 }

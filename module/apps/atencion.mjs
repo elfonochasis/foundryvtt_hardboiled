@@ -93,7 +93,7 @@ export class HBAtencionPolicial extends HandlebarsApplicationMixin(ApplicationV2
         <p>${actua
           ? "Los agentes han identificado a los personajes como sospechosos: acudirán a interrogarlos o incluso a detenerlos. Si el crimen es federal, puede intervenir una agencia nacional."
           : "Por ahora nadie ha atado cabos."}</p>`
-    }, { rolls: [roll], rollMode: publica ? "publicroll" : "gmroll" });
+    }, { rolls: [roll], modo: publica ? "public" : "gm" });
     await HBAtencionPolicial.guardar(valor, { texto: `Tirada de atención: ${roll.total} → ${actua ? "actúan" : "nada"}`, mod: 0 });
   }
 }

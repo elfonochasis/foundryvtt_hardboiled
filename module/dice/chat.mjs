@@ -1,6 +1,7 @@
 import { SYSTEM_ID, PATH } from "../config.mjs";
 
 const { renderTemplate } = foundry.applications.handlebars;
+import { aplicarModo, visibilidadDados } from "./modos.mjs";
 
 export const SOCKET = `system.${SYSTEM_ID}`;
 
@@ -21,7 +22,7 @@ export async function renderTarjeta(datos) {
 }
 
 /** Crea un mensaje de chat con una tarjeta de Hardboiled. */
-export async function crearTarjeta(datos, { actor = null, rolls = [], rollMode = null, speaker = null, whisper = null, sonido = true } = {}) {
+export async function crearTarjeta(datos, { actor = null, rolls = [], modo = null, rollMode = null, speaker = null, whisper = null, sonido = true } = {}) {
   const content = await renderTarjeta(datos);
   const msg = {
     speaker: speaker ?? ChatMessage.getSpeaker({ actor }),
@@ -31,7 +32,7 @@ export async function crearTarjeta(datos, { actor = null, rolls = [], rollMode =
   };
   if (rolls.length && sonido) msg.sound = CONFIG.sounds.dice;
   if (whisper?.length) msg.whisper = whisper.map(u => u.id ?? u);
-  else ChatMessage.applyRollMode(msg, rollMode ?? game.settings.get("core", "rollMode"));
+  else aplicarModo(msg, modo ?? rollMode);
   return ChatMessage.create(msg);
 }
 
@@ -119,12 +120,8 @@ export function distanciaEntre(a, b) {
 }
 
 /** Muestra los dados en Dice So Nice si está activo. */
-export async function mostrarDados(roll, rollMode) {
+export async function mostrarDados(roll, modo) {
   if (!game.dice3d || !roll) return;
-  const vis = rollMode ?? game.settings.get("core", "rollMode");
-  let whisper = null, blind = false;
-  if (["gmroll", "blindroll"].includes(vis)) whisper = ChatMessage.getWhisperRecipients("GM");
-  if (vis === "blindroll") blind = true;
-  if (vis === "selfroll") whisper = [game.user];
+  const { whisper, blind } = visibilidadDados(modo);
   await game.dice3d.showForRoll(roll, game.user, true, whisper, blind);
 }

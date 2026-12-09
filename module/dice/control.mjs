@@ -5,6 +5,7 @@ import {
 } from "./chat.mjs";
 
 const { renderTemplate } = foundry.applications.handlebars;
+import { modoActual, opcionesDeModo } from "./modos.mjs";
 const { DialogV2 } = foundry.applications.api;
 const FormDataExtended = foundry.applications.ux.FormDataExtended;
 
@@ -52,10 +53,9 @@ export function conSigno(n) {
   return n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : "±0";
 }
 
-/** Modos de tirada como {clave: etiqueta} (en v13 son objetos {label, icon}). */
+/** Modos de visibilidad como {clave: etiqueta}, válidos en v13 y v14. */
 export function modosDeTirada() {
-  return Object.fromEntries(Object.entries(CONFIG.Dice.rollModes).map(([k, v]) =>
-    [k, game.i18n.localize(typeof v === "string" ? v : v.label)]));
+  return opcionesDeModo();
 }
 
 /* -------------------------------------------- */
@@ -71,7 +71,7 @@ export async function dialogo(titulo, plantilla, contexto, { etiquetaBoton = "Ti
     ...contexto,
     dificultades: HB.dificultades,
     rollModes: modosDeTirada(),
-    rollMode: game.settings.get("core", "rollMode"),
+    rollMode: modoActual(),
     virtudesVicios: game.settings.get(SYSTEM_ID, "virtudesVicios")
   });
   return DialogV2.wait({
@@ -144,7 +144,7 @@ export async function control(actor, opciones = {}) {
   const tipoOpuesto = opciones.tipoOpuesto ?? (esSocial ? "social" : "generico");
 
   let datosForm = {
-    dificultad: "normal", mod: 0, rollMode: game.settings.get("core", "rollMode"),
+    dificultad: "normal", mod: 0, rollMode: modoActual(),
     opuesto: !!opciones.objetivos || (esSocial && objetivos.length > 0),
     atributoBase: HB.habilidades[clave]?.atributo
   };
