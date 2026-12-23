@@ -1,6 +1,10 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+
 # Hardboiled · Foundry VTT
 
-[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hardboiled%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_hardboiled) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hardboiled/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+[![Última versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=versi%C3%B3n)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest)
+![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
+[![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hardboiled/total?label=descargas)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases)
 
 Sistema para **Foundry VTT v14** (también funciona en v13) de *Hardboiled*, el juego de rol de investigación noir de Mysterious Milk Productions (The Maltese Falcon System). Interfaz en español.
 
