@@ -10,7 +10,7 @@ export class HBAtencionPolicial extends HandlebarsApplicationMixin(ApplicationV2
     id: "hb-atencion-policial",
     classes: ["hardboiled", "hb-app", "hb-atencion"],
     window: { title: "Atención policial", icon: "fa-solid fa-building-shield", resizable: true },
-    position: { width: 560, height: 680 },
+    position: { width: 600, height: 640 },
     actions: {
       sumar: HBAtencionPolicial.#sumar,
       tirar: HBAtencionPolicial.#tirar,

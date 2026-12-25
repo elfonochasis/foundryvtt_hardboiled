@@ -14,7 +14,7 @@
     </div>
     <div class="hb-billete hb-billete-sueldo">
       <span class="hb-rotulo-mini">Sueldo mensual</span>
-      <span class="hb-num-grande">{{#if profesion}}{{profesion.sueldo}} ${{else}}—{{/if}}</span>
+      <span class="hb-num-grande">{{#if profesion}}${{profesion.sueldo}}{{else}}—{{/if}}</span>
       {{#if profesion}}{{#if editable}}<a class="hb-enlace" data-action="generarDinero">tirar ahorros y posesiones</a>{{/if}}{{/if}}
     </div>
   </div>
@@ -38,7 +38,7 @@
           <td><a data-action="editarItem">{{nombre}}</a>{{#if notas}}<small>{{notas}}</small>{{/if}}</td>
           <td><input type="number" class="hb-cantidad" data-item-campo="system.cantidad" value="{{cantidad}}" min="0"></td>
           <td>{{peso}} kg</td>
-          <td>{{#if coste}}{{coste}} ${{/if}}</td>
+          <td>{{#if coste}}${{coste}}{{/if}}</td>
           <td class="hb-celda-acciones">
             <a data-action="mostrarItem" title="Mostrar en el chat"><i class="fa-solid fa-comment"></i></a>
             {{#if @root.editable}}<a class="hb-x" data-action="borrarItem"><i class="fa-solid fa-xmark"></i></a>{{/if}}

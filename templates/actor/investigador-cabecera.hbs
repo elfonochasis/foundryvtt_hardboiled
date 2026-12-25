@@ -53,7 +53,7 @@
       <div class="hb-renglon hb-renglon-ancho hb-progreso" title="{{nivel.beneficios}}">
         <label>Próximo nivel</label>
         <span class="hb-barra"><span style="width:{{nivel.pct}}%"></span></span>
-        <small>{{#if nivel.siguiente}}{{nivel.siguiente}} PX · {{nivel.beneficios}}{{else}}{{nivel.beneficios}}{{/if}}</small>
+        <small title="{{#if nivel.siguiente}}{{nivel.siguiente}} PX · {{/if}}{{nivel.beneficios}}">{{#if nivel.siguiente}}{{nivel.siguiente}} PX · {{nivel.beneficios}}{{else}}{{nivel.beneficios}}{{/if}}</small>
       </div>
       {{/unless}}
 

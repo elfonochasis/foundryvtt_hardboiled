@@ -22,7 +22,7 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
     id: "hb-persecucion",
     classes: ["hardboiled", "hb-app", "hb-persecucion"],
     window: { title: "Carreras y persecuciones", icon: "fa-solid fa-car-side", resizable: true },
-    position: { width: 760, height: 720 },
+    position: { width: 840, height: 640 },
     actions: {
       anadir: HBPersecucion.#anadir,
       quitar: HBPersecucion.#quitar,

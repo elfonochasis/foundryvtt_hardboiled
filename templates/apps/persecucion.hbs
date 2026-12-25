@@ -14,7 +14,7 @@
     {{else}}
     <label class="hb-campo hb-campo-corto"><span>Para perderlos</span><input type="number" data-campo="perder" value="{{e.perder}}" min="1" title="15 a pie entre callejuelas · 200 en coche por una llanura"></label>
     {{/if}}
-    <label class="hb-campo"><span>Lugar</span><select data-campo="localizacion">{{#each config.localizacion}}<option value="{{@key}}" {{#if (hbIgual @key ../e.localizacion)}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+    <label class="hb-campo hb-pers-lugar"><span>Lugar</span><select data-campo="localizacion">{{#each config.localizacion}}<option value="{{@key}}" {{#if (hbIgual @key ../e.localizacion)}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
     <label class="hb-campo"><span>Clima</span><select data-campo="clima">{{#each config.clima}}<option value="{{@key}}" {{#if (hbIgual @key ../e.clima)}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
   </div>
   {{/if}}

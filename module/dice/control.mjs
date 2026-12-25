@@ -53,11 +53,6 @@ export function conSigno(n) {
   return n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : "±0";
 }
 
-/** Modos de visibilidad como {clave: etiqueta}, válidos en v13 y v14. */
-export function modosDeTirada() {
-  return opcionesDeModo();
-}
-
 /* -------------------------------------------- */
 /*  Diálogo                                      */
 /* -------------------------------------------- */
@@ -70,7 +65,7 @@ export async function dialogo(titulo, plantilla, contexto, { etiquetaBoton = "Ti
   const content = await renderTemplate(plantilla, {
     ...contexto,
     dificultades: HB.dificultades,
-    rollModes: modosDeTirada(),
+    rollModes: opcionesDeModo(),
     rollMode: modoActual(),
     virtudesVicios: game.settings.get(SYSTEM_ID, "virtudesVicios")
   });

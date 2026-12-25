@@ -18,7 +18,7 @@ import { registrarAjustes } from "./module/settings.mjs";
 import { migrarMundo } from "./module/migracion.mjs";
 import { activarSocket } from "./module/dice/chat.mjs";
 import { prepararMensaje } from "./module/dice/listeners.mjs";
-import { control, controlGrupo } from "./module/dice/control.mjs";
+import { control, controlGrupo, conSigno } from "./module/dice/control.mjs";
 import { registrarSoporte } from "./module/soporte.mjs";
 
 registrarSoporte({ id: "hardboiled", tipo: "system", titulo: "Hardboiled", repo: "https://github.com/elfonochasis/foundryvtt_hardboiled" });
@@ -173,10 +173,7 @@ function abrirAtencion() {
 /* -------------------------------------------- */
 
 function registrarHelpers() {
-  Handlebars.registerHelper("hbSigno", n => {
-    n = Number(n) || 0;
-    return n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : "±0";
-  });
+  Handlebars.registerHelper("hbSigno", conSigno);
   Handlebars.registerHelper("hbIgual", (a, b) => a === b);
   Handlebars.registerHelper("hbAbs", n => Math.abs(Number(n) || 0));
   Handlebars.registerHelper("hbMayor", (a, b) => Number(a) > Number(b));

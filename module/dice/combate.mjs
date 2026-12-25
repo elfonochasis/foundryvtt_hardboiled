@@ -31,15 +31,6 @@ export const BANDAS = {
   fuera: { label: "Fuera de alcance", mod: null }
 };
 
-/** Mayor bonificador de parada de las armas equipadas del defensor. */
-export function bonoParada(actor) {
-  let bono = 0;
-  for (const arma of actor.itemTypes.arma ?? []) {
-    if (arma.system.equipada) bono = Math.max(bono, Number(arma.system.parada) || 0);
-  }
-  return bono;
-}
-
 /** Pegada del actor según la regla de letalidad elegida. */
 function pegadaDe(actor) {
   return game.settings.get(SYSTEM_ID, "letalidadCuerpo") === "ultra" ? actor.system.pegadaUltra : actor.system.pegada;
