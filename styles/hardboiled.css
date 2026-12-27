@@ -509,7 +509,11 @@ body.hb-noir .app.window-app > .window-header .window-title {
 
 /* Pestañas de carpeta */
 .hardboiled .hb-pestanas {
-  background: var(--hb-noche-2);
+  /* Escaparates de la terminal de autobuses de Butte, 1939 (Arthur Rothstein, FSA, dominio público) */
+  background:
+    linear-gradient(180deg, rgba(20, 21, 22, 0.7), rgba(20, 21, 22, 0.35)),
+    url("../assets/fotos/terminal-butte-1939.jpg") center 55% / cover,
+    var(--hb-noche-2);
   border: none;
   display: flex;
   flex: 0 0 auto;
@@ -1082,6 +1086,8 @@ body.hb-noir .app.window-app > .window-header .window-title {
   border-bottom: 1px solid var(--hb-tinta);
   box-shadow: 0 3px 0 -2px var(--hb-tinta);
   display: flex;
+  margin-bottom: 12px;
+  position: relative;
   font-family: var(--hb-f-maquina);
   font-size: 1.1rem;
   justify-content: space-between;
@@ -1090,6 +1096,18 @@ body.hb-noir .app.window-app > .window-header .window-title {
   text-transform: uppercase;
 }
 .hb-app-membrete span:last-child { color: var(--hb-rojo); font-size: 0.8rem; }
+/* Filete art déco (GDJ, Openclipart, CC0) teñido con la tinta del papel */
+.hb-app-membrete::after {
+  background: var(--hb-tinta);
+  bottom: -18px;
+  content: "";
+  height: 11px;
+  left: 0;
+  -webkit-mask: url("../assets/ornamentos/filete-deco.svg") center / 100% 100% no-repeat;
+  mask: url("../assets/ornamentos/filete-deco.svg") center / 100% 100% no-repeat;
+  position: absolute;
+  right: 0;
+}
 
 .hardboiled .hb-num-enorme { font-family: var(--hb-f-maquina); font-size: 3.4rem; line-height: 1; }
 .hardboiled .hb-num-enorme small { font-size: 0.4em; }
@@ -1127,10 +1145,13 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hb-atencion-registro .hb-fecha { color: var(--hb-grafito); }
 .hb-atencion-registro b { color: var(--hb-rojo); margin-left: auto; }
 
-.hb-pers-ajustes { display: grid; gap: 10px; grid-template-columns: 1fr 0.8fr 1.6fr 1.3fr; }
+.hb-pers-ajustes { display: grid; gap: 10px; }
 .hb-pista-carrera {
+  /* Butte, Montana, 1939 (Arthur Rothstein, FSA, dominio público), velada para que las fichas manden */
   background:
-    repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), rgba(29, 27, 24, 0.18) calc(10% - 1px) 10%),
+    repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), rgba(240, 232, 212, 0.08) calc(10% - 1px) 10%),
+    linear-gradient(90deg, rgba(20, 20, 21, 0.9) 0 120px, rgba(20, 20, 21, 0.62)),
+    url("../assets/fotos/calle-butte-1939.jpg") center 62% / cover,
     #2a2b2c;
   border: 2px solid #000;
   display: flex;
@@ -1826,3 +1847,52 @@ body.hb-noir .chat-message:not(.hb-mensaje) .message-content a { color: var(--hb
 .hardboiled button:disabled,
 .hb-mensaje button:disabled { cursor: progress; filter: saturate(0.4); opacity: 0.55; transform: none; }
 .hb-atencion-cuerpo .hb-botonera .hb-campo-corto { flex: 0 0 4.5rem; }
+
+/* Remate de fin de tarjeta, como el signo que cierra un artículo de prensa (GDJ, Openclipart, CC0) */
+.hb-tarjeta::after {
+  background: rgba(29, 27, 24, 0.7);
+  content: "";
+  display: block;
+  height: 13px;
+  margin: 7px auto 0;
+  -webkit-mask: url("../assets/ornamentos/remate-deco.svg") center / contain no-repeat;
+  mask: url("../assets/ornamentos/remate-deco.svg") center / contain no-repeat;
+  width: 50px;
+}
+
+.hb-pie-foto {
+  bottom: 3px;
+  color: rgba(240, 232, 212, 0.55);
+  font-family: var(--hb-f-maquina);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  pointer-events: none;
+  position: absolute;
+  right: 6px;
+}
+
+/* Copia fotográfica sujeta a la ficha de incidencias */
+.hb-atencion-cabeza { align-items: flex-start; display: flex; gap: 18px; }
+.hb-atencion-cabeza .hb-atencion-indicador { flex: 1 1 auto; min-width: 0; }
+.hb-copia {
+  background: #f6f1e4;
+  box-shadow: 1px 3px 6px rgba(0, 0, 0, 0.35);
+  flex: 0 0 118px;
+  margin: 2px 4px 0 0;
+  padding: 6px 6px 4px;
+  position: relative;
+  transform: rotate(2.2deg);
+}
+.hb-copia::before {
+  background: rgba(214, 203, 170, 0.75);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.15);
+  content: "";
+  height: 14px;
+  left: 50%;
+  position: absolute;
+  top: -7px;
+  transform: translateX(-50%) rotate(-4deg);
+  width: 46px;
+}
+.hb-copia img { aspect-ratio: 390 / 492; display: block; filter: contrast(1.05) sepia(0.15); object-fit: cover; width: 100%; }
+.hb-copia figcaption { color: var(--hb-grafito); font-family: var(--hb-f-maquina); font-size: 9px; margin-top: 3px; text-align: center; }

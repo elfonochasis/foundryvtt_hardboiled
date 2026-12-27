@@ -10,6 +10,8 @@ Texto de reglas, descripciones de profesiones, Dotes Investigativas, armas y per
 
 Iconos: game-icons.net (Lorc, Delapouite y colaboradores), CC BY 3.0
   https://creativecommons.org/licenses/by/3.0/  — recoloreados y enmarcados.
+Fotografías (assets/fotos): Farm Security Administration / OWI, Biblioteca del Congreso de EE. UU., dominio público.
+Ornamentos (assets/ornamentos): GDJ, Openclipart, CC0 1.0. Detalle en assets/CREDITOS.md
 
 Tipografías (SIL Open Font License 1.1): Special Elite (Astigmatic),
   Courier Prime (Quote-Unquote Apps), Oswald (Vernon Adams).

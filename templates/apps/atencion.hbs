@@ -4,6 +4,7 @@
     <span>Registro de incidencias</span>
   </header>
 
+  <div class="hb-atencion-cabeza">
   <div class="hb-atencion-indicador zona-{{zona}}">
     <span class="hb-num-enorme">{{valor}}<small>%</small></span>
     <div class="hb-atencion-regla">
@@ -11,6 +12,11 @@
       {{#each marcas}}<i style="left:{{this}}%"><b>{{this}}</b></i>{{/each}}
     </div>
     <p class="hb-dialogo-nota">Si pasa {{intervalo}} sin nuevos incidentes, baja un {{reduccion}}%.</p>
+  </div>
+  <figure class="hb-copia">
+    <img src="systems/hardboiled/assets/fotos/comisaria-1938.jpg" alt="Agente ante la puerta de una comisaría, 1938">
+    <figcaption>Comisaría · 1938</figcaption>
+  </figure>
   </div>
 
   {{#if esGM}}

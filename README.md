@@ -141,4 +141,4 @@ Dentro de Foundry, en **Configurar ajustes → Hardboiled → Soporte y otros si
 
 ## Licencias
 
-Texto del juego © Pedro Gil y Jaime Conill Querol, CC BY-SA 4.0. Iconos de game-icons.net, CC BY 3.0. Tipografías bajo SIL OFL 1.1. Detalles en [`LICENSE.txt`](LICENSE.txt).
+Texto del juego © Pedro Gil y Jaime Conill Querol, CC BY-SA 4.0. Iconos de game-icons.net, CC BY 3.0. Tipografías bajo SIL OFL 1.1. Fotografías de 1938–1939 de la Farm Security Administration (Arthur Rothstein y John Vachon, Biblioteca del Congreso de EE. UU., dominio público) y ornamentos art déco de GDJ en Openclipart (CC0); fuentes y fechas en [`assets/CREDITOS.md`](assets/CREDITOS.md). Detalles en [`LICENSE.txt`](LICENSE.txt).
