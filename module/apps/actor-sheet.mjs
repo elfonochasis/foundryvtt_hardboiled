@@ -456,6 +456,7 @@ export class HBInvestigadorSheet extends HBActorSheet {
 
   static PARTS = {
     cabecera: { template: T("investigador-cabecera") },
+    recursos: { template: T("investigador-recursos"), scrollable: [""] },
     pestanas: { template: T("pestanas") },
     ficha: { template: T("tab-ficha"), scrollable: [""] },
     dotes: { template: T("tab-dotes"), scrollable: [""] },

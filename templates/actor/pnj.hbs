@@ -1,9 +1,6 @@
 <div class="hb-pnj-hoja {{system.tipo}}">
   <header class="hb-pnj-cabecera">
     <figure class="hb-resena hb-resena-pnj">
-      <div class="hb-regla" aria-hidden="true">
-        <span style="--h:0">1,90</span><span style="--h:1">1,80</span><span style="--h:2">1,70</span><span style="--h:3">1,60</span><span style="--h:4">1,50</span>
-      </div>
       <img class="hb-resena-foto" src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen">
       {{#if system.heridas.moribundo}}<span class="hb-sello hb-sello-foto rojo doble">Moribundo</span>
       {{else if system.heridas.grave}}<span class="hb-sello hb-sello-foto rojo">Grav. herido</span>{{/if}}

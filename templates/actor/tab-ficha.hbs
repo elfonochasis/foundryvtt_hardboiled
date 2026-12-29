@@ -1,15 +1,4 @@
 <section class="tab hb-tab {{tab.cssClass}}" data-group="primary" data-tab="ficha">
-  <div class="hb-atributos">
-    {{#each atributos}}
-    <div class="hb-atributo {{#if penalizado}}penalizado{{/if}}">
-      <a class="hb-atributo-nombre" data-action="tirarAtributo" data-clave="{{key}}" title="Control de {{label}}">{{label}}</a>
-      <input class="hb-num-grande" type="number" name="{{ruta}}" value="{{value}}" min="0" max="100">
-      <span class="hb-atributo-pista">{{hint}}</span>
-      {{#if coste}}<a class="hb-mejorar" data-action="mejorar" data-tipo="atributo" data-clave="{{key}}" title="Subir 1% por {{coste}} PX">+1 · {{coste}} PX</a>{{/if}}
-    </div>
-    {{/each}}
-  </div>
-
   <div class="hb-bloque">
     <h3 class="hb-rotulo">
       Habilidades

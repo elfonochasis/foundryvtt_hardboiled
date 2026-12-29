@@ -11,7 +11,6 @@ Recortadas y pasadas a escala de grises para el sistema.
 | Archivo | Original | Autor | Fuente |
 | --- | --- | --- | --- |
 | `calle-butte-1939.jpg` | *Montana street at night, Butte, Montana*, 1939 | Arthur Rothstein | https://www.loc.gov/item/2017725131/ |
-| `terminal-butte-1939.jpg` | *Night street scene, Butte, Montana* (terminal de autobuses), 1939 — volteada en horizontal | Arthur Rothstein | https://www.loc.gov/item/2017725140/ |
 | `comisaria-1938.jpg` | *Police department, Washington, North Carolina*, 1938 | John Vachon | https://www.loc.gov/item/2017716979/ |
 
 ## Ornamentos — `assets/ornamentos/`

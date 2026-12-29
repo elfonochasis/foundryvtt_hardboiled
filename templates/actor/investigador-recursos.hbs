@@ -1,0 +1,49 @@
+<aside class="hb-recursos">
+  <section class="hb-pv {{#if system.heridas.grave}}grave{{/if}} {{#if system.heridas.moribundo}}moribundo{{/if}}">
+    <h4 class="hb-recurso-titulo">
+      Puntos de vida
+      <label class="hb-ajuste" data-tooltip="Ajuste manual al máximo de PV">aj. <input type="number" name="system.pv.ajuste" value="{{system.pv.ajuste}}"></label>
+    </h4>
+    <div class="hb-pv-cifras">
+      <input class="hb-recurso-cifra" type="number" name="system.pv.value" value="{{system.pv.value}}" aria-label="Puntos de vida actuales">
+      <span class="hb-recurso-de" data-tooltip="{{system.pv.formula}} · dados: {{system.pv.tirada}}{{#if system.pv.ajuste}} · ajuste {{hbSigno system.pv.ajuste}}{{/if}}">/ {{system.pv.max}}</span>
+    </div>
+    <div class="hb-pv-barra"><span style="width:{{system.pv.pct}}%"></span><i style="left:50%"></i></div>
+    <p class="hb-recurso-pie">grave a {{system.pv.mitad}}</p>
+    <input class="hb-pv-rapido" type="text" data-pv-rapido placeholder="−daño / +cura" aria-label="Daño o curación rápidos"
+      data-tooltip="Escribe 7 para restar 7 PV (con parte médico) o +7 para curar. Intro para aplicar." spellcheck="false">
+    <p class="hb-recurso-pie">
+      {{#if system.pv.pendientes}}<a class="hb-enlace" data-action="dadosPV">tirar {{system.pv.pendientes}}d10</a><br>{{/if}}
+      {{#if editable}}<a class="hb-enlace" data-action="reposo" data-tooltip="Curación natural: +1 PV por día (Mayús: +2, bajo cuidados de alguien con Primeros Auxilios)">un día de reposo</a>{{/if}}
+    </p>
+  </section>
+
+  <section>
+    <h4 class="hb-recurso-titulo">Pegada</h4>
+    <span class="hb-recurso-cifra">+{{#if ajustes.ultra}}{{system.pegadaUltra}}{{else}}{{system.pegada}}{{/if}}</span>
+    <p class="hb-recurso-pie"><a class="hb-enlace" data-action="punos">puñetazo</a></p>
+  </section>
+
+  <section data-tooltip="Esprint {{system.esprint}} m · Carrera {{system.carrera}} m/min · Salto {{system.salto}} m · Escalar {{system.escalar}} m · Lanzar {{system.lanzamiento.parabola}} m">
+    <h4 class="hb-recurso-titulo">Movimiento</h4>
+    <span class="hb-recurso-cifra">{{system.movimiento}} <small>m</small></span>
+    {{#if editable}}<p class="hb-recurso-pie"><a class="hb-enlace {{#if fatigado}}alerta{{/if}}" data-action="fatiga" data-tooltip="Tras esprintar: −20% a todo hasta descansar el doble de turnos">{{#if fatigado}}fatigado{{else}}esprintar{{/if}}</a></p>{{/if}}
+  </section>
+
+  {{#if ajustes.limitarDotes}}
+  <section>
+    <h4 class="hb-recurso-titulo">Concentración</h4>
+    <span class="hb-recurso-cifra"><input type="number" name="system.concentracion.value" value="{{system.concentracion.value}}" min="0" aria-label="Concentración"> <small>/ {{system.concentracion.max}}</small></span>
+    <p class="hb-recurso-pie"><a class="hb-enlace" data-action="recuperarConcentracion">nueva partida</a></p>
+  </section>
+  {{/if}}
+
+  {{#if ajustes.moralidad}}
+  <section class="hb-moral">
+    <h4 class="hb-recurso-titulo">Moralidad</h4>
+    <span class="hb-recurso-cifra"><input type="number" name="system.moralidad" value="{{system.moralidad}}" min="0" max="100" aria-label="Moralidad"> <small>· inmoral {{system.inmoralidad}}</small></span>
+    <span class="hb-moral-barra"><span style="width:{{system.moralidad}}%"></span></span>
+    <p class="hb-recurso-pie"><a class="hb-enlace" data-action="tirarMoral" data-clave="moralidad" data-tooltip="Tirada de Moralidad">moral</a> · <a class="hb-enlace" data-action="tirarMoral" data-clave="inmoralidad" data-tooltip="Tirada de Inmoralidad: la tentación">tentación</a></p>
+  </section>
+  {{/if}}
+</aside>

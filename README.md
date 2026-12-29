@@ -22,13 +22,13 @@ Cada commit en `main` publica una release nueva, y Foundry avisa de la actualiza
 
 ---
 
-## El expediente del investigador
+## La hoja del investigador
 
-La hoja imita un expediente policial de los años 30: foto de reseña en blanco y negro (recupera el color al pasar el ratón), cartel con el nombre, atributos en fichas de cartulina y pestañas de carpeta.
+La hoja es un cartel de estreno de cine negro: una calle de 1939 a una tinta tras el nombre, el retrato ladeado saliéndose del marco y los cinco atributos a caballo entre la noche y el papel. Las decisiones de diseño están en [`DESIGN.md`](DESIGN.md).
 
 ![Pestaña Ficha](docs/capturas/hoja-ficha.jpg)
 
-- **Filiación siempre visible**: Puntos de Vida, Pegada, Movimiento, Concentración y Moralidad están en la cabecera y se ven desde cualquier pestaña.
+- **Siempre a la vista**: los Atributos van en el cartel, y Puntos de Vida, Pegada, Movimiento, Concentración y Moralidad en la columna izquierda, desde cualquier pestaña.
 - **Clic en un Atributo o Habilidad** para tirar; **Mayús+clic** tira sin diálogo.
 - **P / S**: clic en la marca para alternar Habilidad principal, secundaria o ninguna. El número rojo indica cuántas de tus Dotes usan esa Habilidad (el tooltip dice cuáles).
 - **Daño o curación rápida**: escribe `7` (resta 7 PV y genera el parte médico) o `+7` (cura) en la casilla de PV y pulsa Intro.
