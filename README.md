@@ -139,6 +139,8 @@ Dentro de Foundry, en **Configurar ajustes → Hardboiled → Soporte y otros si
 - `npm run iconos` regenera los iconos y los retratos por defecto desde game-icons.net (`tools/iconos.mjs` y `tools/retratos.mjs`).
 - Al cargar un mundo, el DJ migra automáticamente los retratos por defecto de versiones anteriores.
 
+Las capturas de `docs/capturas` se generan sin Foundry, con las plantillas reales y los datos de los compendios: `npm install --no-save handlebars jsdom playwright` y `node tools/capturas/capturar.mjs` (Chrome o Chromium; ruta en `CHROME` si no se encuentra). Qué se captura está en `tools/capturas/capturas.config.mjs`.
+
 ## Licencias
 
 Texto del juego © Pedro Gil y Jaime Conill Querol, CC BY-SA 4.0. Iconos de game-icons.net, CC BY 3.0. Tipografías bajo SIL OFL 1.1. Fotografías de 1938–1939 de la Farm Security Administration (Arthur Rothstein y John Vachon, Biblioteca del Congreso de EE. UU., dominio público) y ornamentos art déco de GDJ en Openclipart (CC0); fuentes y fechas en [`assets/CREDITOS.md`](assets/CREDITOS.md). Detalles en [`LICENSE.txt`](LICENSE.txt).

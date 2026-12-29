@@ -2,7 +2,7 @@
   "id": "hardboiled",
   "title": "Hardboiled",
   "type": "system",
-  "description": "Sistema completo para Hardboiled, el juego de rol de investigación noir de Mysterious Milk Productions (The Maltese Falcon System). Fichas, tiradas D100, combate, persecuciones, atención policial y compendios con profesiones, dotes investigativas, armería, equipo y PNJ.",
+  "description": "Investigación noir de los años 30 con The Maltese Falcon System: D100, dotes investigativas, arsenal, persecuciones y atención policial, en una hoja de expediente policial.",
   "version": "1.1.0",
   "authors": [
     {
@@ -221,5 +221,40 @@
   "download": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip",
   "license": "LICENSE.txt",
   "bugs": "https://github.com/elfonochasis/foundryvtt_hardboiled/issues",
-  "readme": "https://github.com/elfonochasis/foundryvtt_hardboiled#readme"
+  "readme": "https://github.com/elfonochasis/foundryvtt_hardboiled#readme",
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg"
+    },
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg",
+      "caption": "Hoja del investigador y tarjetas de chat"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/hoja-ficha.jpg",
+      "caption": "Pestaña Ficha"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/creacion-puntos.jpg",
+      "caption": "Mesa de creación por puntos"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/hoja-dotes.jpg",
+      "caption": "Pestaña Dotes"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/hoja-arsenal.jpg",
+      "caption": "Pestaña Arsenal"
+    }
+  ]
 }
