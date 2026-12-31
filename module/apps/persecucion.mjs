@@ -33,7 +33,7 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
   };
 
   static PARTS = {
-    cuerpo: { template: `${PATH}/templates/apps/persecucion.hbs`, scrollable: [".hb-app-cuerpo"] }
+    cuerpo: { template: `${PATH}/templates/apps/persecucion.hbs`, scrollable: [""] }
   };
 
   static get estado() {

@@ -21,7 +21,7 @@ export class HBAtencionPolicial extends HandlebarsApplicationMixin(ApplicationV2
   };
 
   static PARTS = {
-    cuerpo: { template: `${PATH}/templates/apps/atencion.hbs`, scrollable: [".hb-app-cuerpo"] }
+    cuerpo: { template: `${PATH}/templates/apps/atencion.hbs`, scrollable: [""] }
   };
 
   static get estado() {
