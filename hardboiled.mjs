@@ -21,7 +21,7 @@ import { prepararMensaje } from "./module/dice/listeners.mjs";
 import { control, controlGrupo, conSigno } from "./module/dice/control.mjs";
 import { registrarSoporte } from "./module/soporte.mjs";
 
-registrarSoporte({ id: "hardboiled", tipo: "system", titulo: "Hardboiled", repo: "https://github.com/elfonochasis/foundryvtt_hardboiled" });
+registrarSoporte({ id: "hardboiled", tipo: "system", titulo: "Hardboiled", repo: "https://github.com/elfonochasis/foundryvtt_hardboiled", oficial: true });
 
 /* -------------------------------------------- */
 /*  Inicialización                               */
