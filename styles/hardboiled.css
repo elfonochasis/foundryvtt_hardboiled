@@ -293,7 +293,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
   color: var(--hb-grafito);
   display: block;
   font-family: var(--hb-f-rotulo);
-  font-size: 0.66rem;
+  font-size: max(11px, 0.66rem);
   letter-spacing: 0.18em;
   text-transform: uppercase;
 }
@@ -348,7 +348,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
   color: var(--hb-grafito);
   flex: 0 0 auto;
   font-family: var(--hb-f-rotulo);
-  font-size: 0.66rem;
+  font-size: max(11px, 0.66rem);
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
@@ -516,7 +516,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 }
 .hardboiled .hb-atributo-nombre::after {
   content: "\f6cf";
-  font-family: "Font Awesome 6 Pro", "Font Awesome 6 Free";
+  font-family: var(--font-awesome, "Font Awesome 6 Pro", "Font Awesome 6 Free");
   font-size: 0.7em;
   font-weight: 900;
   margin-left: 5px;
@@ -527,7 +527,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hardboiled .hb-atributo .hb-num-grande { margin: 4px 0 0; }
 .hardboiled .hb-atributo-pista {
   color: var(--hb-grafito);
-  font-size: 0.68rem;
+  font-size: max(11px, 0.68rem);
   font-style: italic;
   line-height: 1.15;
 }
@@ -656,7 +656,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
   text-align: right;
   width: 34px;
 }
-.hardboiled .hb-pct { color: var(--hb-grafito); font-size: 0.8em; }
+.hardboiled .hb-pct { color: var(--hb-grafito); font-size: max(11px, 0.8em); }
 .hardboiled .hb-hab.penalizada .hb-hab-valor { color: var(--hb-rojo); }
 .hardboiled .hb-hab .hb-mejorar { flex: 0 0 auto; }
 
@@ -754,7 +754,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hardboiled .hb-arma-tipo { color: var(--hb-grafito); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; }
 .hardboiled .hb-arma-datos { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 2px 0 0; }
 .hardboiled .hb-arma-datos > div { align-items: baseline; display: flex; gap: 5px; }
-.hardboiled .hb-arma-datos dt { color: var(--hb-grafito); font-family: var(--hb-f-rotulo); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; }
+.hardboiled .hb-arma-datos dt { color: var(--hb-grafito); font-family: var(--hb-f-rotulo); font-size: max(11px, 0.62rem); letter-spacing: 0.14em; text-transform: uppercase; }
 .hardboiled .hb-arma-datos dd { margin: 0; }
 .hardboiled .hb-arma-datos input { text-align: right; width: 30px; }
 .hardboiled .hb-arma-notas { color: var(--hb-grafito); display: block; font-size: 0.7rem; }
@@ -816,7 +816,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
   border-bottom: 1px solid var(--hb-tinta);
   color: var(--hb-grafito);
   font-family: var(--hb-f-rotulo);
-  font-size: 0.64rem;
+  font-size: max(11px, 0.64rem);
   font-weight: 400;
   letter-spacing: 0.14em;
   padding: 2px 4px;
@@ -1013,7 +1013,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 }
 .hardboiled .hb-grupo legend {
   font-family: var(--hb-f-rotulo);
-  font-size: 0.66rem;
+  font-size: max(11px, 0.66rem);
   letter-spacing: 0.16em;
   padding: 0 4px;
   text-transform: uppercase;
@@ -1026,7 +1026,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hardboiled .hb-campo > span {
   color: var(--hb-grafito);
   font-family: var(--hb-f-rotulo);
-  font-size: 0.64rem;
+  font-size: max(11px, 0.64rem);
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
@@ -1085,7 +1085,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 }
 .hb-atencion-relleno { background: var(--hb-tinta); display: block; height: 8px; margin-top: 7px; }
 .hb-atencion-regla i { border-left: 1px solid var(--hb-tinta); bottom: -5px; height: 5px; position: absolute; }
-.hb-atencion-regla i b { font-family: var(--hb-f-maquina); font-size: 9px; font-weight: 400; left: 0; position: absolute; top: 5px; transform: translateX(-50%); }
+.hb-atencion-regla i b { font-family: var(--hb-f-maquina); font-size: 11px; font-weight: 400; left: 0; position: absolute; top: 5px; transform: translateX(-50%); }
 .hb-atencion-regla i:first-of-type b { transform: none; }
 .hb-atencion-regla i:last-of-type b { transform: translateX(-100%); }
 .hb-atencion-cuerpo .hb-botonera { justify-content: flex-start; }
@@ -1155,7 +1155,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
   position: absolute;
   top: 0;
 }
-.hb-pista-meta b { background: #e9dfc6; color: #111; font-family: var(--hb-f-rotulo); font-size: 0.6rem; letter-spacing: 0.14em; padding: 0 4px; position: absolute; text-transform: uppercase; top: -2px; white-space: nowrap; }
+.hb-pista-meta b { background: #e9dfc6; color: #111; font-family: var(--hb-f-rotulo); font-size: max(11px, 0.6rem); letter-spacing: 0.14em; padding: 0 4px; position: absolute; text-transform: uppercase; top: -2px; white-space: nowrap; }
 .hb-pista-meta.escape { border-color: #c2342b; }
 .hb-pista-meta.escape b { background: #c2342b; color: #fff; }
 .hb-pers-nombre { padding-right: 8px; white-space: nowrap; }
@@ -1229,7 +1229,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hb-t-sub {
   color: var(--hb-grafito);
   font-family: var(--hb-f-rotulo);
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -1273,7 +1273,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hb-t-etiqueta {
   color: var(--hb-grafito);
   font-family: var(--hb-f-rotulo);
-  font-size: 9.5px;
+  font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -1295,7 +1295,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hb-t-desglose summary::before {
   content: "\f054";
   display: inline-block;
-  font-family: "Font Awesome 6 Pro", "Font Awesome 6 Free";
+  font-family: var(--font-awesome, "Font Awesome 6 Pro", "Font Awesome 6 Free");
   font-size: 0.75em;
   font-weight: 900;
   margin-right: 5px;
@@ -1318,7 +1318,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hb-t-opuesto-titulo {
   border: none;
   font-family: var(--hb-f-rotulo);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.18em;
   margin: 0 0 4px;
@@ -1350,7 +1350,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
   margin-top: 8px;
 }
 .hb-mensaje .hb-acciones-rival { margin-top: 2px; }
-.hb-mensaje .hb-boton-chat { flex: 1 1 auto; font-size: 10.5px; padding: 4px 7px; }
+.hb-mensaje .hb-boton-chat { flex: 1 1 auto; font-size: 11px; padding: 4px 7px; }
 .hb-acciones-sel { align-items: center; }
 .hb-acciones-sel .hb-t-etiqueta { flex: 0 0 auto; margin-right: 2px; }
 .hb-mensaje .hb-acciones-sel .hb-boton-chat { flex: 0 0 auto; }
@@ -1406,12 +1406,12 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hb-estilo-explosion .hb-t-membrete { background: #6e1612; }
 .hb-tarjeta .hb-grande { font-family: var(--hb-f-maquina); font-size: 26px; line-height: 1.1; margin: 4px 0; }
 .hb-tarjeta .hb-grande small { font-size: 12px; }
-.hb-tarjeta .hb-pie { color: var(--hb-grafito); font-size: 10.5px; }
+.hb-tarjeta .hb-pie { color: var(--hb-grafito); font-size: 11px; }
 .hb-tarjeta .hb-dl { display: grid; gap: 2px 8px; grid-template-columns: max-content 1fr; margin: 4px 0; }
-.hb-tarjeta .hb-dl dt { color: var(--hb-grafito); font-family: var(--hb-f-rotulo); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; }
+.hb-tarjeta .hb-dl dt { color: var(--hb-grafito); font-family: var(--hb-f-rotulo); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
 .hb-tarjeta .hb-dl dd { margin: 0; }
 .hb-t-tabla { border-collapse: collapse; font-size: 11.5px; margin: 2px 0 6px; width: 100%; }
-.hb-t-tabla th { border-bottom: 1px solid var(--hb-tinta); font-family: var(--hb-f-rotulo); font-size: 9.5px; font-weight: 400; letter-spacing: 0.12em; text-align: left; text-transform: uppercase; }
+.hb-t-tabla th { border-bottom: 1px solid var(--hb-tinta); font-family: var(--hb-f-rotulo); font-size: 11px; font-weight: 400; letter-spacing: 0.12em; text-align: left; text-transform: uppercase; }
 .hb-t-tabla td { border-bottom: 1px dotted var(--hb-linea); padding: 1px 2px; }
 .hb-t-tabla tr td:last-child { font-family: var(--hb-f-maquina); text-align: right; }
 .hb-t-tabla thead, .hb-t-tabla tbody tr { background: transparent; }
@@ -1432,7 +1432,7 @@ body.hb-noir .app.window-app > .window-header .window-title {
 .hb-naipe img { height: 100%; width: 100%; }
 .hb-naipe.comodin { box-shadow: 0 0 0 2px var(--hb-rojo); }
 .hb-ini-nombre { display: flex; flex: 1 1 auto; flex-direction: column; font-family: var(--hb-f-maquina); }
-.hb-ini-nombre small { color: var(--hb-rojo); font-family: var(--hb-f-texto); font-size: 10.5px; }
+.hb-ini-nombre small { color: var(--hb-rojo); font-family: var(--hb-f-texto); font-size: 11px; }
 .hb-ini-valor { font-family: var(--hb-f-maquina); font-size: 18px; }
 .hb-ini-tirada { font-family: var(--hb-f-maquina); min-width: 58px; }
 
@@ -1706,7 +1706,7 @@ body.hb-noir .chat-message:not(.hb-mensaje) .message-content a { color: var(--hb
 .hardboiled .hb-hab-dotes {
   color: var(--hb-rojo);
   font-family: var(--hb-f-maquina);
-  font-size: 0.62rem;
+  font-size: max(11px, 0.62rem);
   font-style: normal;
   margin-left: 2px;
 }
@@ -1734,7 +1734,7 @@ body.hb-noir .chat-message:not(.hb-mensaje) .message-content a { color: var(--hb
 .hardboiled .hb-aviso-mesa { color: var(--hb-rojo); font-size: 0.75rem; margin: 0; }
 
 .hardboiled .hb-pv-titulo { align-items: baseline; display: flex; justify-content: space-between; }
-.hardboiled .hb-pv-titulo .hb-ajuste { color: var(--hb-grafito); font-size: 0.66rem; margin: 0; }
+.hardboiled .hb-pv-titulo .hb-ajuste { color: var(--hb-grafito); font-size: max(11px, 0.66rem); margin: 0; }
 
 .hb-sello-conf { left: 52px; top: 226px; transform: rotate(-8deg); }
 .hb-sello-conf { top: 200px; z-index: 3; }
@@ -1783,7 +1783,7 @@ body.hb-noir .chat-message:not(.hb-mensaje) .message-content a { color: var(--hb
   bottom: 3px;
   color: rgba(240, 232, 212, 0.55);
   font-family: var(--hb-f-maquina);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   pointer-events: none;
   position: absolute;
@@ -1814,7 +1814,7 @@ body.hb-noir .chat-message:not(.hb-mensaje) .message-content a { color: var(--hb
   width: 46px;
 }
 .hb-copia img { aspect-ratio: 390 / 492; display: block; filter: contrast(1.05) sepia(0.15); object-fit: cover; width: 100%; }
-.hb-copia figcaption { color: var(--hb-grafito); font-family: var(--hb-f-maquina); font-size: 9px; margin-top: 3px; text-align: center; }
+.hb-copia figcaption { color: var(--hb-grafito); font-family: var(--hb-f-maquina); font-size: 11px; margin-top: 3px; text-align: center; }
 
 /* --------------------------------------------------------------------------
    Cartel de estreno del investigador
@@ -1941,7 +1941,7 @@ body.hb-noir .chat-message:not(.hb-mensaje) .message-content a { color: var(--hb
   width: 100%;
 }
 .hardboiled .hb-estreno .hb-estreno-atributo input:focus { background: rgba(29, 27, 24, 0.06); }
-.hb-estreno-atributo .hb-mejorar { font-size: 0.66rem; }
+.hb-estreno-atributo .hb-mejorar { font-size: max(11px, 0.66rem); }
 .hb-estreno-atributo.penalizado { background: repeating-linear-gradient(-45deg, rgba(157, 31, 26, 0.1) 0 6px, transparent 6px 12px), var(--hb-papel-claro); }
 .hb-estreno .hb-estreno-atributo.penalizado input { color: var(--hb-rojo); }
 
@@ -1976,7 +1976,7 @@ body.hb-noir .chat-message:not(.hb-mensaje) .message-content a { color: var(--hb
 
 @container (max-width: 760px) {
   .hb-estreno-filiacion { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .hb-estreno-atributo > a:first-child { font-size: 0.6rem; letter-spacing: 0.08em; }
+  .hb-estreno-atributo > a:first-child { font-size: max(11px, 0.6rem); letter-spacing: 0.08em; }
 }
 
 /* --------------------------------------------------------------------------
