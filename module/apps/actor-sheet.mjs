@@ -1,6 +1,7 @@
 import { HB, PATH, SYSTEM_ID, costeProgresion, normalizar } from "../config.mjs";
 import { t, registraDatos } from "../i18n.mjs";
 
+import { delFormulario } from "../guardado.mjs";
 const { HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
@@ -19,6 +20,8 @@ function expediente(id) {
 /* ============================================ */
 
 class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
 
   static DEFAULT_OPTIONS = {
     classes: ["hardboiled", "hb-hoja"],

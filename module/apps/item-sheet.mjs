@@ -1,6 +1,7 @@
 import { HB, PATH } from "../config.mjs";
 import { t, registraDatos } from "../i18n.mjs";
 
+import { delFormulario } from "../guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ItemSheetV2 } = foundry.applications.sheets;
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
@@ -17,6 +18,8 @@ const ETIQUETAS = {
 };
 
 export class HBItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
 
   static DEFAULT_OPTIONS = {
     classes: ["hardboiled", "hb-hoja", "hb-objeto"],
