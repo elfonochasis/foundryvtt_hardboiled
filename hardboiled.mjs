@@ -178,7 +178,7 @@ function registrarHelpers() {
   Handlebars.registerHelper("hbIgual", (a, b) => a === b);
   Handlebars.registerHelper("hbAbs", n => Math.abs(Number(n) || 0));
   Handlebars.registerHelper("hbMayor", (a, b) => Number(a) > Number(b));
-  Handlebars.registerHelper("hbRango", n => Array.from({ length: Number(n) || 0 }, (_, i) => i));
+  Handlebars.registerHelper("hbRango", n => Array.from({ length: Math.min(200, Number(n) || 0) }, (_, i) => i));
   Handlebars.registerHelper("hbDecenas", n => String(Math.floor((Number(n) || 0) / 10) % 10));
   Handlebars.registerHelper("hbUnidades", n => String((Number(n) || 0) % 10));
   Handlebars.registerHelper("hbDosCifras", n => {

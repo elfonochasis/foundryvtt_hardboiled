@@ -174,7 +174,7 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   _datosArma(i) {
     const s = i.system;
     const balas = s.municion.max > 0 && s.municion.max <= 40
-      ? Array.from({ length: s.municion.max }, (_, n) => n < s.municion.value)
+      ? Array.from({ length: Math.min(200, s.municion.max) }, (_, n) => n < s.municion.value)
       : null;
     return {
       id: i.id, nombre: i.name, img: i.img,
