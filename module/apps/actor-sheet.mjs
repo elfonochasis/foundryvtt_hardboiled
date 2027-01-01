@@ -1,4 +1,5 @@
 import { HB, PATH, SYSTEM_ID, costeProgresion, normalizar } from "../config.mjs";
+import { t, registraDatos } from "../i18n.mjs";
 
 const { HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
@@ -156,7 +157,7 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       dotes,
       profesion,
       explosivos: (items.explosivo ?? []).map(i => ({ id: i.id, nombre: i.name, img: i.img, cantidad: i.system.cantidad, resumen: `${i.system.radioPrincipal} m · ${i.system.danioPrincipal || "—"}` })),
-      venenos: (items.veneno ?? []).map(i => ({ id: i.id, nombre: i.name, img: i.img, cantidad: i.system.cantidad, resumen: `Vigor ${i.system.modVigor ? (i.system.modVigor > 0 ? "+" : "") + i.system.modVigor + "%" : "±0"}` })),
+      venenos: (items.veneno ?? []).map(i => ({ id: i.id, nombre: i.name, img: i.img, cantidad: i.system.cantidad, resumen: t("hardboiled.UI.VigorP", { p: i.system.modVigor ? (i.system.modVigor > 0 ? "+" : "") + i.system.modVigor + "%" : "±0" }) })),
       equipo: (items.equipo ?? []).map(i => ({ id: i.id, nombre: i.name, img: i.img, cantidad: i.system.cantidad, peso: i.system.peso, coste: i.system.coste, notas: i.system.notas })),
       armaduras: (items.armadura ?? []).map(i => ({ id: i.id, nombre: i.name, img: i.img, rd: i.system.rd, equipada: i.system.equipada })),
       vehiculos: (items.vehiculo ?? []).map(i => ({ id: i.id, nombre: i.name, img: i.img, maniobra: i.system.maniobra, velocidad: i.system.velocidad })),
@@ -317,7 +318,7 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     await item.update({ "system.municion.value": item.system.municion.max });
     ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this.actor }),
-      content: `<div class="hb-linea-accion"><strong>${this.actor.name}</strong> recarga ${item.name}. <em>Acción simple.</em></div>`
+      content: `<div class="hb-linea-accion"><strong>${this.actor.name}</strong> ${t("hardboiled.UI.RecargaName", { name: item.name })} <em>${t("hardboiled.UI.AccionSimple")}</em></div>`
     });
   }
 
@@ -327,7 +328,7 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     await item.update({ "system.encasquillada": false });
     ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this.actor }),
-      content: `<div class="hb-linea-accion"><strong>${this.actor.name}</strong> desencasquilla ${item.name}. <em>Acción simple y acción compleja.</em></div>`
+      content: `<div class="hb-linea-accion"><strong>${this.actor.name}</strong> ${t("hardboiled.UI.DesencasquillaName", { name: item.name })} <em>${t("hardboiled.UI.AccionSimpleYAccionCompleja")}</em></div>`
     });
   }
 
@@ -348,17 +349,17 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const item = this._item(target);
     if (!item) return;
     const ok = await DialogV2.confirm({
-      window: { title: "Destruir prueba" },
+      window: { title: t("hardboiled.UI.DestruirPrueba") },
       classes: ["hardboiled", "hb-dialogo"],
-      content: `<p class="hb-dialogo-texto">¿Eliminar <strong>${item.name}</strong> del expediente?</p>`
+      content: `<p class="hb-dialogo-texto">${t("hardboiled.UI.Eliminar2")} <strong>${item.name}</strong> ${t("hardboiled.UI.DelExpediente")}</p>`
     });
     if (ok) return item.delete();
   }
 
   static async #crearItem(event, target) {
     const tipo = target.dataset.tipo;
-    const nombres = { arma: "Arma nueva", dote: "Dote nueva", equipo: "Objeto nuevo", explosivo: "Explosivo", veneno: "Veneno", armadura: "Protección", vehiculo: "Vehículo" };
-    const datos = { name: nombres[tipo] ?? "Nuevo", type: tipo };
+    const nombres = { arma: t("hardboiled.UI.ArmaNueva"), dote: t("hardboiled.UI.DoteNueva"), equipo: t("hardboiled.UI.ObjetoNuevo"), explosivo: t("hardboiled.UI.Explosivo"), veneno: t("hardboiled.UI.Veneno"), armadura: t("hardboiled.UI.Proteccion"), vehiculo: t("hardboiled.UI.Vehiculo") };
+    const datos = { name: nombres[tipo] ?? t("hardboiled.UI.Nuevo"), type: tipo };
     if (tipo === "arma" && target.dataset.subtipo) datos.system = { tipo: target.dataset.subtipo };
     const [item] = await this.actor.createEmbeddedDocuments("Item", [datos]);
     return item?.sheet.render({ force: true });
@@ -368,9 +369,9 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const actor = this.actor;
     let edad = actor.system.edad ?? null;
     const ok = await DialogV2.confirm({
-      window: { title: "Generar Atributos" },
+      window: { title: t("hardboiled.UI.GenerarAtributos") },
       classes: ["hardboiled", "hb-dialogo"],
-      content: `<p class="hb-dialogo-texto">Se tirarán Vigor, Destreza, Perspicacia, Carisma y Suerte${actor.type === "investigador" ? ` (${HB.edades[edad]})` : " con la tabla de personajes secundarios"}, y los Puntos de Vida. Los valores actuales se sustituirán.</p>`
+      content: `<p class="hb-dialogo-texto">${t("hardboiled.UI.SeTiraranVigorDestrezaPerspicaciaCarisma", { p: actor.type === "investigador" ? ` (${HB.edades[edad]})` : t("hardboiled.UI.ConLaTablaDePersonajesSecundarios") })}</p>`
     });
     if (ok) return actor.generarAtributos({ edad });
   }
@@ -395,16 +396,16 @@ class HBActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   static async #reposo(event) {
     const pv = this.actor.system.pv;
-    if (pv.value <= 0) return ui.notifications.warn("Un personaje moribundo necesita atención médica, no reposo.");
+    if (pv.value <= 0) return ui.notifications.warn(t("hardboiled.UI.UnPersonajeMoribundoNecesitaAtencionMedi"));
     const curado = await this.actor.curar(event.shiftKey ? 2 : 1);
-    if (curado) ui.notifications.info(`${this.actor.name} recupera ${curado} PV con un día de reposo.`);
+    if (curado) ui.notifications.info(t("hardboiled.UI.NameRecuperaCuradoPvConUn", { name: this.actor.name, curado }));
   }
 
   static async #porPuntos() {
     const ok = await DialogV2.confirm({
-      window: { title: "Creación por puntos" },
+      window: { title: t("hardboiled.UI.CreacionPorPuntos") },
       classes: ["hardboiled", "hb-dialogo"],
-      content: `<p class="hb-dialogo-texto">Los Atributos empiezan en 25%, las Habilidades principales en 45% y las secundarias en 20%. Reparte 150 puntos entre Atributos (la Suerte cuesta el doble y no pasa de 50%), 125 entre principales y 250 entre secundarias. ${this.actor.system.profesion ? "" : "<strong>Asigna antes una profesión.</strong>"}</p>`
+      content: `<p class="hb-dialogo-texto">${t("hardboiled.UI.LosAtributosEmpiezanEn25Las", { p: this.actor.system.profesion ? "" : `<strong>${t("hardboiled.UI.AsignaAntesUnaProfesion")}</strong>` })}</p>`
     });
     if (ok) return this.actor.creacionPorPuntos();
   }
@@ -487,7 +488,7 @@ export class HBInvestigadorSheet extends HBActorSheet {
       valor: s.nivel,
       siguiente: sig ? sig.px : null,
       pct: sig ? Math.clamp((s.px.total - actual.px) / (sig.px - actual.px), 0, 1) * 100 : 100,
-      beneficios: sig ? [sig.atributos && `+${sig.atributos} Atributos`, sig.habilidades && `+${sig.habilidades} Habilidades`, sig.dotes && `+${sig.dotes} Dote`].filter(Boolean).join(" · ") : "Nivel máximo"
+      beneficios: sig ? [sig.atributos && `+${sig.atributos} Atributos`, sig.habilidades && `+${sig.habilidades} Habilidades`, sig.dotes && `+${sig.dotes} Dote`].filter(Boolean).join(" · ") : t("hardboiled.UI.NivelMaximo")
     };
     context.edades = HB.edades;
     context.sinAtributos = Object.values(s.atributos).every(a => a.value === 50 || a.value === 25);
@@ -534,3 +535,5 @@ export class HBPnjSheet extends HBActorSheet {
     return context;
   }
 }
+
+registraDatos({ HBInvestigadorSheet_TABS: HBInvestigadorSheet.TABS });

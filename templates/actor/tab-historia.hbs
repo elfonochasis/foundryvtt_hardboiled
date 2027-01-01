@@ -1,31 +1,31 @@
 <section class="tab hb-tab {{tab.cssClass}}" data-group="primary" data-tab="historia">
   <div class="hb-renglon hb-renglon-solo">
-    <label>Señas particulares</label>
-    <input type="text" name="system.detalles.apariencia" value="{{system.detalles.apariencia}}" placeholder="Cicatriz en la ceja izquierda, gabardina gris…">
+    <label>{{localize "hardboiled.UI.SenasParticulares"}}</label>
+    <input type="text" name="system.detalles.apariencia" value="{{system.detalles.apariencia}}" placeholder="{{localize "hardboiled.UI.CicatrizEnLaCejaIzquierdaGabardina"}}">
   </div>
 
   {{#if ajustes.virtudesVicios}}
   <div class="hb-virtudes">
     <div>
-      <h3 class="hb-rotulo">Virtudes <span class="hb-rotulo-nota">hasta {{virtudesMax}} (una por cada 30% de Moralidad)</span></h3>
-      <textarea name="system.virtudes" rows="3" placeholder="Una por línea">{{system.virtudes}}</textarea>
+      <h3 class="hb-rotulo">{{localize "hardboiled.UI.Virtudes"}} <span class="hb-rotulo-nota">{{localize "hardboiled.UI.HastaVirtudesmaxUnaPorCada30" virtudesMax=virtudesMax}}</span></h3>
+      <textarea name="system.virtudes" rows="3" placeholder="{{localize "hardboiled.UI.UnaPorLinea"}}">{{system.virtudes}}</textarea>
     </div>
     <div>
-      <h3 class="hb-rotulo">Vicios <span class="hb-rotulo-nota">hasta {{viciosMax}} (uno por cada 30% de Inmoralidad)</span></h3>
-      <textarea name="system.vicios" rows="3" placeholder="Uno por línea">{{system.vicios}}</textarea>
+      <h3 class="hb-rotulo">{{localize "hardboiled.UI.Vicios"}} <span class="hb-rotulo-nota">{{localize "hardboiled.UI.HastaViciosmaxUnoPorCada30" viciosMax=viciosMax}}</span></h3>
+      <textarea name="system.vicios" rows="3" placeholder="{{localize "hardboiled.UI.UnoPorLinea"}}">{{system.vicios}}</textarea>
     </div>
   </div>
   {{/if}}
 
   <div class="hb-bloque hb-editor">
-    <h3 class="hb-rotulo">Antecedentes</h3>
+    <h3 class="hb-rotulo">{{localize "hardboiled.UI.Antecedentes"}}</h3>
     {{#if editable}}
     <prose-mirror name="system.biografia" value="{{system.biografia}}" data-document-uuid="{{actor.uuid}}" toggled>{{{biografiaHTML}}}</prose-mirror>
     {{else}}<div class="hb-texto">{{{biografiaHTML}}}</div>{{/if}}
   </div>
 
   <div class="hb-bloque hb-editor">
-    <h3 class="hb-rotulo">Libreta de notas <span class="hb-rotulo-nota">Pistas, nombres, direcciones</span></h3>
+    <h3 class="hb-rotulo">{{localize "hardboiled.UI.LibretaDeNotas"}} <span class="hb-rotulo-nota">{{localize "hardboiled.UI.PistasNombresDirecciones"}}</span></h3>
     {{#if editable}}
     <prose-mirror name="system.notas" value="{{system.notas}}" data-document-uuid="{{actor.uuid}}" toggled>{{{notasHTML}}}</prose-mirror>
     {{else}}<div class="hb-texto">{{{notasHTML}}}</div>{{/if}}

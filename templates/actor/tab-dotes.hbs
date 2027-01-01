@@ -3,13 +3,13 @@
   <div class="hb-bloque hb-profesion">
     <h3 class="hb-rotulo">
       {{profesion.nombre}}
-      <span class="hb-rotulo-nota">Dotes de la profesión · escoge {{profesion.numDotes}} · llevas {{profesion.dotesElegidas}}</span>
+      <span class="hb-rotulo-nota">{{localize "hardboiled.UI.DotesDeLaProfesionEscogeNumdotes" numDotes=profesion.numDotes dotesElegidas=profesion.dotesElegidas}}</span>
     </h3>
     {{#if profesion.eleccion}}<p class="hb-nota-maquina">{{profesion.eleccion}}</p>{{/if}}
     <ul class="hb-etiquetas">
       {{#each profesion.dotes}}
       <li class="hb-etiqueta {{#if tiene}}tiene{{/if}}">
-        {{#if tiene}}{{nombre}}{{else}}<a data-action="anadirDote" data-nombre="{{nombre}}" title="Añadir al expediente">{{nombre}}</a>{{/if}}
+        {{#if tiene}}{{nombre}}{{else}}<a data-action="anadirDote" data-nombre="{{nombre}}" title="{{localize "hardboiled.UI.AnadirAlExpediente"}}">{{nombre}}</a>{{/if}}
       </li>
       {{/each}}
     </ul>
@@ -18,11 +18,11 @@
 
   <div class="hb-bloque">
     <h3 class="hb-rotulo">
-      Dotes Investigativas
-      <span class="hb-rotulo-nota">Éxito automático si buscas en el lugar adecuado</span>
+      {{localize "hardboiled.UI.DotesInvestigativas"}}
+      <span class="hb-rotulo-nota">{{localize "hardboiled.UI.ExitoAutomaticoSiBuscasEnEl"}}</span>
       {{#if editable}}
-      <a class="hb-rotulo-accion" data-action="abrirCompendio" data-pack="dotes" title="Abrir el compendio"><i class="fa-solid fa-book-open"></i></a>
-      <a class="hb-rotulo-accion" data-action="crearItem" data-tipo="dote" title="Crear Dote"><i class="fa-solid fa-plus"></i></a>
+      <a class="hb-rotulo-accion" data-action="abrirCompendio" data-pack="dotes" title="{{localize "hardboiled.UI.AbrirElCompendio"}}"><i class="fa-solid fa-book-open"></i></a>
+      <a class="hb-rotulo-accion" data-action="crearItem" data-tipo="dote" title="{{localize "hardboiled.UI.CrearDote"}}"><i class="fa-solid fa-plus"></i></a>
       {{/if}}
     </h3>
     {{#if dotes.length}}
@@ -35,15 +35,15 @@
           <span class="hb-ficha-dote-habs">
             {{#each habilidades}}{{label}} {{valor}}%{{#unless @last}} · {{/unless}}{{/each}}
           </span>
-          {{#if resiste}}<span class="hb-ficha-dote-resiste">Resiste con {{resiste}}</span>{{/if}}
+          {{#if resiste}}<span class="hb-ficha-dote-resiste">{{localize "hardboiled.UI.ResisteConResiste" resiste=resiste}}</span>{{/if}}
         </div>
-        <button type="button" class="hb-boton-sello" data-action="usarItem" title="Usar la Dote">Pista</button>
-        {{#if @root.editable}}<a class="hb-x" data-action="borrarItem" title="Eliminar"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+        <button type="button" class="hb-boton-sello" data-action="usarItem" title="{{localize "hardboiled.UI.UsarLaDote"}}">{{localize "hardboiled.UI.Pista"}}</button>
+        {{#if @root.editable}}<a class="hb-x" data-action="borrarItem" title="{{localize "hardboiled.UI.Eliminar"}}"><i class="fa-solid fa-xmark"></i></a>{{/if}}
       </li>
       {{/each}}
     </ul>
     {{else}}
-    <p class="hb-vacio-bloque">Sin Dotes. Arrastra Dotes desde el compendio o elígelas de la lista de la profesión.</p>
+    <p class="hb-vacio-bloque">{{localize "hardboiled.UI.SinDotesArrastraDotesDesdeEl"}}</p>
     {{/if}}
   </div>
 </section>

@@ -1,4 +1,5 @@
 import { HB } from "../config.mjs";
+import { t } from "../i18n.mjs";
 
 const fields = foundry.data.fields;
 
@@ -77,7 +78,7 @@ export class DoteData extends HBItemData {
       resiste: listaHabilidades(),
       accion: new fields.StringField({
         required: true, blank: true, initial: "",
-        choices: { "": "Ninguna", medicina: "Curación (Medicina)", hipnosis: "Hipnosis", idiomas: "Idiomas" }
+        choices: { "": t("hardboiled.UI.Ninguna"), medicina: t("hardboiled.UI.CuracionMedicina"), hipnosis: t("hardboiled.UI.Hipnosis"), idiomas: t("hardboiled.UI.Idiomas") }
       }),
       idiomas: texto()
     };

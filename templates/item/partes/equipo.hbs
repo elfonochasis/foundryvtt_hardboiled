@@ -1,22 +1,22 @@
 <div class="hb-renglones">
   <div class="hb-renglon hb-renglon-ancho">
-    <label>Categoría</label>
+    <label>{{localize "hardboiled.UI.Categoria"}}</label>
     <select name="system.categoria">{{selectOptions config.categoriasEquipo selected=system.categoria}}</select>
   </div>
   <div class="hb-renglon">
-    <label>Cantidad</label>
+    <label>{{localize "hardboiled.UI.Cantidad"}}</label>
     <input type="number" name="system.cantidad" value="{{system.cantidad}}" min="0">
   </div>
   <div class="hb-renglon">
-    <label>Peso (kg)</label>
+    <label>{{localize "hardboiled.UI.PesoKg2"}}</label>
     <input type="number" name="system.peso" value="{{system.peso}}" min="0" step="0.05">
   </div>
   <div class="hb-renglon">
-    <label>Coste ($)</label>
+    <label>{{localize "hardboiled.UI.Coste2"}}</label>
     <input type="text" name="system.coste" value="{{system.coste}}">
   </div>
   <div class="hb-renglon hb-renglon-ancho">
-    <label>Notas</label>
+    <label>{{localize "hardboiled.UI.Notas"}}</label>
     <input type="text" name="system.notas" value="{{system.notas}}">
   </div>
 </div>

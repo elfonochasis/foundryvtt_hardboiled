@@ -1,14 +1,14 @@
 <article class="hb-tarjeta hb-parte">
   <header class="hb-t-membrete">
-    <span>Parte médico</span>
+    <span>{{localize "hardboiled.UI.ParteMedico"}}</span>
     <span>{{actor.nombre}}</span>
   </header>
   <div class="hb-parte-cifras">
     <span class="hb-parte-menos">−{{cantidad}}</span>
-    <span class="hb-parte-pv">{{antes}} → <strong>{{despues}}</strong> / {{max}} PV</span>
+    <span class="hb-parte-pv">{{antes}} → <strong>{{despues}}</strong> {{localize "hardboiled.UI.MaxPv" max=max}}</span>
   </div>
   <div class="hb-pv-barra"><span style="width:{{pct}}%"></span><i style="left:50%"></i></div>
-  {{#if origen}}<p class="hb-t-pie">Causa: {{origen}}</p>{{/if}}
+  {{#if origen}}<p class="hb-t-pie">{{localize "hardboiled.UI.CausaOrigen" origen=origen}}</p>{{/if}}
   {{#each eventos}}
   <div class="hb-parte-evento">
     <span class="hb-sello mini rojo">{{titulo}}</span>
@@ -20,7 +20,7 @@
     {{#each botones}}
     <button type="button" class="hb-boton-chat" data-action="{{accion}}" {{#each datos}}data-{{@key}}="{{this}}" {{/each}}>{{label}}</button>
     {{/each}}
-    <button type="button" class="hb-boton-chat secundario" data-action="hb-muerte" data-actor="{{actor.uuid}}">Marcar muerto</button>
+    <button type="button" class="hb-boton-chat secundario" data-action="hb-muerte" data-actor="{{actor.uuid}}">{{localize "hardboiled.UI.MarcarMuerto"}}</button>
   </div>
   {{/if}}
 </article>

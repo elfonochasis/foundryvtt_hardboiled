@@ -1,97 +1,97 @@
 <div class="hb-renglones">
   <div class="hb-renglon hb-renglon-ancho">
-    <label>Tipo</label>
+    <label>{{localize "hardboiled.UI.Tipo"}}</label>
     <select name="system.tipo">{{selectOptions config.tiposArma selected=system.tipo}}</select>
   </div>
   <div class="hb-renglon">
-    <label>Daño</label>
+    <label>{{localize "hardboiled.UI.Dano"}}</label>
     <input type="text" name="system.danio" value="{{system.danio}}" placeholder="3d10+2">
   </div>
   {{#if cuerpo}}
   <div class="hb-renglon">
-    <label>Alcance (m)</label>
+    <label>{{localize "hardboiled.UI.AlcanceM"}}</label>
     <input type="number" name="system.alcanceCuerpo" value="{{system.alcanceCuerpo}}" min="1">
   </div>
   <div class="hb-renglon">
-    <label>Parada</label>
+    <label>{{localize "hardboiled.UI.Parada"}}</label>
     <input type="number" name="system.parada" value="{{system.parada}}">
   </div>
   <div class="hb-renglon">
-    <label>Dos manos</label>
+    <label>{{localize "hardboiled.UI.DosManos"}}</label>
     <input type="checkbox" name="system.dosManos" {{checked system.dosManos}}>
   </div>
   {{else}}
   <div class="hb-renglon">
-    <label>Bocajarro (m)</label>
+    <label>{{localize "hardboiled.UI.BocajarroM"}}</label>
     <input type="number" name="system.bocajarro" value="{{system.bocajarro}}" min="0">
   </div>
   <div class="hb-renglon">
-    <label>Alcance (m)</label>
+    <label>{{localize "hardboiled.UI.AlcanceM"}}</label>
     <input type="number" name="system.alcance" value="{{system.alcance}}" min="0">
   </div>
   {{/if}}
   {{#if fuego}}
   <div class="hb-renglon">
-    <label>Munición</label>
+    <label>{{localize "hardboiled.UI.Municion"}}</label>
     <input type="number" name="system.municion.value" value="{{system.municion.value}}" min="0" class="hb-corto">
     <span>/</span>
     <input type="number" name="system.municion.max" value="{{system.municion.max}}" min="0" class="hb-corto">
   </div>
   <div class="hb-renglon">
-    <label>Cargadores</label>
+    <label>{{localize "hardboiled.UI.Cargadores"}}</label>
     <input type="text" name="system.municion.texto" value="{{system.municion.texto}}" placeholder="20 o 30">
   </div>
   <div class="hb-renglon hb-renglon-ancho">
-    <label>Cadencia (CdF)</label>
-    <input type="number" name="system.cdf.corta" value="{{system.cdf.corta}}" min="0" class="hb-corto" title="Ráfaga corta">
+    <label>{{localize "hardboiled.UI.CadenciaCdf"}}</label>
+    <input type="number" name="system.cdf.corta" value="{{system.cdf.corta}}" min="0" class="hb-corto" title="{{localize "hardboiled.UI.RafagaCorta"}}">
     <span>/</span>
-    <input type="number" name="system.cdf.media" value="{{system.cdf.media}}" min="0" class="hb-corto" title="Ráfaga media">
+    <input type="number" name="system.cdf.media" value="{{system.cdf.media}}" min="0" class="hb-corto" title="{{localize "hardboiled.UI.RafagaMedia"}}">
     <span>/</span>
-    <input type="number" name="system.cdf.vaciar" value="{{system.cdf.vaciar}}" min="0" class="hb-corto" title="Vaciar el cargador">
+    <input type="number" name="system.cdf.vaciar" value="{{system.cdf.vaciar}}" min="0" class="hb-corto" title="{{localize "hardboiled.UI.VaciarElCargador"}}">
   </div>
   <div class="hb-renglon">
-    <label>Se encasquilla con</label>
+    <label>{{localize "hardboiled.UI.SeEncasquillaCon"}}</label>
     <input type="number" name="system.encasquilla" value="{{system.encasquilla}}" min="1" max="101" class="hb-corto">
   </div>
   <div class="hb-renglon">
-    <label>Encasquillada</label>
+    <label>{{localize "hardboiled.UI.Encasquillada"}}</label>
     <input type="checkbox" name="system.encasquillada" {{checked system.encasquillada}}>
   </div>
   <div class="hb-renglon">
-    <label>−1d10 cada (m)</label>
-    <input type="number" name="system.reduccion" value="{{system.reduccion}}" min="0" class="hb-corto" title="Solo escopetas; 0 = sin reducción">
+    <label>{{localize "hardboiled.UI.N1d10CadaM"}}</label>
+    <input type="number" name="system.reduccion" value="{{system.reduccion}}" min="0" class="hb-corto" title="{{localize "hardboiled.UI.SoloEscopetas0SinReduccion"}}">
   </div>
   <div class="hb-renglon">
-    <label>Doble cañón</label>
+    <label>{{localize "hardboiled.UI.DobleCanon"}}</label>
     <input type="checkbox" name="system.dobleCanon" {{checked system.dobleCanon}}>
   </div>
   {{/if}}
   <div class="hb-renglon">
-    <label>Ocultar</label>
+    <label>{{localize "hardboiled.UI.Ocultar"}}</label>
     <input type="number" name="system.ocultar" value="{{system.ocultar}}" class="hb-corto">
   </div>
   <div class="hb-renglon">
-    <label>Penalizador</label>
-    <input type="number" name="system.penalizador" value="{{system.penalizador}}" class="hb-corto" title="Modificador fijo al usarla">
+    <label>{{localize "hardboiled.UI.Penalizador"}}</label>
+    <input type="number" name="system.penalizador" value="{{system.penalizador}}" class="hb-corto" title="{{localize "hardboiled.UI.ModificadorFijoAlUsarla"}}">
   </div>
   <div class="hb-renglon">
-    <label>Coste ($)</label>
+    <label>{{localize "hardboiled.UI.Coste2"}}</label>
     <input type="text" name="system.coste" value="{{system.coste}}">
   </div>
   <div class="hb-renglon">
-    <label>Peso (kg)</label>
+    <label>{{localize "hardboiled.UI.PesoKg2"}}</label>
     <input type="number" name="system.peso" value="{{system.peso}}" min="0" step="0.1">
   </div>
   <div class="hb-renglon">
-    <label>Año</label>
+    <label>{{localize "hardboiled.UI.Ano"}}</label>
     <input type="text" name="system.anio" value="{{system.anio}}">
   </div>
   <div class="hb-renglon">
-    <label>Empuñada</label>
+    <label>{{localize "hardboiled.UI.Empunada"}}</label>
     <input type="checkbox" name="system.equipada" {{checked system.equipada}}>
   </div>
   <div class="hb-renglon hb-renglon-ancho">
-    <label>Notas</label>
+    <label>{{localize "hardboiled.UI.Notas"}}</label>
     <input type="text" name="system.notas" value="{{system.notas}}">
   </div>
 </div>

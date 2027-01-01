@@ -1,4 +1,5 @@
 import { PATH } from "../config.mjs";
+import { t } from "../i18n.mjs";
 
 const IMAGENES = {
   profesion: "item-profesion",
@@ -34,7 +35,7 @@ export class HBItem extends Item {
   /** Acción principal del objeto desde la hoja o una macro. */
   async usar() {
     const actor = this.actor;
-    if (!actor) return ui.notifications.warn("El objeto debe estar en posesión de un personaje.");
+    if (!actor) return ui.notifications.warn(t("hardboiled.UI.ElObjetoDebeEstarEnPosesion"));
     switch (this.type) {
       case "arma": return actor.atacar(this);
       case "dote": return actor.usarDote(this);

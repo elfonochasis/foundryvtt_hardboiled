@@ -2,6 +2,7 @@ import { SYSTEM_ID, PATH } from "../config.mjs";
 
 const { renderTemplate } = foundry.applications.handlebars;
 import { aplicarModo, visibilidadDados } from "./modos.mjs";
+import { t as tr } from "../i18n.mjs";
 
 export const SOCKET = `system.${SYSTEM_ID}`;
 
@@ -57,7 +58,7 @@ export function registrarAccionGM(nombre, fn) {
 export async function ejecutarComoGM(nombre, payload, puedeLocal = false) {
   if (puedeLocal || game.user.isGM) return manejadores[nombre]?.(payload);
   if (!game.users.activeGM) {
-    ui.notifications.warn("Hace falta un Director de Juego conectado para resolver esta acción.");
+    ui.notifications.warn(tr("hardboiled.UI.HaceFaltaUnDirectorDeJuego"));
     return null;
   }
   game.socket.emit(SOCKET, { accion: nombre, payload, userId: game.user.id });

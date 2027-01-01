@@ -1,6 +1,6 @@
 <article class="hb-tarjeta hb-pista">
   <header class="hb-t-membrete">
-    <span>Pista</span>
+    <span>{{localize "hardboiled.UI.Pista"}}</span>
     <span>{{actor.nombre}}</span>
   </header>
   <div class="hb-pista-cuerpo">
@@ -11,14 +11,14 @@
         {{#each habilidades}}{{label}} {{valor}}%{{#unless @last}} · {{/unless}}{{/each}}
       </span>
     </div>
-    {{#if sinTirada}}<span class="hb-sello verde">Obtenida</span>{{/if}}
+    {{#if sinTirada}}<span class="hb-sello verde">{{localize "hardboiled.UI.Obtenida"}}</span>{{/if}}
   </div>
-  {{#unless tieneHabilidad}}<p class="hb-t-aviso">No posee ninguna de las Habilidades relacionadas: el DJ decide si puede aplicarla.</p>{{/unless}}
-  {{#if concentracion}}<p class="hb-t-pie">Concentración restante: {{concentracion.value}} / {{concentracion.max}}</p>{{/if}}
-  {{#if idiomas}}<p class="hb-t-pie">Domina {{idiomas.cantidad}} idioma(s) además del suyo{{#if idiomas.lista}}: {{idiomas.lista}}{{/if}}.</p>{{/if}}
+  {{#unless tieneHabilidad}}<p class="hb-t-aviso">{{localize "hardboiled.UI.NoPoseeNingunaDeLasHabilidades"}}</p>{{/unless}}
+  {{#if concentracion}}<p class="hb-t-pie">{{localize "hardboiled.UI.ConcentracionRestanteValueMax" value=concentracion.value max=concentracion.max}}</p>{{/if}}
+  {{#if idiomas}}<p class="hb-t-pie">{{localize "hardboiled.UI.DominaCantidadIdiomaSAdemasDel" cantidad=idiomas.cantidad}}{{#if idiomas.lista}}: {{idiomas.lista}}{{/if}}.</p>{{/if}}
   {{#if descripcion}}
   <details class="hb-t-desglose">
-    <summary>Qué permite</summary>
+    <summary>{{localize "hardboiled.UI.QuePermite"}}</summary>
     <div class="hb-t-texto">{{{descripcion}}}</div>
   </details>
   {{/if}}

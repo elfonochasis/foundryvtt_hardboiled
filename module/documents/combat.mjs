@@ -1,6 +1,7 @@
 import { PATH, SYSTEM_ID } from "../config.mjs";
 import { evaluar } from "../dice/control.mjs";
 import { crearTarjeta } from "../dice/chat.mjs";
+import { t as tr, registraDatos } from "../i18n.mjs";
 
 const RANGOS = ["2", "3", "4", "5", "6", "7", "8", "9", "10", "jack", "queen", "king", "ace"];
 const NOMBRE_RANGO = { jack: "J", queen: "Q", king: "K", ace: "A" };
@@ -19,7 +20,7 @@ function mazoNuevo() {
 /** Datos de una carta de póquer: valor de iniciativa, texto e icono. */
 export function datosCarta(codigo) {
   if (codigo.startsWith("joker")) {
-    return { valor: codigo === "joker-1" ? 200 : 199, texto: "Comodín", img: `${PATH}/icons/cartas/card-joker.svg`, comodin: true };
+    return { valor: codigo === "joker-1" ? 200 : 199, texto: tr("hardboiled.UI.Comodin"), img: `${PATH}/icons/cartas/card-joker.svg`, comodin: true };
   }
   const [rango, palo] = codigo.split("-");
   const valor = (RANGOS.indexOf(rango) + 2) * 10 + PALOS[palo].valor;
@@ -56,14 +57,14 @@ export class HBCombat extends Combat {
         rolls.push(roll);
         const r = evaluar(roll.total, des);
         valor = (r.exito ? 200 + r.ne : 100 - roll.total) + per / 1000;
-        filas.push({ nombre: c.name, img: c.img, texto: `${roll.total} / ${des}`, detalle: r.exito ? `NE ${r.ne}` : `falla por ${roll.total - des}` });
+        filas.push({ nombre: c.name, img: c.img, texto: `${roll.total} / ${des}`, detalle: r.exito ? `NE ${r.ne}` : tr("hardboiled.UI.FallaPorDes", { des: roll.total - des }) });
       } else if (modo === "cartas") {
         if (!mazo.length) mazo = mazoNuevo();
         const codigo = mazo.pop();
         const carta = datosCarta(codigo);
         if (carta.comodin) comodin = true;
         valor = carta.valor + per / 1000;
-        filas.push({ nombre: c.name, img: c.img, carta, detalle: carta.comodin ? "Puede actuar cuando quiera y suma +20% a sus tiradas este turno" : "" });
+        filas.push({ nombre: c.name, img: c.img, carta, detalle: carta.comodin ? tr("hardboiled.UI.PuedeActuarCuandoQuieraYSuma") : "" });
       } else {
         valor = des + per / 1000;
       }
@@ -78,7 +79,7 @@ export class HBCombat extends Combat {
       await crearTarjeta({
         tarjeta: "iniciativa",
         modo,
-        titulo: modo === "cartas" ? "Reparto de cartas" : "Iniciativa aleatoria",
+        titulo: modo === "cartas" ? tr("hardboiled.UI.RepartoDeCartas") : tr("hardboiled.UI.IniciativaAleatoria"),
         filas
       }, { rolls, sonido: modo === "aleatoria" });
     }
@@ -106,3 +107,5 @@ export class HBCombat extends Combat {
   }
 
 }
+
+registraDatos({ PALOS });

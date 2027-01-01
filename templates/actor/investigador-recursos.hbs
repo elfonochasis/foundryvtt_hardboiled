@@ -1,49 +1,49 @@
 <aside class="hb-recursos">
   <section class="hb-pv {{#if system.heridas.grave}}grave{{/if}} {{#if system.heridas.moribundo}}moribundo{{/if}}">
     <h4 class="hb-recurso-titulo">
-      Puntos de vida
-      <label class="hb-ajuste" data-tooltip="Ajuste manual al máximo de PV">aj. <input type="number" name="system.pv.ajuste" value="{{system.pv.ajuste}}"></label>
+      {{localize "hardboiled.UI.PuntosDeVida"}}
+      <label class="hb-ajuste" data-tooltip="{{localize "hardboiled.UI.AjusteManualAlMaximoDePv"}}">{{localize "hardboiled.UI.Aj"}} <input type="number" name="system.pv.ajuste" value="{{system.pv.ajuste}}"></label>
     </h4>
     <div class="hb-pv-cifras">
-      <input class="hb-recurso-cifra" type="number" name="system.pv.value" value="{{system.pv.value}}" aria-label="Puntos de vida actuales">
-      <span class="hb-recurso-de" data-tooltip="{{system.pv.formula}} · dados: {{system.pv.tirada}}{{#if system.pv.ajuste}} · ajuste {{hbSigno system.pv.ajuste}}{{/if}}">/ {{system.pv.max}}</span>
+      <input class="hb-recurso-cifra" type="number" name="system.pv.value" value="{{system.pv.value}}" aria-label="{{localize "hardboiled.UI.PuntosDeVidaActuales"}}">
+      <span class="hb-recurso-de" data-tooltip="{{localize "hardboiled.UI.FormulaDadosTirada" formula=system.pv.formula tirada=system.pv.tirada}}{{#if system.pv.ajuste}} {{localize "hardboiled.UI.AjusteHbsigno" hbSigno=(hbSigno system.pv.ajuste)}}{{/if}}">/ {{system.pv.max}}</span>
     </div>
     <div class="hb-pv-barra"><span style="width:{{system.pv.pct}}%"></span><i style="left:50%"></i></div>
-    <p class="hb-recurso-pie">grave a {{system.pv.mitad}}</p>
-    <input class="hb-pv-rapido" type="text" data-pv-rapido placeholder="−daño / +cura" aria-label="Daño o curación rápidos"
-      data-tooltip="Escribe 7 para restar 7 PV (con parte médico) o +7 para curar. Intro para aplicar." spellcheck="false">
+    <p class="hb-recurso-pie">{{localize "hardboiled.UI.GraveAMitad" mitad=system.pv.mitad}}</p>
+    <input class="hb-pv-rapido" type="text" data-pv-rapido placeholder="{{localize "hardboiled.UI.DanoCura"}}" aria-label="{{localize "hardboiled.UI.DanoOCuracionRapidos"}}"
+      data-tooltip="{{localize "hardboiled.UI.Escribe7ParaRestar7Pv"}}" spellcheck="false">
     <p class="hb-recurso-pie">
-      {{#if system.pv.pendientes}}<a class="hb-enlace" data-action="dadosPV">tirar {{system.pv.pendientes}}d10</a><br>{{/if}}
-      {{#if editable}}<a class="hb-enlace" data-action="reposo" data-tooltip="Curación natural: +1 PV por día (Mayús: +2, bajo cuidados de alguien con Primeros Auxilios)">un día de reposo</a>{{/if}}
+      {{#if system.pv.pendientes}}<a class="hb-enlace" data-action="dadosPV">{{localize "hardboiled.UI.TirarPendientesD10" pendientes=system.pv.pendientes}}</a><br>{{/if}}
+      {{#if editable}}<a class="hb-enlace" data-action="reposo" data-tooltip="{{localize "hardboiled.UI.CuracionNatural1PvPorDia"}}">{{localize "hardboiled.UI.UnDiaDeReposo"}}</a>{{/if}}
     </p>
   </section>
 
   <section>
-    <h4 class="hb-recurso-titulo">Pegada</h4>
+    <h4 class="hb-recurso-titulo">{{localize "hardboiled.UI.Pegada"}}</h4>
     <span class="hb-recurso-cifra">+{{#if ajustes.ultra}}{{system.pegadaUltra}}{{else}}{{system.pegada}}{{/if}}</span>
-    <p class="hb-recurso-pie"><a class="hb-enlace" data-action="punos">puñetazo</a></p>
+    <p class="hb-recurso-pie"><a class="hb-enlace" data-action="punos">{{localize "hardboiled.UI.Punetazo"}}</a></p>
   </section>
 
-  <section data-tooltip="Esprint {{system.esprint}} m · Carrera {{system.carrera}} m/min · Salto {{system.salto}} m · Escalar {{system.escalar}} m · Lanzar {{system.lanzamiento.parabola}} m">
-    <h4 class="hb-recurso-titulo">Movimiento</h4>
+  <section data-tooltip="{{localize "hardboiled.UI.EsprintEsprintMCarreraCarreraM" esprint=system.esprint carrera=system.carrera salto=system.salto escalar=system.escalar parabola=system.lanzamiento.parabola}}">
+    <h4 class="hb-recurso-titulo">{{localize "hardboiled.UI.Movimiento"}}</h4>
     <span class="hb-recurso-cifra">{{system.movimiento}} <small>m</small></span>
-    {{#if editable}}<p class="hb-recurso-pie"><a class="hb-enlace {{#if fatigado}}alerta{{/if}}" data-action="fatiga" data-tooltip="Tras esprintar: −20% a todo hasta descansar el doble de turnos">{{#if fatigado}}fatigado{{else}}esprintar{{/if}}</a></p>{{/if}}
+    {{#if editable}}<p class="hb-recurso-pie"><a class="hb-enlace {{#if fatigado}}alerta{{/if}}" data-action="fatiga" data-tooltip="{{localize "hardboiled.UI.TrasEsprintar20ATodoHasta"}}">{{#if fatigado}}{{localize "hardboiled.UI.Fatigado"}}{{else}}{{localize "hardboiled.UI.Esprintar"}}{{/if}}</a></p>{{/if}}
   </section>
 
   {{#if ajustes.limitarDotes}}
   <section>
-    <h4 class="hb-recurso-titulo">Concentración</h4>
-    <span class="hb-recurso-cifra"><input type="number" name="system.concentracion.value" value="{{system.concentracion.value}}" min="0" aria-label="Concentración"> <small>/ {{system.concentracion.max}}</small></span>
-    <p class="hb-recurso-pie"><a class="hb-enlace" data-action="recuperarConcentracion">nueva partida</a></p>
+    <h4 class="hb-recurso-titulo">{{localize "hardboiled.UI.Concentracion"}}</h4>
+    <span class="hb-recurso-cifra"><input type="number" name="system.concentracion.value" value="{{system.concentracion.value}}" min="0" aria-label="{{localize "hardboiled.UI.Concentracion"}}"> <small>/ {{system.concentracion.max}}</small></span>
+    <p class="hb-recurso-pie"><a class="hb-enlace" data-action="recuperarConcentracion">{{localize "hardboiled.UI.NuevaPartida"}}</a></p>
   </section>
   {{/if}}
 
   {{#if ajustes.moralidad}}
   <section class="hb-moral">
-    <h4 class="hb-recurso-titulo">Moralidad</h4>
-    <span class="hb-recurso-cifra"><input type="number" name="system.moralidad" value="{{system.moralidad}}" min="0" max="100" aria-label="Moralidad"> <small>· inmoral {{system.inmoralidad}}</small></span>
+    <h4 class="hb-recurso-titulo">{{localize "hardboiled.UI.Moralidad"}}</h4>
+    <span class="hb-recurso-cifra"><input type="number" name="system.moralidad" value="{{system.moralidad}}" min="0" max="100" aria-label="{{localize "hardboiled.UI.Moralidad"}}"> <small>{{localize "hardboiled.UI.InmoralInmoralidad" inmoralidad=system.inmoralidad}}</small></span>
     <span class="hb-moral-barra"><span style="width:{{system.moralidad}}%"></span></span>
-    <p class="hb-recurso-pie"><a class="hb-enlace" data-action="tirarMoral" data-clave="moralidad" data-tooltip="Tirada de Moralidad">moral</a> · <a class="hb-enlace" data-action="tirarMoral" data-clave="inmoralidad" data-tooltip="Tirada de Inmoralidad: la tentación">tentación</a></p>
+    <p class="hb-recurso-pie"><a class="hb-enlace" data-action="tirarMoral" data-clave="moralidad" data-tooltip="{{localize "hardboiled.UI.TiradaDeMoralidad"}}">{{localize "hardboiled.UI.Moral"}}</a> · <a class="hb-enlace" data-action="tirarMoral" data-clave="inmoralidad" data-tooltip="{{localize "hardboiled.UI.TiradaDeInmoralidadLaTentacion"}}">{{localize "hardboiled.UI.Tentacion"}}</a></p>
   </section>
   {{/if}}
 </aside>

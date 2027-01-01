@@ -1,4 +1,5 @@
 import { HB, PATH } from "../config.mjs";
+import { t, registraDatos } from "../i18n.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ItemSheetV2 } = foundry.applications.sheets;
@@ -58,7 +59,7 @@ export class HBItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     }
     if (item.type === "dote") {
       context.habilidadesDote = habilidades.map(h => ({ ...h, sel: s.habilidades.includes(h.key), res: s.resiste.includes(h.key) }));
-      context.acciones = { "": "Ninguna", medicina: "Curación (Medicina)", hipnosis: "Hipnosis", idiomas: "Idiomas" };
+      context.acciones = { "": t("hardboiled.UI.Ninguna"), medicina: t("hardboiled.UI.CuracionMedicina"), hipnosis: t("hardboiled.UI.Hipnosis"), idiomas: t("hardboiled.UI.Idiomas") };
     }
     if (item.type === "arma") {
       context.fuego = s.esFuego;
@@ -90,3 +91,5 @@ export class HBItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     return this.item.usar();
   }
 }
+
+registraDatos({ ETIQUETAS });

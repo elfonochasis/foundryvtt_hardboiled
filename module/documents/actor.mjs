@@ -2,6 +2,7 @@ import { HB, PATH, SYSTEM_ID, tableValue, pvData, normalizar, costeProgresion } 
 import { control, conSigno } from "../dice/control.mjs";
 import { ataqueCuerpo, ataqueDistancia, detonar, resistirVeneno } from "../dice/combate.mjs";
 import { crearTarjeta } from "../dice/chat.mjs";
+import { t as tr } from "../i18n.mjs";
 
 /** Retratos por defecto de versiones anteriores. */
 export const RETRATOS_ANTIGUOS = /systems\/hardboiled\/icons\/(?:actor|retrato)-(investigador|pnj)\.svg$/;
@@ -54,14 +55,14 @@ export class HBActor extends Actor {
   _anunciarAscenso(de, a) {
     if (game.settings.get(SYSTEM_ID, "experiencia") === "sinNiveles") return;
     const filas = HB.niveles.filter(n => n.nivel > de && n.nivel <= a)
-      .map(n => [`Nivel ${n.nivel}`, n.atributos ? `+${n.atributos}` : "—", n.habilidades ? `+${n.habilidades}` : "—", n.dotes ? `+${n.dotes}` : "—"]);
+      .map(n => [tr("hardboiled.UI.NivelNivel", { nivel: n.nivel }), n.atributos ? `+${n.atributos}` : "—", n.habilidades ? `+${n.habilidades}` : "—", n.dotes ? `+${n.dotes}` : "—"]);
     return crearTarjeta({
       tarjeta: "nota",
       estilo: "ficha",
-      titulo: `Ascenso: nivel ${a}`,
+      titulo: tr("hardboiled.UI.AscensoNivelA", { a }),
       actor: { uuid: this.uuid, nombre: this.name, img: this.img },
-      tabla: { cabecera: ["", "Atributos", "Habilidades", "Dotes"], filas },
-      cuerpo: "<p>Reparte los puntos sin superar el 100%. Las Dotes nuevas deben ser de la profesión. Si sube Vigor o Destreza, revisa PV, Pegada y Movimiento: la hoja te ofrecerá tirar los dados de PV pendientes.</p>"
+      tabla: { cabecera: ["", tr("hardboiled.UI.Atributos"), tr("hardboiled.UI.Habilidades"), tr("hardboiled.UI.Dotes")], filas },
+      cuerpo: `<p>${tr("hardboiled.UI.ReparteLosPuntosSinSuperarEl")}</p>`
     }, { actor: this });
   }
 
@@ -88,7 +89,7 @@ export class HBActor extends Actor {
   valorRasgo(tipo, clave) {
     if (tipo === "moral") {
       const inmoral = clave === "inmoralidad";
-      return { tipo, clave, etiqueta: inmoral ? "Inmoralidad" : "Moralidad", base: inmoral ? this.system.inmoralidad : this.system.moralidad, sinHabilidad: false };
+      return { tipo, clave, etiqueta: inmoral ? tr("hardboiled.UI.Inmoralidad") : tr("hardboiled.UI.Moralidad"), base: inmoral ? this.system.inmoralidad : this.system.moralidad, sinHabilidad: false };
     }
     if (tipo === "atributo") {
       const def = HB.atributos[clave];
@@ -108,10 +109,10 @@ export class HBActor extends Actor {
     const h = this.system.heridas;
     const fisico = (tipo === "atributo" && ["vigor", "destreza"].includes(clave))
       || (tipo === "habilidad" && HB.habilidades[clave]?.fisica);
-    if (h?.grave && fisico) mods.push({ label: "Gravemente herido", value: -20 });
-    if (this.statuses.has("fatigado")) mods.push({ label: "Fatigado tras esprintar", value: -20 });
+    if (h?.grave && fisico) mods.push({ label: tr("hardboiled.Datos._.GravementeHerido"), value: -20 });
+    if (this.statuses.has("fatigado")) mods.push({ label: tr("hardboiled.UI.FatigadoTrasEsprintar"), value: -20 });
     if (this.statuses.has("esposado") && tipo === "habilidad" && HB.habilidades[clave]?.fisica) {
-      mods.push({ label: "Esposado", value: -30 });
+      mods.push({ label: tr("hardboiled.Datos._.Esposado"), value: -30 });
     }
     return mods;
   }
@@ -128,17 +129,17 @@ export class HBActor extends Actor {
   tirarMoral(clave = "moralidad", opciones = {}) {
     return control(this, {
       tipo: "moral", clave,
-      contexto: clave === "inmoralidad" ? "¿Cede a la tentación?" : "¿Actúa de forma moral?",
-      notasExito: [clave === "inmoralidad" ? "La tentación vence: actúa de forma inmoral." : "Actúa de forma moral."],
-      notasFallo: [clave === "inmoralidad" ? "Resiste la tentación." : "Actúa de forma inmoral."],
+      contexto: clave === "inmoralidad" ? tr("hardboiled.UI.CedeALaTentacion") : tr("hardboiled.UI.ActuaDeFormaMoral"),
+      notasExito: [clave === "inmoralidad" ? tr("hardboiled.UI.LaTentacionVenceActuaDeForma") : tr("hardboiled.UI.ActuaDeFormaMoral2")],
+      notasFallo: [clave === "inmoralidad" ? tr("hardboiled.UI.ResisteLaTentacion") : tr("hardboiled.UI.ActuaDeFormaInmoral")],
       ...opciones
     });
   }
 
   tirarHabilidad(clave, opciones = {}) {
     if (clave === "primerosAuxilios") {
-      opciones.botonesExito ??= [{ accion: "hb-curar", label: "Curar 1d10 PV", datos: { formula: "1d10" } }];
-      opciones.notasExito ??= ["Solo si se aplica hasta 1 hora después de sufrir el daño. Evita la muerte de un moribundo si se hace en el mismo turno o el siguiente."];
+      opciones.botonesExito ??= [{ accion: "hb-curar", label: tr("hardboiled.UI.Curar1d10Pv"), datos: { formula: "1d10" } }];
+      opciones.notasExito ??= [tr("hardboiled.UI.SoloSiSeAplicaHasta1")];
     }
     return control(this, { tipo: "habilidad", clave, ...opciones });
   }
@@ -165,7 +166,7 @@ export class HBActor extends Actor {
     const limitadas = game.settings.get(SYSTEM_ID, "limitarDotes");
     const conc = this.system.concentracion;
     if (limitadas) {
-      if (conc.value <= 0) return ui.notifications.warn(`${this.name} no tiene Concentración para usar más Dotes en esta partida.`);
+      if (conc.value <= 0) return ui.notifications.warn(tr("hardboiled.UI.NameNoTieneConcentracionParaUsar", { name: this.name }));
       await this.update({ "system.concentracion.value": conc.value - 1 });
     }
     const habilidades = dote.system.habilidades.map(h => ({
@@ -176,14 +177,14 @@ export class HBActor extends Actor {
     const botones = [];
     const accion = dote.system.accion;
     if (accion === "medicina") {
-      botones.push({ accion: "hb-control", label: "Curar (Ciencia Natural)", datos: { tipo: "habilidad", clave: "cienciaNatural", contexto: "Medicina: tratar heridas", exito: "medicina" } });
+      botones.push({ accion: "hb-control", label: tr("hardboiled.UI.CurarCienciaNatural"), datos: { tipo: "habilidad", clave: "cienciaNatural", contexto: tr("hardboiled.UI.MedicinaTratarHeridas"), exito: "medicina" } });
     }
     if (accion === "hipnosis") {
       botones.push(
-        { accion: "hb-control", label: "Trance (Persuasión)", datos: { tipo: "habilidad", clave: "persuasion", contexto: "Hipnosis: estado hipnótico" } },
-        { accion: "hb-control", label: "Recuperar recuerdos (−20%)", datos: { tipo: "habilidad", clave: "persuasion", mod: -20, contexto: "Hipnosis: recuperar recuerdos" } },
-        { accion: "hb-control", label: "Aliviar dolor (−20%)", datos: { tipo: "habilidad", clave: "persuasion", mod: -20, contexto: "Hipnosis: aliviar dolor" } },
-        { accion: "hb-control", label: "Sugestión (−30%)", datos: { tipo: "habilidad", clave: "persuasion", mod: -30, contexto: "Hipnosis: sugestión posthipnótica" } }
+        { accion: "hb-control", label: tr("hardboiled.UI.TrancePersuasion"), datos: { tipo: "habilidad", clave: "persuasion", contexto: tr("hardboiled.UI.HipnosisEstadoHipnotico") } },
+        { accion: "hb-control", label: tr("hardboiled.UI.RecuperarRecuerdos20"), datos: { tipo: "habilidad", clave: "persuasion", mod: -20, contexto: tr("hardboiled.UI.HipnosisRecuperarRecuerdos") } },
+        { accion: "hb-control", label: tr("hardboiled.UI.AliviarDolor20"), datos: { tipo: "habilidad", clave: "persuasion", mod: -20, contexto: tr("hardboiled.UI.HipnosisAliviarDolor") } },
+        { accion: "hb-control", label: tr("hardboiled.UI.Sugestion30"), datos: { tipo: "habilidad", clave: "persuasion", mod: -30, contexto: tr("hardboiled.UI.HipnosisSugestionPosthipnotica") } }
       );
     }
     let idiomas = null;
@@ -232,23 +233,23 @@ export class HBActor extends Actor {
     const grave = antes > mitad && despues <= mitad && despues > 0;
 
     if (colapso) {
-      eventos.push({ titulo: "Colapso", texto: "El daño supera en más de 10 los Puntos de Vida. Control de Suerte con −20% o muere sin remisión. Si lo supera, queda inconsciente 2d10 minutos y morirá si no recibe atención médica en una hora." });
-      suerte("Suerte −20% (sobrevivir)", -20, "Sobrevivir al colapso", "dead");
+      eventos.push({ titulo: tr("hardboiled.UI.Colapso"), texto: tr("hardboiled.UI.ElDanoSuperaEnMasDe") });
+      suerte(tr("hardboiled.UI.Suerte20Sobrevivir"), -20, tr("hardboiled.UI.SobrevivirAlColapso"), "dead");
       await this.toggleStatusEffect("inconsciente", { active: true });
     } else if (moribundo) {
-      eventos.push({ titulo: "Moribundo", texto: "Cae inconsciente 1d10 minutos y debe superar de inmediato un control de Suerte. Si falla, muere, salvo que alguien supere Primeros Auxilios este turno o el siguiente." });
-      suerte("Suerte (evitar la muerte)", 0, "Moribundo: evitar la muerte", "");
-      botones.push({ accion: "hb-tirada", label: "Minutos inconsciente (1d10)", datos: { formula: "1d10", titulo: "Minutos inconsciente" } });
+      eventos.push({ titulo: tr("hardboiled.UI.Moribundo"), texto: tr("hardboiled.UI.CaeInconsciente1d10MinutosYDebe") });
+      suerte(tr("hardboiled.UI.SuerteEvitarLaMuerte"), 0, tr("hardboiled.UI.MoribundoEvitarLaMuerte"), "");
+      botones.push({ accion: "hb-tirada", label: tr("hardboiled.UI.MinutosInconsciente1d10"), datos: { formula: "1d10", titulo: tr("hardboiled.UI.MinutosInconsciente") } });
       await this.toggleStatusEffect("inconsciente", { active: true });
     } else if (grave) {
-      eventos.push({ titulo: "Gravemente herido", texto: "Movimiento a la mitad, −20% a Vigor, Destreza y Habilidades físicas. Necesita atención médica en 24 horas; si no, control de Suerte cada hora." });
+      eventos.push({ titulo: tr("hardboiled.Datos._.GravementeHerido"), texto: tr("hardboiled.UI.MovimientoALaMitad20A") });
       if (game.settings.get(SYSTEM_ID, "inconscienciaGrave")) {
-        suerte("Suerte +20% (seguir consciente)", 20, "Evitar caer inconsciente por el shock", "inconsciente");
+        suerte(tr("hardboiled.UI.Suerte20SeguirConsciente"), 20, tr("hardboiled.UI.EvitarCaerInconscientePorElShock"), "inconsciente");
       }
     }
     if (ko && despues > 0) {
-      eventos.push({ titulo: "Noqueado", texto: "Debe superar un control de Suerte o caerá inconsciente." });
-      suerte("Suerte (evitar el KO)", 0, "Evitar quedar inconsciente", "inconsciente");
+      eventos.push({ titulo: tr("hardboiled.UI.Noqueado"), texto: tr("hardboiled.UI.DebeSuperarUnControlDeSuerte") });
+      suerte(tr("hardboiled.UI.SuerteEvitarElKo"), 0, tr("hardboiled.UI.EvitarQuedarInconsciente"), "inconsciente");
     }
 
     return crearTarjeta({
@@ -306,7 +307,7 @@ export class HBActor extends Actor {
     rolls.push(rs);
     const extraSuerte = !pnj && edad === "joven" ? 15 : !pnj && edad === "nino" ? 30 : 0;
     const suerte = Math.clamp(Math.floor(rs.total / 2) + extraSuerte, 1, 100);
-    filas.push({ label: "Suerte", tirada: rs.total, mod: extraSuerte ? `÷2 +${extraSuerte}` : "÷2", valor: suerte });
+    filas.push({ label: tr("hardboiled.UI.Suerte"), tirada: rs.total, mod: extraSuerte ? `÷2 +${extraSuerte}` : "÷2", valor: suerte });
     cambios["system.atributos.suerte.value"] = suerte;
 
     // Puntos de Vida
@@ -330,15 +331,15 @@ export class HBActor extends Actor {
     return crearTarjeta({
       tarjeta: "nota",
       estilo: "ficha",
-      titulo: "Alta en el expediente",
+      titulo: tr("hardboiled.UI.AltaEnElExpediente"),
       actor: { uuid: this.uuid, nombre: this.name, img: this.img },
       tabla: { cabecera: ["Atributo", "D100", "Mod.", "Valor"], filas: filas.map(f => [f.label, f.tirada, f.mod, f.valor]) },
       cuerpo: `<dl class="hb-dl">
-        <dt>Puntos de Vida</dt><dd>${pv.formula} → ${pvMax}</dd>
-        <dt>Pegada</dt><dd>+${s.pegada}</dd>
-        <dt>Movimiento</dt><dd>${s.movimientoBase} m</dd>
-        ${pnj ? "" : `<dt>Bonificación de Perspicacia</dt><dd>+${s.bonoPerspicacia}% a repartir entre Habilidades</dd>
-        <dt>Bonificación de Carisma</dt><dd>+${s.bonoCarisma}% a repartir entre Liderazgo, Negociar, Persuasión y Presencia</dd>`}
+        <dt>${tr("hardboiled.UI.PuntosDeVida2")}</dt><dd>${pv.formula} → ${pvMax}</dd>
+        <dt>${tr("hardboiled.UI.Pegada")}</dt><dd>+${s.pegada}</dd>
+        <dt>${tr("hardboiled.UI.Movimiento")}</dt><dd>${s.movimientoBase} m</dd>
+        ${pnj ? "" : `<dt>${tr("hardboiled.UI.BonificacionDePerspicacia")}</dt><dd>${tr("hardboiled.UI.BonoperspicaciaARepartirEntreHabilidades", { bonoPerspicacia: s.bonoPerspicacia })}</dd>
+        <dt>${tr("hardboiled.UI.BonificacionDeCarisma")}</dt><dd>${tr("hardboiled.UI.BonocarismaARepartirEntreLiderazgoNegoci", { bonoCarisma: s.bonoCarisma })}</dd>`}
       </dl>`
     }, { actor: this, rolls });
   }
@@ -346,21 +347,21 @@ export class HBActor extends Actor {
   /** Tira los dados de PV que falten tras subir el Vigor. */
   async tirarDadosPendientes() {
     const pv = this.system.pv;
-    if (!pv.pendientes) return ui.notifications.info("No hay dados de Puntos de Vida pendientes.");
+    if (!pv.pendientes) return ui.notifications.info(tr("hardboiled.UI.NoHayDadosDePuntosDe"));
     const roll = await new Roll(`${pv.pendientes}d10`).evaluate();
     await this.update({
       "system.pv.tirada": pv.tirada + roll.total,
       "system.pv.dados": pv.dados + pv.pendientes,
       "system.pv.value": pv.value + roll.total
     });
-    return roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor: this }), flavor: "Dados de Puntos de Vida por el aumento de Vigor" });
+    return roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor: this }), flavor: tr("hardboiled.UI.DadosDePuntosDeVidaPor") });
   }
 
   /** Genera las Habilidades principales y secundarias marcadas. */
   async generarHabilidades() {
     const pnj = this.type === "pnj";
     const marcadas = Object.entries(this.system.habilidades).filter(([, h]) => h.tipo);
-    if (!marcadas.length) return ui.notifications.warn("Asigna primero una profesión o marca Habilidades principales y secundarias.");
+    if (!marcadas.length) return ui.notifications.warn(tr("hardboiled.UI.AsignaPrimeroUnaProfesionOMarca"));
     const cambios = {};
     const filas = [];
     const rolls = [];
@@ -384,10 +385,10 @@ export class HBActor extends Actor {
     return crearTarjeta({
       tarjeta: "nota",
       estilo: "ficha",
-      titulo: "Habilidades",
+      titulo: tr("hardboiled.UI.Habilidades"),
       actor: { uuid: this.uuid, nombre: this.name, img: this.img },
       tabla: { cabecera: ["Habilidad", "", "D100", "Mod.", "Total"], filas },
-      cuerpo: pnj ? "" : `<p>Ahora reparte <strong>+${s.bonoPerspicacia}%</strong> (Perspicacia) entre cualquier Habilidad y <strong>+${s.bonoCarisma}%</strong> (Carisma) entre Liderazgo, Negociar, Persuasión y Presencia, sin superar el 100%.</p>`
+      cuerpo: pnj ? "" : `<p>${tr("hardboiled.UI.AhoraReparte")} <strong>+${s.bonoPerspicacia}%</strong> ${tr("hardboiled.UI.PerspicaciaEntreCualquierHabilidadY")} <strong>+${s.bonoCarisma}%</strong> ${tr("hardboiled.UI.CarismaEntreLiderazgoNegociarPersuasionY")}</p>`
     }, { actor: this, rolls });
   }
 
@@ -420,15 +421,15 @@ export class HBActor extends Actor {
       const gastoP = habs.filter(([, h]) => h.tipo === "principal").reduce((t, [, h]) => t + h.value - 45, 0);
       const gastoS = habs.filter(([, h]) => h.tipo === "secundaria").reduce((t, [, h]) => t + h.value - 20, 0);
       const avisos = [];
-      if (a("suerte") > 50) avisos.push("La Suerte no puede pasar de 50%.");
-      if (habs.some(([, h]) => h.tipo === "secundaria" && h.value > 80)) avisos.push("Las secundarias no pueden pasar de 80%.");
-      if (habs.some(([, h]) => h.tipo && h.value < (h.tipo === "principal" ? 46 : 21))) avisos.push("Cada Habilidad debe recibir al menos un punto.");
+      if (a("suerte") > 50) avisos.push(tr("hardboiled.UI.LaSuerteNoPuedePasarDe"));
+      if (habs.some(([, h]) => h.tipo === "secundaria" && h.value > 80)) avisos.push(tr("hardboiled.UI.LasSecundariasNoPuedenPasarDe"));
+      if (habs.some(([, h]) => h.tipo && h.value < (h.tipo === "principal" ? 46 : 21))) avisos.push(tr("hardboiled.UI.CadaHabilidadDebeRecibirAlMenos"));
       return {
         modo: "puntos",
         bolsas: [
-          { label: "Atributos", total: 150, resto: 150 - gastoAttr, nota: "Suerte cuesta el doble" },
-          { label: "Principales", total: 125, resto: 125 - gastoP, nota: "desde 45%" },
-          { label: "Secundarias", total: 250, resto: 250 - gastoS, nota: "desde 20%, máx. 80%" }
+          { label: tr("hardboiled.UI.Atributos"), total: 150, resto: 150 - gastoAttr, nota: tr("hardboiled.UI.SuerteCuestaElDoble") },
+          { label: tr("hardboiled.UI.Principales2"), total: 125, resto: 125 - gastoP, nota: "desde 45%" },
+          { label: tr("hardboiled.UI.Secundarias2"), total: 250, resto: 250 - gastoS, nota: tr("hardboiled.UI.Desde20Max80") }
         ],
         avisos
       };
@@ -444,29 +445,29 @@ export class HBActor extends Actor {
     return {
       modo: "aleatoria",
       bolsas: [
-        { label: "Perspicacia", total: s.bonoPerspicacia, resto: s.bonoPerspicacia - (total - usadoCar), nota: "cualquier Habilidad" },
-        { label: "Carisma", total: s.bonoCarisma, resto: s.bonoCarisma - usadoCar, nota: "solo sociales" }
+        { label: tr("hardboiled.Datos._.Perspicacia"), total: s.bonoPerspicacia, resto: s.bonoPerspicacia - (total - usadoCar), nota: "cualquier Habilidad" },
+        { label: tr("hardboiled.Datos._.Carisma"), total: s.bonoCarisma, resto: s.bonoCarisma - usadoCar, nota: "solo sociales" }
       ],
-      avisos: habs.some(([, h]) => h.value > 100) ? ["Ninguna Habilidad puede pasar de 100%."] : []
+      avisos: habs.some(([, h]) => h.value > 100) ? [tr("hardboiled.UI.NingunaHabilidadPuedePasarDe100")] : []
     };
   }
 
   /** Ahorros y posesiones iniciales según la profesión. */
   async generarDinero() {
     const prof = this.system.profesion;
-    if (!prof) return ui.notifications.warn("El personaje no tiene profesión.");
+    if (!prof) return ui.notifications.warn(tr("hardboiled.UI.ElPersonajeNoTieneProfesion"));
     const ra = await new Roll(prof.system.ahorros || "0").evaluate();
     const rp = await new Roll(prof.system.posesiones || "0").evaluate();
     await this.update({ "system.dinero.ahorros": ra.total, "system.dinero.posesiones": rp.total });
     return crearTarjeta({
       tarjeta: "nota",
       estilo: "ficha",
-      titulo: "Ahorros y posesiones",
+      titulo: tr("hardboiled.UI.AhorrosYPosesiones"),
       actor: { uuid: this.uuid, nombre: this.name, img: this.img },
       cuerpo: `<dl class="hb-dl">
-        <dt>Ahorros iniciales</dt><dd>${prof.system.ahorros} → <strong>${ra.total} $</strong></dd>
-        <dt>Posesiones iniciales</dt><dd>${prof.system.posesiones} → <strong>${rp.total} $</strong> para gastar en todo lo que tiene, residencia incluida</dd>
-        <dt>Sueldo mensual</dt><dd>${prof.system.sueldo} $</dd>
+        <dt>${tr("hardboiled.UI.AhorrosIniciales")}</dt><dd>${prof.system.ahorros} → <strong>${ra.total} $</strong></dd>
+        <dt>${tr("hardboiled.UI.PosesionesIniciales")}</dt><dd>${prof.system.posesiones} → <strong>${rp.total} $</strong> ${tr("hardboiled.UI.ParaGastarEnTodoLoQue")}</dd>
+        <dt>${tr("hardboiled.UI.SueldoMensual")}</dt><dd>${prof.system.sueldo} $</dd>
       </dl>`
     }, { actor: this, rolls: [ra, rp] });
   }
@@ -490,7 +491,7 @@ export class HBActor extends Actor {
     if (req) {
       const valor = Number(req.match(/\d+/)?.[0]) || 0;
       const faltan = Object.keys(HB.atributos).filter(k => normalizar(req).includes(normalizar(HB.atributos[k].label)) && this.system.atributo(k) < valor);
-      if (faltan.length) ui.notifications.warn(`${item.name} requiere ${req}. ${this.name} no cumple el requisito.`);
+      if (faltan.length) ui.notifications.warn(tr("hardboiled.UI.NameRequiereReqName2NoCumple", { name: item.name, req, name2: this.name }));
     }
     // Dotes fijas
     const fijas = item.system.listaDotesFijas;
@@ -523,9 +524,9 @@ export class HBActor extends Actor {
   async mejorarRasgo(tipo, clave) {
     const ruta = tipo === "atributo" ? `system.atributos.${clave}.value` : `system.habilidades.${clave}.value`;
     const valor = foundry.utils.getProperty(this, ruta) ?? 0;
-    if (valor >= 100) return ui.notifications.info("Ya está al 100%.");
+    if (valor >= 100) return ui.notifications.info(tr("hardboiled.UI.YaEstaAl100"));
     const coste = costeProgresion(valor, tipo === "atributo");
-    if (this.system.px.disponible < coste) return ui.notifications.warn(`Hacen falta ${coste} PX y solo quedan ${this.system.px.disponible}.`);
+    if (this.system.px.disponible < coste) return ui.notifications.warn(tr("hardboiled.UI.HacenFaltaCostePxYSolo", { coste, disponible: this.system.px.disponible }));
     await this.update({ [ruta]: valor + 1, "system.px.gastado": this.system.px.gastado + coste });
   }
 }
