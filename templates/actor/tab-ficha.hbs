@@ -1,8 +1,8 @@
 <section class="tab hb-tab {{tab.cssClass}}" data-group="primary" data-tab="ficha">
   <div class="hb-bloque">
     <h3 class="hb-rotulo">
-      Habilidades
-      <span class="hb-rotulo-nota">P principal · S secundaria · <em>cursiva</em>: social</span>
+      {{localize "hardboiled.UI.Habilidades"}}
+      <span class="hb-rotulo-nota">{{localize "hardboiled.UI.PPrincipalSSecundaria"}} <em>{{localize "hardboiled.UI.Cursiva"}}</em>{{localize "hardboiled.UI.Social"}}</span>
     </h3>
     <div class="hb-columnas">
       {{#each columnasHabilidades}}{{> "systems/hardboiled/templates/actor/parcial-habilidades.hbs" this}}{{/each}}
@@ -12,12 +12,12 @@
   <footer class="hb-pie-ficha">
     {{#if creacion}}
     <div class="hb-mesa">
-      <span class="hb-rotulo-mini">{{#if (hbIgual creacion.modo "puntos")}}Creación por puntos{{else}}Bonificaciones por repartir{{/if}}</span>
+      <span class="hb-rotulo-mini">{{#if (hbIgual creacion.modo "puntos")}}{{localize "hardboiled.UI.CreacionPorPuntos"}}{{else}}{{localize "hardboiled.UI.BonificacionesPorRepartir"}}{{/if}}</span>
       <div class="hb-bolsas">
         {{#each creacion.bolsas}}
         <div class="hb-bolsa {{#if (hbMayor 0 resto)}}excedida{{else if (hbIgual resto 0)}}cuadrada{{/if}}">
           <span class="hb-bolsa-num">{{resto}}</span>
-          <span class="hb-bolsa-txt"><strong>{{label}}</strong> de {{total}} · {{nota}}</span>
+          <span class="hb-bolsa-txt"><strong>{{label}}</strong> {{localize "hardboiled.UI.DeTotalNota" total=total nota=nota}}</span>
         </div>
         {{/each}}
       </div>
@@ -25,16 +25,15 @@
     </div>
     {{else}}
     <p class="hb-bonos">
-      Perspicacia: <strong>+{{system.bonoPerspicacia}}%</strong> a repartir entre Habilidades ·
-      Carisma: <strong>+{{system.bonoCarisma}}%</strong> entre Liderazgo, Negociar, Persuasión y Presencia
+      {{localize "hardboiled.UI.Perspicacia"}} <strong>+{{system.bonoPerspicacia}}%</strong> {{localize "hardboiled.UI.ARepartirEntreHabilidadesCarisma"}} <strong>+{{system.bonoCarisma}}%</strong> {{localize "hardboiled.UI.EntreLiderazgoNegociarPersuasionYPresenc"}}
     </p>
     {{/if}}
     {{#if editable}}
     <div class="hb-botonera">
-      <button type="button" class="hb-boton secundario" data-action="porPuntos" data-tooltip="Regla opcional: reparto de puntos">Por puntos</button>
-      <button type="button" class="hb-boton" data-action="generarAtributos"><i class="fa-solid fa-dice-d10"></i> Atributos</button>
-      <button type="button" class="hb-boton" data-action="generarHabilidades"><i class="fa-solid fa-dice"></i> Habilidades</button>
-      {{#if creacion}}<button type="button" class="hb-boton rojo" data-action="cerrarCreacion" data-tooltip="Oculta los contadores de creación">Cerrar creación</button>{{/if}}
+      <button type="button" class="hb-boton secundario" data-action="porPuntos" data-tooltip="{{localize "hardboiled.UI.ReglaOpcionalRepartoDePuntos"}}">{{localize "hardboiled.UI.PorPuntos"}}</button>
+      <button type="button" class="hb-boton" data-action="generarAtributos"><i class="fa-solid fa-dice-d10"></i> {{localize "hardboiled.UI.Atributos"}}</button>
+      <button type="button" class="hb-boton" data-action="generarHabilidades"><i class="fa-solid fa-dice"></i> {{localize "hardboiled.UI.Habilidades"}}</button>
+      {{#if creacion}}<button type="button" class="hb-boton rojo" data-action="cerrarCreacion" data-tooltip="{{localize "hardboiled.UI.OcultaLosContadoresDeCreacion"}}">{{localize "hardboiled.UI.CerrarCreacion"}}</button>{{/if}}
     </div>
     {{/if}}
   </footer>

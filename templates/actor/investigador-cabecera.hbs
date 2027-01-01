@@ -1,45 +1,45 @@
 <header class="hb-estreno">
   <figure class="hb-estreno-retrato">
-    <img src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen" title="Cambiar fotografía">
+    <img src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen" title="{{localize "hardboiled.UI.CambiarFotografia"}}">
     {{#if system.heridas.moribundo}}
-    <span class="hb-sello hb-sello-foto rojo doble">Moribundo</span>
+    <span class="hb-sello hb-sello-foto rojo doble">{{localize "hardboiled.UI.Moribundo"}}</span>
     {{else if system.heridas.grave}}
-    <span class="hb-sello hb-sello-foto rojo">Grav. herido</span>
+    <span class="hb-sello hb-sello-foto rojo">{{localize "hardboiled.UI.GravHerido"}}</span>
     {{/if}}
   </figure>
 
   <div class="hb-estreno-titulos">
     <div class="hb-estreno-antetitulo">
       {{#if profesion}}
-      <a data-action="editarItem" data-item-id="{{profesion.id}}" class="hb-enlace" title="{{#if profesion.requisito}}Requisito: {{profesion.requisito}}{{/if}}">{{profesion.nombre}}</a>
-      {{#if editable}}<a class="hb-x" data-action="quitarProfesion" title="Quitar profesión"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+      <a data-action="editarItem" data-item-id="{{profesion.id}}" class="hb-enlace" title="{{#if profesion.requisito}}{{localize "hardboiled.UI.RequisitoRequisito" requisito=profesion.requisito}}{{/if}}">{{profesion.nombre}}</a>
+      {{#if editable}}<a class="hb-x" data-action="quitarProfesion" title="{{localize "hardboiled.UI.QuitarProfesion"}}"><i class="fa-solid fa-xmark"></i></a>{{/if}}
       {{else}}
-      <span class="hb-vacio">Sin profesión · arrastra una aquí o <a class="hb-enlace" data-action="abrirCompendio" data-pack="profesiones">abre el compendio</a></span>
+      <span class="hb-vacio">{{localize "hardboiled.UI.SinProfesionArrastraUnaAquiO"}} <a class="hb-enlace" data-action="abrirCompendio" data-pack="profesiones">{{localize "hardboiled.UI.AbreElCompendio"}}</a></span>
       {{/if}}
       <span aria-hidden="true">·</span>
-      <input type="text" name="system.detalles.epoca" value="{{system.detalles.epoca}}" placeholder="Chicago, 1931" aria-label="Época" spellcheck="false">
+      <input type="text" name="system.detalles.epoca" value="{{system.detalles.epoca}}" placeholder="{{localize "hardboiled.UI.Chicago1931"}}" aria-label="{{localize "hardboiled.UI.Epoca"}}" spellcheck="false">
     </div>
 
-    <input class="hb-estreno-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre" spellcheck="false"
-      style="--largo: {{actor.name.length}}" aria-label="Nombre">
+    <input class="hb-estreno-nombre" type="text" name="name" value="{{actor.name}}" placeholder="{{localize "hardboiled.UI.Nombre"}}" spellcheck="false"
+      style="--largo: {{actor.name.length}}" aria-label="{{localize "hardboiled.UI.Nombre"}}">
 
     <div class="hb-estreno-filiacion">
-      <label><span>Edad</span><input type="text" name="system.detalles.edad" value="{{system.detalles.edad}}"></label>
-      <label><span>Origen</span><input type="text" name="system.detalles.origen" value="{{system.detalles.origen}}"></label>
-      <label><span>Altura</span><input type="text" name="system.detalles.altura" value="{{system.detalles.altura}}"></label>
-      <label><span>Peso</span><input type="text" name="system.detalles.peso" value="{{system.detalles.peso}}"></label>
-      <label><span>Creación</span><select name="system.edad">{{selectOptions edades selected=system.edad}}</select></label>
+      <label><span>{{localize "hardboiled.UI.Edad"}}</span><input type="text" name="system.detalles.edad" value="{{system.detalles.edad}}"></label>
+      <label><span>{{localize "hardboiled.UI.Origen"}}</span><input type="text" name="system.detalles.origen" value="{{system.detalles.origen}}"></label>
+      <label><span>{{localize "hardboiled.UI.Altura"}}</span><input type="text" name="system.detalles.altura" value="{{system.detalles.altura}}"></label>
+      <label><span>{{localize "hardboiled.UI.Peso"}}</span><input type="text" name="system.detalles.peso" value="{{system.detalles.peso}}"></label>
+      <label><span>{{localize "hardboiled.UI.Creacion"}}</span><select name="system.edad">{{selectOptions edades selected=system.edad}}</select></label>
     </div>
 
     <div class="hb-estreno-nivel">
-      <span>Nivel <b>{{nivel.valor}}</b></span>
-      <label>PX <input type="number" name="system.px.total" value="{{system.px.total}}" min="0" aria-label="Puntos de experiencia"></label>
+      <span>{{localize "hardboiled.UI.Nivel"}} <b>{{nivel.valor}}</b></span>
+      <label>{{localize "hardboiled.UI.Px"}} <input type="number" name="system.px.total" value="{{system.px.total}}" min="0" aria-label="{{localize "hardboiled.UI.PuntosDeExperiencia"}}"></label>
       {{#if ajustes.sinNiveles}}
-      <small>quedan {{system.px.disponible}}</small>
+      <small>{{localize "hardboiled.UI.QuedanDisponible" disponible=system.px.disponible}}</small>
       {{else}}
-      <span class="hb-estreno-progreso" title="{{#if nivel.siguiente}}{{nivel.siguiente}} PX · {{/if}}{{nivel.beneficios}}">
+      <span class="hb-estreno-progreso" title="{{#if nivel.siguiente}}{{localize "hardboiled.UI.SiguientePx" siguiente=nivel.siguiente}} {{/if}}{{nivel.beneficios}}">
         <span class="hb-barra"><span style="width:{{nivel.pct}}%"></span></span>
-        <small>{{#if nivel.siguiente}}{{nivel.siguiente}} PX · {{/if}}{{nivel.beneficios}}</small>
+        <small>{{#if nivel.siguiente}}{{localize "hardboiled.UI.SiguientePx" siguiente=nivel.siguiente}} {{/if}}{{nivel.beneficios}}</small>
       </span>
       {{/if}}
     </div>
@@ -48,9 +48,9 @@
   <div class="hb-estreno-atributos">
     {{#each atributos}}
     <div class="hb-estreno-atributo {{#if penalizado}}penalizado{{/if}}" title="{{hint}}">
-      <a data-action="tirarAtributo" data-clave="{{key}}" title="Control de {{label}}">{{label}}</a>
+      <a data-action="tirarAtributo" data-clave="{{key}}" title="{{localize "hardboiled.UI.ControlDeLabel" label=label}}">{{label}}</a>
       <input type="number" name="{{ruta}}" value="{{value}}" min="0" max="100" aria-label="{{label}}">
-      {{#if coste}}<a class="hb-mejorar" data-action="mejorar" data-tipo="atributo" data-clave="{{key}}" title="Subir 1% por {{coste}} PX">+1 · {{coste}} PX</a>{{/if}}
+      {{#if coste}}<a class="hb-mejorar" data-action="mejorar" data-tipo="atributo" data-clave="{{key}}" title="{{localize "hardboiled.UI.Subir1PorCostePx" coste=coste}}">{{localize "hardboiled.UI.N1CostePx" coste=coste}}</a>{{/if}}
     </div>
     {{/each}}
   </div>

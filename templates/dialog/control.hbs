@@ -6,7 +6,7 @@
   {{#if contexto}}<p class="hb-dialogo-texto">{{contexto}}</p>{{/if}}
   {{#if rasgo.sinHabilidad}}
   <label class="hb-campo">
-    <span>Sin la Habilidad: decenas del Atributo</span>
+    <span>{{localize "hardboiled.UI.SinLaHabilidadDecenasDelAtributo"}}</span>
     <select name="atributoBase">
       {{#each atributos}}<option value="{{@key}}" {{#if (hbIgual @key ../rasgo.atributoSugerido)}}selected{{/if}}>{{label}}</option>{{/each}}
     </select>
@@ -16,11 +16,11 @@
   {{> "systems/hardboiled/templates/dialog/parcial-mods.hbs"}}
   {{#if objetivos.length}}
   <fieldset class="hb-grupo">
-    <legend>{{#if esSocial}}Conflicto social{{else}}Control opuesto{{/if}}</legend>
+    <legend>{{#if esSocial}}{{localize "hardboiled.UI.ConflictoSocial"}}{{else}}{{localize "hardboiled.UI.ControlOpuesto"}}{{/if}}</legend>
     <label class="hb-casilla"><input type="checkbox" name="opuesto" {{#if opuestoMarcado}}checked{{/if}} {{#if forzado}}disabled{{/if}}>
-      Contra {{#each objetivos}}{{nombre}}{{#unless @last}}, {{/unless}}{{/each}}
+      {{localize "hardboiled.UI.Contra2"}} {{#each objetivos}}{{nombre}}{{#unless @last}}, {{/unless}}{{/each}}
     </label>
-    {{#if esSocial}}<p class="hb-dialogo-nota">El objetivo resiste con Carisma, o con la Habilidad que le permitan sus Dotes.</p>{{/if}}
+    {{#if esSocial}}<p class="hb-dialogo-nota">{{localize "hardboiled.UI.ElObjetivoResisteConCarismaO"}}</p>{{/if}}
   </fieldset>
   {{/if}}
 </div>

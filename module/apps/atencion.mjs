@@ -1,5 +1,6 @@
 import { HB, PATH, SYSTEM_ID, tableRow } from "../config.mjs";
 import { crearTarjeta } from "../dice/chat.mjs";
+import { t } from "../i18n.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
@@ -9,7 +10,7 @@ export class HBAtencionPolicial extends HandlebarsApplicationMixin(ApplicationV2
   static DEFAULT_OPTIONS = {
     id: "hb-atencion-policial",
     classes: ["hardboiled", "hb-app", "hb-atencion"],
-    window: { title: "Atención policial", icon: "fa-solid fa-building-shield", resizable: true },
+    window: { title: "hardboiled.UI.AtencionPolicial", icon: "fa-solid fa-building-shield", resizable: true },
     position: { width: 600, height: 640 },
     actions: {
       sumar: HBAtencionPolicial.#sumar,
@@ -54,7 +55,7 @@ export class HBAtencionPolicial extends HandlebarsApplicationMixin(ApplicationV2
     if (!game.user.isGM) return;
     const mod = Number(target.dataset.mod) || 0;
     const { valor } = HBAtencionPolicial.estado;
-    await HBAtencionPolicial.guardar(valor + mod, { texto: target.dataset.texto ?? "Ajuste manual", mod });
+    await HBAtencionPolicial.guardar(valor + mod, { texto: target.dataset.texto ?? t("hardboiled.UI.AjusteManual"), mod });
   }
 
   static async #ajustar() {
@@ -63,7 +64,7 @@ export class HBAtencionPolicial extends HandlebarsApplicationMixin(ApplicationV2
     const mod = Number(input?.value) || 0;
     if (!mod) return;
     const { valor } = HBAtencionPolicial.estado;
-    await HBAtencionPolicial.guardar(valor + mod, { texto: "Ajuste manual", mod });
+    await HBAtencionPolicial.guardar(valor + mod, { texto: t("hardboiled.UI.AjusteManual"), mod });
   }
 
   static async #pasarTiempo() {
@@ -71,12 +72,12 @@ export class HBAtencionPolicial extends HandlebarsApplicationMixin(ApplicationV2
     const { valor } = HBAtencionPolicial.estado;
     if (valor <= 0) return;
     const [, intervalo, reduccion] = tableRow(HB.reduccionAtencion, valor);
-    await HBAtencionPolicial.guardar(valor - reduccion, { texto: `Pasa el tiempo sin incidentes (${intervalo})`, mod: -reduccion });
+    await HBAtencionPolicial.guardar(valor - reduccion, { texto: t("hardboiled.UI.PasaElTiempoSinIncidentesIntervalo", { intervalo }), mod: -reduccion });
   }
 
   static async #limpiar() {
     if (!game.user.isGM) return;
-    await HBAtencionPolicial.guardar(0, { texto: "Expediente archivado", mod: 0 });
+    await HBAtencionPolicial.guardar(0, { texto: t("hardboiled.UI.ExpedienteArchivado"), mod: 0 });
   }
 
   static async #tirar() {
@@ -88,12 +89,12 @@ export class HBAtencionPolicial extends HandlebarsApplicationMixin(ApplicationV2
     await crearTarjeta({
       tarjeta: "nota",
       estilo: "policia",
-      titulo: actua ? "La policía llama a la puerta" : "La jefatura no mueve ficha",
+      titulo: actua ? t("hardboiled.UI.LaPoliciaLlamaALaPuerta") : t("hardboiled.UI.LaJefaturaNoMueveFicha"),
       cuerpo: `<p class="hb-grande">${roll.total} <small>contra</small> ${valor}%</p>
         <p>${actua
-          ? "Los agentes han identificado a los personajes como sospechosos: acudirán a interrogarlos o incluso a detenerlos. Si el crimen es federal, puede intervenir una agencia nacional."
-          : "Por ahora nadie ha atado cabos."}</p>`
+          ? t("hardboiled.UI.LosAgentesHanIdentificadoALos")
+          : t("hardboiled.UI.PorAhoraNadieHaAtadoCabos")}</p>`
     }, { rolls: [roll], modo: publica ? "public" : "gm" });
-    await HBAtencionPolicial.guardar(valor, { texto: `Tirada de atención: ${roll.total} → ${actua ? "actúan" : "nada"}`, mod: 0 });
+    await HBAtencionPolicial.guardar(valor, { texto: t("hardboiled.UI.TiradaDeAtencionTotalP", { total: roll.total, p: actua ? t("hardboiled.UI.Actuan") : t("hardboiled.UI.Nada") }), mod: 0 });
   }
 }

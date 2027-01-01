@@ -4,38 +4,38 @@
     <span class="hb-dialogo-valor">{{#if rasgo.sinHabilidad}}—{{else}}{{rasgo.base}}%{{/if}}</span>
   </div>
   <p class="hb-dialogo-nota">
-    {{#if arrojadiza}}Destreza · alcance {{arma.alcance}} m{{else}}Daño {{arma.danio}} · bocajarro {{arma.bocajarro}} m · alcance {{arma.alcance}} m{{#if arma.municion.max}} · {{arma.municion.value}}/{{arma.municion.max}} balas{{/if}}{{/if}}
-    {{#if distancia}} · objetivo a <strong>{{distancia}} m</strong>{{/if}}
+    {{#if arrojadiza}}{{localize "hardboiled.UI.DestrezaAlcanceAlcanceM" alcance=arma.alcance}}{{else}}{{localize "hardboiled.UI.DanoDanioBocajarroBocajarroMAlcance" danio=arma.danio bocajarro=arma.bocajarro alcance=arma.alcance}}{{#if arma.municion.max}} {{localize "hardboiled.UI.ValueMaxBalas" value=arma.municion.value max=arma.municion.max}}{{/if}}{{/if}}
+    {{#if distancia}} {{localize "hardboiled.UI.ObjetivoA"}} <strong>{{distancia}} m</strong>{{/if}}
   </p>
   <div class="hb-fila-campos">
     <label class="hb-campo">
-      <span>Distancia</span>
+      <span>{{localize "hardboiled.UI.Distancia"}}</span>
       <select name="banda">{{#each bandas}}<option value="{{@key}}" {{#if (hbIgual @key ../banda)}}selected{{/if}}>{{label}}</option>{{/each}}</select>
     </label>
     {{#unless arrojadiza}}
     <label class="hb-campo">
-      <span>Fuego</span>
+      <span>{{localize "hardboiled.UI.Fuego"}}</span>
       <select name="modo">{{#each modos}}<option value="{{@key}}">{{label}}</option>{{/each}}</select>
     </label>
     {{/unless}}
   </div>
   <div class="hb-fila-campos">
-    <label class="hb-campo"><span>Objetivo</span><select name="situacion">{{#each tiro.situacionObjetivo}}<option value="{{@key}}">{{label}}</option>{{/each}}</select></label>
-    <label class="hb-campo"><span>Cobertura</span><select name="cobertura">{{#each tiro.cobertura}}<option value="{{@key}}">{{label}}</option>{{/each}}</select></label>
+    <label class="hb-campo"><span>{{localize "hardboiled.UI.Objetivo"}}</span><select name="situacion">{{#each tiro.situacionObjetivo}}<option value="{{@key}}">{{label}}</option>{{/each}}</select></label>
+    <label class="hb-campo"><span>{{localize "hardboiled.UI.Cobertura"}}</span><select name="cobertura">{{#each tiro.cobertura}}<option value="{{@key}}">{{label}}</option>{{/each}}</select></label>
   </div>
   <div class="hb-fila-campos">
-    <label class="hb-campo"><span>Disparas desde</span><select name="vehiculo">{{#each tiro.vehiculo}}<option value="{{@key}}">{{label}}</option>{{/each}}</select></label>
-    <label class="hb-campo hb-campo-corto"><span>Objetivos extra</span><input type="number" name="adicionales" value="0" min="0"></label>
+    <label class="hb-campo"><span>{{localize "hardboiled.UI.DisparasDesde"}}</span><select name="vehiculo">{{#each tiro.vehiculo}}<option value="{{@key}}">{{label}}</option>{{/each}}</select></label>
+    <label class="hb-campo hb-campo-corto"><span>{{localize "hardboiled.UI.ObjetivosExtra"}}</span><input type="number" name="adicionales" value="0" min="0"></label>
   </div>
   <fieldset class="hb-grupo hb-casillas-2">
-    <legend>Tirador</legend>
-    <label class="hb-casilla"><input type="checkbox" name="apuntar"> Apunta antes (+10%)</label>
-    {{#unless arrojadiza}}<label class="hb-casilla"><input type="checkbox" name="mira" {{#if mira}}checked{{/if}}> Mira telescópica (+10%)</label>{{/unless}}
-    {{#if arma.mano}}<label class="hb-casilla"><input type="checkbox" name="cuerpo"> En cuerpo a cuerpo (−20%, sin bocajarro)</label>{{/if}}
-    <label class="hb-casilla"><input type="checkbox" name="dosArmas"> Dos armas (−30%)</label>
-    <label class="hb-casilla"><input type="checkbox" name="localizado"> Disparo localizado (−30%)</label>
-    <label class="hb-casilla"><input type="checkbox" name="melee"> Contra una pelea (−30%)</label>
-    {{#if arma.dobleCanon}}<label class="hb-casilla"><input type="checkbox" name="dobleDisparo"> Ambos cañones (−10%, daño ×2)</label>{{/if}}
+    <legend>{{localize "hardboiled.UI.Tirador"}}</legend>
+    <label class="hb-casilla"><input type="checkbox" name="apuntar"> {{localize "hardboiled.UI.ApuntaAntes10"}}</label>
+    {{#unless arrojadiza}}<label class="hb-casilla"><input type="checkbox" name="mira" {{#if mira}}checked{{/if}}> {{localize "hardboiled.UI.MiraTelescopica10"}}</label>{{/unless}}
+    {{#if arma.mano}}<label class="hb-casilla"><input type="checkbox" name="cuerpo"> {{localize "hardboiled.UI.EnCuerpoACuerpo20Sin"}}</label>{{/if}}
+    <label class="hb-casilla"><input type="checkbox" name="dosArmas"> {{localize "hardboiled.UI.DosArmas30"}}</label>
+    <label class="hb-casilla"><input type="checkbox" name="localizado"> {{localize "hardboiled.UI.DisparoLocalizado30"}}</label>
+    <label class="hb-casilla"><input type="checkbox" name="melee"> {{localize "hardboiled.UI.ContraUnaPelea30"}}</label>
+    {{#if arma.dobleCanon}}<label class="hb-casilla"><input type="checkbox" name="dobleDisparo"> {{localize "hardboiled.UI.AmbosCanones10Dano2"}}</label>{{/if}}
   </fieldset>
   {{> "systems/hardboiled/templates/dialog/parcial-mods.hbs"}}
 </div>

@@ -24,6 +24,8 @@ Cada commit en `main` publica una release nueva, y Foundry avisa de la actualiza
 
 ---
 
+La [wiki](https://github.com/elfonochasis/foundryvtt_hardboiled/wiki) explica cómo se usa el sistema en Foundry: la hoja, las tiradas, las herramientas del director y los ajustes.
+
 ## La hoja del investigador
 
 La hoja es un cartel de estreno de cine negro: una calle de 1939 a una tinta tras el nombre, el retrato ladeado saliéndose del marco y los cinco atributos a caballo entre la noche y el papel. Las decisiones de diseño están en [`DESIGN.md`](DESIGN.md).
@@ -125,6 +127,10 @@ Se activan en **Configuración → Configurar ajustes → Hardboiled**: regla de
 ## Compendios
 
 27 profesiones (incluidas Niño y Joven), 57 Dotes Investigativas, 178 armas (blancas, arrojadizas, revólveres, pistolas, rifles, subfusiles, ametralladoras, escopetas, modernas y futuristas), equipo y coste de la vida, explosivos y venenos, protecciones y vehículos, PNJ, personajes icónicos y pregenerados de *La Pantera de Jade*, la pantalla del Director con las tablas y macros para el DJ.
+
+## Traducir
+
+Todo el texto del sistema está en `lang/es.json`. Para traducirlo, copia ese archivo como `lang/xx.json` (con el código del idioma), traduce los textos sin tocar las claves ni lo que va entre llaves, como `{nombre}`, y añádelo a `languages` en `system.json`. Los pasos y detalles están en la [wiki](https://github.com/elfonochasis/foundryvtt_hardboiled/wiki/Traducir). Las traducciones son bienvenidas como *pull request*.
 
 ## Soporte y otros sistemas
 

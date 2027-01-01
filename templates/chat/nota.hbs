@@ -1,6 +1,6 @@
 <article class="hb-tarjeta hb-nota hb-estilo-{{estilo}}">
   <header class="hb-t-membrete">
-    <span>{{#if (hbIgual estilo "telegrama")}}Telegrama{{else if (hbIgual estilo "policia")}}Jefatura de policía{{else if (hbIgual estilo "persecucion")}}Parte de tráfico{{else if (hbIgual estilo "explosion")}}Artefacto{{else}}Expediente{{/if}}</span>
+    <span>{{#if (hbIgual estilo "telegrama")}}{{localize "hardboiled.UI.Telegrama"}}{{else if (hbIgual estilo "policia")}}{{localize "hardboiled.UI.JefaturaDePolicia"}}{{else if (hbIgual estilo "persecucion")}}{{localize "hardboiled.UI.ParteDeTrafico"}}{{else if (hbIgual estilo "explosion")}}{{localize "hardboiled.UI.Artefacto"}}{{else}}{{localize "hardboiled.UI.Expediente"}}{{/if}}</span>
     {{#if actor}}<span>{{actor.nombre}}</span>{{/if}}
   </header>
   <div class="hb-nota-titulo">

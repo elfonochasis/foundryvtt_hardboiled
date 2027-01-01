@@ -1,18 +1,18 @@
 {{#each this}}
 <li class="hb-arma {{#if encasquillada}}encasquillada{{/if}} {{#unless equipada}}guardada{{/unless}}" data-item-id="{{id}}" draggable="true">
-  <img class="hb-arma-img" src="{{img}}" alt="" data-action="usarItem" title="Atacar">
+  <img class="hb-arma-img" src="{{img}}" alt="" data-action="usarItem" title="{{localize "hardboiled.UI.Atacar"}}">
   <div class="hb-arma-cuerpo">
     <div class="hb-arma-linea">
       <a class="hb-arma-nombre" data-action="editarItem">{{nombre}}</a>
       <span class="hb-arma-tipo">{{tipo}}</span>
     </div>
     <dl class="hb-arma-datos">
-      <div><dt>Daño</dt><dd>{{danio}}{{#if cuerpo}} + Peg.{{/if}}</dd></div>
-      <div><dt>Alcance</dt><dd>{{alcance}}</dd></div>
-      {{#if cdf}}<div><dt>CdF</dt><dd>{{cdf}}</dd></div>{{/if}}
+      <div><dt>{{localize "hardboiled.UI.Dano"}}</dt><dd>{{danio}}{{#if cuerpo}} {{localize "hardboiled.UI.Peg"}}{{/if}}</dd></div>
+      <div><dt>{{localize "hardboiled.UI.Alcance"}}</dt><dd>{{alcance}}</dd></div>
+      {{#if cdf}}<div><dt>{{localize "hardboiled.UI.Cdf"}}</dt><dd>{{cdf}}</dd></div>{{/if}}
       {{#if municion.max}}
       <div class="hb-arma-municion">
-        <dt>Munición</dt>
+        <dt>{{localize "hardboiled.UI.Municion"}}</dt>
         <dd>
           {{#if balas}}<span class="hb-balas">{{#each balas}}<i class="{{#if this}}llena{{/if}}"></i>{{/each}}</span>{{/if}}
           <input type="number" data-item-campo="system.municion.value" value="{{municion.value}}" min="0" max="{{municion.max}}">/{{municion.max}}
@@ -24,14 +24,14 @@
   </div>
   <div class="hb-arma-acciones">
     {{#if encasquillada}}
-    <button type="button" class="hb-boton-sello rojo" data-action="desencasquillar">Encasquillada</button>
+    <button type="button" class="hb-boton-sello rojo" data-action="desencasquillar">{{localize "hardboiled.UI.Encasquillada"}}</button>
     {{else}}
-    <button type="button" class="hb-boton-sello" data-action="usarItem">{{#if cuerpo}}Golpear{{else if arrojadiza}}Lanzar{{else}}Disparar{{/if}}</button>
+    <button type="button" class="hb-boton-sello" data-action="usarItem">{{#if cuerpo}}{{localize "hardboiled.UI.Golpear"}}{{else if arrojadiza}}{{localize "hardboiled.UI.Lanzar"}}{{else}}{{localize "hardboiled.UI.Disparar"}}{{/if}}</button>
     {{/if}}
-    {{#if mano}}<a class="hb-enlace" data-action="atacarCuerpo" title="Golpear con la culata (Pelear)">culatazo</a>{{/if}}
-    {{#if municion.max}}<a class="hb-enlace" data-action="recargar">recargar</a>{{/if}}
-    <a class="hb-enlace" data-action="equipar">{{#if equipada}}guardar{{else}}empuñar{{/if}}</a>
-    {{#if @root.editable}}<a class="hb-x" data-action="borrarItem" title="Eliminar"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+    {{#if mano}}<a class="hb-enlace" data-action="atacarCuerpo" title="{{localize "hardboiled.UI.GolpearConLaCulataPelear"}}">{{localize "hardboiled.UI.Culatazo"}}</a>{{/if}}
+    {{#if municion.max}}<a class="hb-enlace" data-action="recargar">{{localize "hardboiled.UI.Recargar"}}</a>{{/if}}
+    <a class="hb-enlace" data-action="equipar">{{#if equipada}}{{localize "hardboiled.UI.Guardar"}}{{else}}{{localize "hardboiled.UI.Empunar"}}{{/if}}</a>
+    {{#if @root.editable}}<a class="hb-x" data-action="borrarItem" title="{{localize "hardboiled.UI.Eliminar"}}"><i class="fa-solid fa-xmark"></i></a>{{/if}}
   </div>
 </li>
 {{/each}}

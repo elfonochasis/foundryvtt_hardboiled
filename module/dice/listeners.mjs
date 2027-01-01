@@ -2,6 +2,7 @@ import { SYSTEM_ID } from "../config.mjs";
 import { actorDesdeUuid, crearTarjeta } from "./chat.mjs";
 import { control, defender, invertirConflicto } from "./control.mjs";
 import { tirarDanio, aplicarDanioTarjeta, aplicarASeleccionados, balaPerdida, danioSimple } from "./combate.mjs";
+import { t } from "../i18n.mjs";
 
 /** Actor con el que actúa el usuario: token controlado o personaje asignado. */
 function actorDelUsuario() {
@@ -68,24 +69,24 @@ async function manejarBoton(boton, message) {
       case "hb-aplicar": return await aplicarDanioTarjeta(message, indice);
       case "hb-aplicar-sel": return await aplicarASeleccionados(message, Number(ds.factor) || 1);
       case "hb-bala-perdida": return await balaPerdida(message);
-      case "hb-danio-simple": return await danioSimple(ds.formula, ds.titulo ?? "Daño", message.speaker);
+      case "hb-danio-simple": return await danioSimple(ds.formula, ds.titulo ?? t("hardboiled.UI.Dano"), message.speaker);
       case "hb-explosion-danio": return await danioSimple(ds.formula, datos.titulo, message.speaker);
       case "hb-explosion-suerte": {
         const actor = actorDelUsuario();
-        if (!actor) return ui.notifications.warn("Selecciona tu token para tirar Suerte.");
+        if (!actor) return ui.notifications.warn(t("hardboiled.UI.SeleccionaTuTokenParaTirarSuerte"));
         return await control(actor, {
           tipo: "atributo", clave: "suerte",
           mods: Number(ds.mod) ? [{ label: datos.titulo, value: Number(ds.mod) }] : [],
-          contexto: `Sobrevivir a ${datos.titulo}`,
+          contexto: t("hardboiled.UI.SobrevivirATitulo", { titulo: datos.titulo }),
           alFallar: "dead"
         });
       }
       case "hb-suerte": {
         const actor = actorDesdeUuid(ds.actor) ?? actorDelUsuario();
-        if (!actor) return ui.notifications.warn("Selecciona el token que debe tirar.");
+        if (!actor) return ui.notifications.warn(t("hardboiled.UI.SeleccionaElTokenQueDebeTirar"));
         return await control(actor, {
           tipo: "atributo", clave: "suerte",
-          mods: Number(ds.mod) ? [{ label: ds.contexto || "Situación", value: Number(ds.mod) }] : [],
+          mods: Number(ds.mod) ? [{ label: ds.contexto || t("hardboiled.UI.Situacion"), value: Number(ds.mod) }] : [],
           contexto: ds.contexto || null,
           alFallar: ds.alfallar || null
         });
@@ -96,10 +97,10 @@ async function manejarBoton(boton, message) {
         const extra = {};
         if (ds.exito === "medicina") {
           extra.botonesExito = [
-            { accion: "hb-curar", label: "Curar 2d10+5 (con botiquín)", datos: { formula: "2d10+5" } },
-            { accion: "hb-curar", label: "Curar 1d10+5 (sin botiquín)", datos: { formula: "1d10+5" } }
+            { accion: "hb-curar", label: t("hardboiled.UI.Curar2d105ConBotiquin"), datos: { formula: "2d10+5" } },
+            { accion: "hb-curar", label: t("hardboiled.UI.Curar1d105SinBotiquin"), datos: { formula: "1d10+5" } }
           ];
-          extra.notasExito = ["Una tirada al día por paciente."];
+          extra.notasExito = [t("hardboiled.UI.UnaTiradaAlDiaPorPaciente")];
         }
         return await control(actor, {
           tipo: ds.tipo, clave: ds.clave,
@@ -114,11 +115,11 @@ async function manejarBoton(boton, message) {
         let texto = `<p class="hb-grande">${roll.total} PV</p>`;
         if (objetivo?.isOwner) {
           const curado = await objetivo.curar(roll.total);
-          texto += `<p>${objetivo.name} recupera ${curado} PV (${objetivo.system.pv.value}/${objetivo.system.pv.max}).</p>`;
+          texto += `<p>${t("hardboiled.UI.NameRecuperaCuradoPvValueMax", { name: objetivo.name, curado, value: objetivo.system.pv.value, max: objetivo.system.pv.max })}</p>`;
         } else if (objetivo) {
-          texto += `<p>El DJ debe aplicar la curación a ${objetivo.name}.</p>`;
+          texto += `<p>${t("hardboiled.UI.ElDjDebeAplicarLaCuracion", { name: objetivo.name })}</p>`;
         }
-        return await crearTarjeta({ tarjeta: "nota", estilo: "telegrama", titulo: "Curación", cuerpo: texto }, { rolls: [roll], speaker: message.speaker });
+        return await crearTarjeta({ tarjeta: "nota", estilo: "telegrama", titulo: t("hardboiled.UI.Curacion"), cuerpo: texto }, { rolls: [roll], speaker: message.speaker });
       }
       case "hb-tirada": {
         const roll = await new Roll(ds.formula).evaluate();

@@ -1,6 +1,7 @@
 import { HB, PATH, SYSTEM_ID } from "../config.mjs";
 import { evaluar, sumaMods } from "../dice/control.mjs";
 import { crearTarjeta } from "../dice/chat.mjs";
+import { t as tr } from "../i18n.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api;
 
@@ -21,7 +22,7 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
   static DEFAULT_OPTIONS = {
     id: "hb-persecucion",
     classes: ["hardboiled", "hb-app", "hb-persecucion"],
-    window: { title: "Carreras y persecuciones", icon: "fa-solid fa-car-side", resizable: true },
+    window: { title: "hardboiled.UI.CarrerasYPersecuciones", icon: "fa-solid fa-car-side", resizable: true },
     position: { width: 840, height: 640 },
     actions: {
       anadir: HBPersecucion.#anadir,
@@ -55,10 +56,10 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
     const participantes = e.participantes.map(p => {
       const total = totalDe(p);
       let estado = "";
-      if (carrera && total >= e.meta) estado = "En meta";
+      if (carrera && total >= e.meta) estado = tr("hardboiled.UI.EnMeta");
       if (!carrera && p.rol === "perseguido") {
         const ventaja = total - maxPerseguidor;
-        estado = ventaja >= e.perder ? "Escapa" : ventaja <= 0 && e.ronda > 0 ? "Alcanzado" : `Ventaja ${ventaja}`;
+        estado = ventaja >= e.perder ? "Escapa" : ventaja <= 0 && e.ronda > 0 ? "Alcanzado" : tr("hardboiled.UI.VentajaVentaja", { ventaja });
       }
       return {
         ...p, total,
@@ -74,7 +75,7 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
       metaPos: carrera ? Math.clamp(e.meta / tope, 0, 1) * 100 : null,
       escapePos: !carrera ? Math.clamp((maxPerseguidor + e.perder) / tope, 0, 1) * 100 : null,
       config: HB.persecucion,
-      roles: carrera ? { corredor: "Competidor" } : { perseguido: "Perseguido", perseguidor: "Perseguidor" }
+      roles: carrera ? { corredor: "Competidor" } : { perseguido: tr("hardboiled.UI.Perseguido"), perseguidor: tr("hardboiled.UI.Perseguidor") }
     };
   }
 
@@ -100,7 +101,7 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static async #anadir() {
     const tokens = canvas.tokens?.controlled ?? [];
-    if (!tokens.length) return ui.notifications.warn("Selecciona los tokens que participan.");
+    if (!tokens.length) return ui.notifications.warn(tr("hardboiled.UI.SeleccionaLosTokensQueParticipan"));
     const e = HBPersecucion.estado;
     for (const t of tokens) {
       if (!t.actor || e.participantes.some(p => p.uuid === t.document.uuid)) continue;
@@ -139,9 +140,9 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static async #nueva() {
     const ok = await DialogV2.confirm({
-      window: { title: "Nueva escena" },
+      window: { title: tr("hardboiled.UI.NuevaEscena") },
       classes: ["hardboiled", "hb-dialogo"],
-      content: `<p class="hb-dialogo-texto">¿Borrar todos los participantes y empezar de cero?</p>`
+      content: `<p class="hb-dialogo-texto">${tr("hardboiled.UI.BorrarTodosLosParticipantesYEmpezar")}</p>`
     });
     if (ok) await HBPersecucion.guardar(NUEVA());
   }
@@ -149,7 +150,7 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
   /** Tira una ronda de controles opuestos para todos los participantes. */
   static async #tirar() {
     const e = HBPersecucion.estado;
-    if (!e.participantes.length) return ui.notifications.warn("No hay participantes.");
+    if (!e.participantes.length) return ui.notifications.warn(tr("hardboiled.UI.NoHayParticipantes"));
     const modLugar = HB.persecucion.localizacion[e.localizacion]?.mod ?? 0;
     const modClima = HB.persecucion.clima[e.clima]?.mod ?? 0;
     const rolls = [];
@@ -163,11 +164,11 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
       const rasgo = actor.valorRasgo(tipo, p.habilidad);
       const aPie = p.habilidad === "destreza";
       const mods = [
-        { label: "Lugar", value: modLugar },
-        { label: "Clima", value: modClima },
+        { label: tr("hardboiled.UI.Lugar"), value: modLugar },
+        { label: tr("hardboiled.UI.Clima"), value: modClima },
         ...actor.modificadoresAutomaticos(tipo, p.habilidad)
       ];
-      if (!aPie) mods.push({ label: "Maniobrabilidad", value: Number(p.maniobra) || 0 });
+      if (!aPie) mods.push({ label: tr("hardboiled.UI.Maniobrabilidad"), value: Number(p.maniobra) || 0 });
       let base = rasgo.base;
       if (rasgo.sinHabilidad) base = Math.floor(actor.system.atributo("destreza") / 10);
       const objetivo = base + sumaMods(mods);
@@ -191,7 +192,7 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
     if (carrera) {
       const llegan = e.participantes.filter(p => totalDe(p) >= e.meta).sort((a, b) => totalDe(b) - totalDe(a));
       if (llegan.length) {
-        desenlace = `${llegan[0].nombre} cruza la meta primero.`;
+        desenlace = tr("hardboiled.UI.NombreCruzaLaMetaPrimero", { nombre: llegan[0].nombre });
         e.final = desenlace;
       }
     } else {
@@ -210,9 +211,9 @@ export class HBPersecucion extends HandlebarsApplicationMixin(ApplicationV2) {
     await crearTarjeta({
       tarjeta: "nota",
       estilo: "persecucion",
-      titulo: `${carrera ? "Carrera" : "Persecución"} · Tirada ${e.ronda}`,
+      titulo: tr("hardboiled.UI.PTiradaRonda", { p: carrera ? tr("hardboiled.UI.Carrera") : tr("hardboiled.UI.Persecucion"), ronda: e.ronda }),
       tabla: { cabecera: ["Participante", "D100", "NE", "Acumulado", "Acciones"], filas },
-      cuerpo: `${desenlace ? `<p class="hb-desenlace">${desenlace}</p>` : ""}<p class="hb-pie">Cada 25 puntos de Nivel de Éxito (sin contar la velocidad) permiten una acción adicional.</p>`
+      cuerpo: `${desenlace ? `<p class="hb-desenlace">${desenlace}</p>` : ""}<p class="hb-pie">${tr("hardboiled.UI.Cada25PuntosDeNivelDe")}</p>`
     }, { rolls, modo: "public" });
   }
 }

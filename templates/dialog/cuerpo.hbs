@@ -1,22 +1,22 @@
 <div class="hb-dialogo-cuerpo">
   <div class="hb-dialogo-cabecera">
-    <span class="hb-dialogo-rasgo">Pelear{{#if arma}} · {{arma.nombre}}{{/if}}</span>
+    <span class="hb-dialogo-rasgo">{{localize "hardboiled.UI.Pelear"}}{{#if arma}} · {{arma.nombre}}{{/if}}</span>
     <span class="hb-dialogo-valor">{{#if rasgo.sinHabilidad}}—{{else}}{{rasgo.base}}%{{/if}}</span>
   </div>
-  <p class="hb-dialogo-nota">Daño: {{#if arma}}{{arma.danio}} + {{/if}}Pegada {{pegada}}</p>
+  <p class="hb-dialogo-nota">{{localize "hardboiled.UI.Dano2"}} {{#if arma}}{{arma.danio}} + {{/if}}{{localize "hardboiled.UI.PegadaPegada" pegada=pegada}}</p>
   <fieldset class="hb-grupo hb-maniobras">
-    <legend>Maniobra</legend>
+    <legend>{{localize "hardboiled.UI.Maniobra"}}</legend>
     {{#each maniobras}}
     <label class="hb-radio"><input type="radio" name="maniobra" value="{{@key}}" {{#if (hbIgual @key "golpear")}}checked{{/if}}>
       <span><strong>{{label}}</strong> <small>{{hint}}</small></span>
     </label>
     {{/each}}
   </fieldset>
-  <label class="hb-casilla"><input type="checkbox" name="oportunidad"> Ataque de oportunidad contra quien huye (−20%, no puede defenderse)</label>
+  <label class="hb-casilla"><input type="checkbox" name="oportunidad"> {{localize "hardboiled.UI.AtaqueDeOportunidadContraQuienHuye"}}</label>
   {{> "systems/hardboiled/templates/dialog/parcial-mods.hbs"}}
   {{#if objetivos.length}}
-  <p class="hb-dialogo-nota">Objetivo: {{#each objetivos}}{{nombre}}{{#unless @last}}, {{/unless}}{{/each}}. Podrá esquivar con Destreza o parar con Pelear.</p>
+  <p class="hb-dialogo-nota">{{localize "hardboiled.UI.Objetivo2"}} {{#each objetivos}}{{nombre}}{{#unless @last}}, {{/unless}}{{/each}}{{localize "hardboiled.UI.PodraEsquivarConDestrezaOParar"}}</p>
   {{else}}
-  <p class="hb-dialogo-nota">Sin objetivo marcado: se tirará sin defensa del rival.</p>
+  <p class="hb-dialogo-nota">{{localize "hardboiled.UI.SinObjetivoMarcadoSeTiraraSin"}}</p>
   {{/if}}
 </div>

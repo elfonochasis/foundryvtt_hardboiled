@@ -6,6 +6,7 @@ import {
 
 const { renderTemplate } = foundry.applications.handlebars;
 import { modoActual, opcionesDeModo } from "./modos.mjs";
+import { t as tr } from "../i18n.mjs";
 const { DialogV2 } = foundry.applications.api;
 const FormDataExtended = foundry.applications.ux.FormDataExtended;
 
@@ -36,10 +37,10 @@ export function evaluar(tirada, objetivo) {
 
 /** Sello de goma que se estampa en la tarjeta. */
 export function sello(res, { ataque = false, encasquillada = false } = {}) {
-  if (encasquillada) return { texto: "Encasquillada", clase: "negro" };
-  if (res.critico && ataque) return { texto: "Crítico", clase: "rojo doble" };
-  if (res.exito) return { texto: "Éxito", clase: "verde" };
-  return { texto: "Fracaso", clase: "rojo" };
+  if (encasquillada) return { texto: tr("hardboiled.UI.Encasquillada"), clase: "negro" };
+  if (res.critico && ataque) return { texto: tr("hardboiled.UI.Critico"), clase: "rojo doble" };
+  if (res.exito) return { texto: tr("hardboiled.UI.Exito"), clase: "verde" };
+  return { texto: tr("hardboiled.UI.Fracaso"), clase: "rojo" };
 }
 
 /** Suma de modificadores activos. */
@@ -82,14 +83,14 @@ export async function dialogo(titulo, plantilla, contexto, { etiquetaBoton = "Ti
       callback: (event, button) => new FormDataExtended(button.form).object
     }, {
       action: "cancelar",
-      label: "Cancelar"
+      label: tr("hardboiled.UI.Cancelar")
     }],
     rejectClose: false
   }).then(r => {
     if (!r || typeof r !== "object") return null;
     r.modsVirtud = [];
-    if (r.virtudFavor) r.modsVirtud.push({ label: "Virtud o vicio a favor", value: 20 });
-    if (r.virtudContra) r.modsVirtud.push({ label: "Virtud o vicio en contra", value: -20 });
+    if (r.virtudFavor) r.modsVirtud.push({ label: tr("hardboiled.UI.VirtudOVicioAFavor"), value: 20 });
+    if (r.virtudContra) r.modsVirtud.push({ label: tr("hardboiled.UI.VirtudOVicioEnContra"), value: -20 });
     return r;
   });
 }
@@ -103,7 +104,7 @@ function modsDesdeFormulario(datos, automaticos) {
   const dif = HB.dificultades[datos.dificultad];
   if (dif && dif.mod) mods.push({ label: dif.label, value: dif.mod });
   const libre = Number(datos.mod) || 0;
-  if (libre) mods.push({ label: "Modificador", value: libre });
+  if (libre) mods.push({ label: tr("hardboiled.UI.Modificador"), value: libre });
   mods.push(...(datos.modsVirtud ?? []));
   return mods;
 }
@@ -165,7 +166,7 @@ export async function control(actor, opciones = {}) {
   if (rasgo.sinHabilidad) {
     const attr = datosForm.atributoBase in HB.atributos ? datosForm.atributoBase : HB.habilidades[clave].atributo;
     base = Math.floor(actor.system.atributo(attr) / 10);
-    notas.push(`Sin la Habilidad: decenas de ${HB.atributos[attr].label} como unidades.`);
+    notas.push(tr("hardboiled.UI.SinLaHabilidadDecenasDeLabel", { label: HB.atributos[attr].label }));
   }
 
   const mods = [...extras, ...modsDesdeFormulario(datosForm, automaticos)];
@@ -178,7 +179,7 @@ export async function control(actor, opciones = {}) {
     clase: tipo,
     actor: { uuid: actor.uuid, nombre: actor.name, img: actor.img },
     titulo: rasgo.etiqueta,
-    subtitulo: tipo === "atributo" ? "Control de Atributo" : tipo === "moral" ? "Moralidad e Inmoralidad" : "Control de Habilidad",
+    subtitulo: tipo === "atributo" ? tr("hardboiled.UI.ControlDeAtributo") : tipo === "moral" ? tr("hardboiled.UI.MoralidadEInmoralidad") : tr("hardboiled.UI.ControlDeHabilidad"),
     contexto: opciones.contexto ?? null,
     rasgo: { tipo, clave },
     base,
@@ -194,10 +195,10 @@ export async function control(actor, opciones = {}) {
   if (opciones.sorpresa && !res.exito) {
     const prolongada = game.settings.get(SYSTEM_ID, "sorpresaProlongada");
     const turnos = prolongada ? tableValue(HB.tablas.sorpresa, roll.total - actor.system.atributo("perspicacia")) : 1;
-    datos.notas.push(`Sorprendido durante ${turnos} turno${turnos > 1 ? "s" : ""}: no puede actuar, aunque sí parar o esquivar${prolongada ? " (salvo en el primer turno, si el DJ lo decide)" : ""}.`);
+    datos.notas.push(tr("hardboiled.UI.SorprendidoDuranteTurnosTurnoPNo", { turnos, p: turnos > 1 ? "s" : "", p2: prolongada ? tr("hardboiled.UI.SalvoEnElPrimerTurnoSi") : "" }));
     await aplicarConsecuencia(actor, "sorprendido");
   } else if (opciones.sorpresa) {
-    datos.notas.push("No le pillan desprevenido: actúa con normalidad en el primer turno.");
+    datos.notas.push(tr("hardboiled.UI.NoLePillanDesprevenidoActuaCon"));
   }
   if (res.exito && opciones.notasExito) datos.notas.push(...opciones.notasExito);
   if (!res.exito && opciones.notasFallo) datos.notas.push(...opciones.notasFallo);
@@ -207,8 +208,8 @@ export async function control(actor, opciones = {}) {
     datos.opuesto = {
       tipo: tipoOpuesto,
       defensas: tipoOpuesto === "social"
-        ? [{ id: "resistir", label: "Resistir" }]
-        : [{ id: "oponer", label: "Oponerse" }],
+        ? [{ id: "resistir", label: tr("hardboiled.UI.Resistir") }]
+        : [{ id: "oponer", label: tr("hardboiled.UI.Oponerse") }],
       objetivos: objetivos.map(o => ({ ...o, resultado: null, desenlace: null }))
     };
   }
@@ -236,7 +237,7 @@ registrarAccionGM("estado", async ({ actorUuid, estado, activo }) => {
 export function opcionesDefensa(actor, datos, idDefensa) {
   const op = datos.opuesto;
   if (op.tipo === "social") {
-    const opciones = [{ id: "carisma", label: "Carisma", tipo: "atributo", clave: "carisma" }];
+    const opciones = [{ id: "carisma", label: tr("hardboiled.Datos._.Carisma"), tipo: "atributo", clave: "carisma" }];
     const extra = new Set();
     for (const dote of actor.itemTypes.dote ?? []) for (const h of dote.system.resiste) extra.add(h);
     for (const h of extra) {
@@ -252,11 +253,11 @@ export function opcionesDefensa(actor, datos, idDefensa) {
       for (const arma of actor.itemTypes.arma ?? []) {
         if (arma.system.equipada) bono = Math.max(bono, Number(arma.system.parada) || 0);
       }
-      if (bono) return [{ ...defensa, bono, bonoLabel: "Arma o escudo para parar" }];
+      if (bono) return [{ ...defensa, bono, bonoLabel: tr("hardboiled.UI.ArmaOEscudoParaParar") }];
     }
     return [defensa];
   }
-  if (op.evitar) return [{ id: "destreza", label: "Destreza (evitar los disparos)", tipo: "atributo", clave: "destreza" }];
+  if (op.evitar) return [{ id: "destreza", label: tr("hardboiled.UI.DestrezaEvitarLosDisparos"), tipo: "atributo", clave: "destreza" }];
   // Genérico: sugerido primero y luego cualquier rasgo
   const opciones = [];
   const sugerido = HB.oposicionSugerida[datos.rasgo?.clave];
@@ -272,12 +273,12 @@ export async function defender(message, indice, idDefensa) {
   const obj = datos.opuesto?.objetivos?.[indice];
   if (!obj) return;
   const actor = actorDesdeUuid(obj.uuid) ?? actorDesdeUuid(obj.actorUuid);
-  if (!actor) return ui.notifications.warn("No se encuentra al actor objetivo.");
-  if (!actor.isOwner) return ui.notifications.warn("Solo quien controla a ese personaje puede responder.");
-  if (obj.resultado) return ui.notifications.info("Ese personaje ya ha respondido.");
+  if (!actor) return ui.notifications.warn(tr("hardboiled.UI.NoSeEncuentraAlActorObjetivo"));
+  if (!actor.isOwner) return ui.notifications.warn(tr("hardboiled.UI.SoloQuienControlaAEsePersonaje"));
+  if (obj.resultado) return ui.notifications.info(tr("hardboiled.UI.EsePersonajeYaHaRespondido"));
 
   if (idDefensa === "ninguna") {
-    const resultado = { etiqueta: "Sin defensa", sinDefensa: true, exito: false, ne: 0, critico: false, tirada: null, objetivo: null };
+    const resultado = { etiqueta: tr("hardboiled.UI.SinDefensa2"), sinDefensa: true, exito: false, ne: 0, critico: false, tirada: null, objetivo: null };
     return ejecutarComoGM("defensa", { messageId: message.id, indice, resultado }, message.canUserModify(game.user, "update"));
   }
 
@@ -302,13 +303,13 @@ export async function defender(message, indice, idDefensa) {
   let base = rasgo.base;
   if (rasgo.sinHabilidad) base = Math.floor(actor.system.atributo(HB.habilidades[opcion.clave].atributo) / 10);
   const mods = [];
-  if (opcion.bono) mods.push({ label: opcion.bonoLabel ?? "Bonificador", value: opcion.bono });
+  if (opcion.bono) mods.push({ label: opcion.bonoLabel ?? tr("hardboiled.UI.Bonificador"), value: opcion.bono });
   // Solo se aplican los automáticos de la primera opción si coincide
   if (opcion.id === primera.id) automaticos.forEach((m, i) => { if (r[`auto${i}`]) mods.push(m); });
   else mods.push(...automaticos);
   const dif = HB.dificultades[r.dificultad];
   if (dif?.mod) mods.push({ label: dif.label, value: dif.mod });
-  if (Number(r.mod)) mods.push({ label: "Modificador", value: Number(r.mod) });
+  if (Number(r.mod)) mods.push({ label: tr("hardboiled.UI.Modificador"), value: Number(r.mod) });
   mods.push(...(r.modsVirtud ?? []));
 
   const objetivo = base + sumaMods(mods);
@@ -368,21 +369,21 @@ export function resolverOpuesto(datos, obj) {
   const textos = {
     social: {
       atacante: `${obj.nombre} queda convencido.`,
-      defensor: `${obj.nombre} resiste y puede invertir el conflicto.`,
-      empate: "Empate: el DJ interpreta la escena.",
-      nadie: "Nadie convence a nadie."
+      defensor: tr("hardboiled.UI.NombreResisteYPuedeInvertirEl", { nombre: obj.nombre }),
+      empate: tr("hardboiled.UI.EmpateElDjInterpretaLaEscena"),
+      nadie: tr("hardboiled.UI.NadieConvenceANadie")
     },
     cuerpo: {
-      atacante: critico ? "¡Impacto crítico!" : "Impacta.",
+      atacante: critico ? tr("hardboiled.UI.ImpactoCritico2") : "Impacta.",
       defensor: D.sinDefensa ? "Falla." : `${obj.nombre} lo evita (${D.etiqueta}).`,
-      empate: "Empate: el golpe no llega a entrar.",
-      nadie: "Ambos fallan: el golpe no entra."
+      empate: tr("hardboiled.UI.EmpateElGolpeNoLlegaA"),
+      nadie: tr("hardboiled.UI.AmbosFallanElGolpeNoEntra")
     },
     generico: {
-      atacante: `Gana ${datos.actor.nombre}.`,
-      defensor: `Gana ${obj.nombre}.`,
-      empate: "Empate: el DJ interpreta la escena.",
-      nadie: "Ambos fallan."
+      atacante: tr("hardboiled.UI.GanaNombre", { nombre: datos.actor.nombre }),
+      defensor: tr("hardboiled.UI.GanaNombre", { nombre: obj.nombre }),
+      empate: tr("hardboiled.UI.EmpateElDjInterpretaLaEscena"),
+      nadie: tr("hardboiled.UI.AmbosFallan")
     }
   };
   const t = textos[datos.opuesto.tipo] ?? textos.generico;
@@ -398,17 +399,17 @@ export async function invertirConflicto(message, indice) {
   const datos = message.flags[SYSTEM_ID];
   const obj = datos.opuesto?.objetivos?.[indice];
   const actor = actorDesdeUuid(obj?.uuid) ?? actorDesdeUuid(obj?.actorUuid);
-  if (!actor?.isOwner) return ui.notifications.warn("Solo quien controla a ese personaje puede invertir el conflicto.");
+  if (!actor?.isOwner) return ui.notifications.warn(tr("hardboiled.UI.SoloQuienControlaAEsePersonaje2"));
   const iniciador = await fromUuid(datos.actor.uuid);
   if (!iniciador) return;
 
   const r = await DialogV2.wait({
-    window: { title: `${actor.name} — Invertir el conflicto` },
+    window: { title: tr("hardboiled.UI.NameInvertirElConflicto", { name: actor.name }) },
     classes: ["hardboiled", "hb-dialogo"],
-    content: `<p class="hb-dialogo-texto">¿Con qué Habilidad social intenta ${actor.name} convencer a ${iniciador.name}?</p>
+    content: `<p class="hb-dialogo-texto">${tr("hardboiled.UI.ConQueHabilidadSocialIntentaName", { name: actor.name, name2: iniciador.name })}</p>
       <div class="hb-campo"><select name="habilidad">${HB.habilidadesSociales.map(h =>
         `<option value="${h}">${HB.habilidades[h].label} (${actor.system.habilidad(h)}%)</option>`).join("")}</select></div>`,
-    buttons: [{ action: "ok", label: "Continuar", default: true, callback: (e, b) => new FormDataExtended(b.form).object }],
+    buttons: [{ action: "ok", label: tr("hardboiled.UI.Continuar"), default: true, callback: (e, b) => new FormDataExtended(b.form).object }],
     rejectClose: false
   });
   if (!r?.habilidad) return;
@@ -416,7 +417,7 @@ export async function invertirConflicto(message, indice) {
   return control(actor, {
     tipo: "habilidad",
     clave: r.habilidad,
-    contexto: `Invierte el conflicto social contra ${iniciador.name}`,
+    contexto: tr("hardboiled.UI.InvierteElConflictoSocialContraName", { name: iniciador.name }),
     tipoOpuesto: "social",
     objetivos: [{
       uuid: tok?.document.uuid ?? iniciador.uuid,
@@ -437,21 +438,21 @@ export async function invertirConflicto(message, indice) {
  */
 export async function controlGrupo() {
   const tokens = (canvas.tokens?.controlled ?? []).filter(t => t.actor);
-  if (tokens.length < 2) return ui.notifications.warn("Selecciona al menos dos tokens: el conductor del esfuerzo y quienes le ayudan.");
+  if (tokens.length < 2) return ui.notifications.warn(tr("hardboiled.UI.SeleccionaAlMenosDosTokensEl"));
   const rasgos = [
     ...Object.entries(HB.atributos).map(([k, a]) => ({ id: `atributo.${k}`, label: a.label })),
     ...Object.entries(HB.habilidades).map(([k, h]) => ({ id: `habilidad.${k}`, label: h.label }))
   ];
   const r = await DialogV2.wait({
-    window: { title: "Control de grupo", icon: "fa-solid fa-people-group" },
+    window: { title: tr("hardboiled.UI.ControlDeGrupo"), icon: "fa-solid fa-people-group" },
     classes: ["hardboiled", "hb-dialogo"],
     position: { width: 400 },
     content: `<div class="hb-dialogo-cuerpo">
-      <label class="hb-campo"><span>Conductor del esfuerzo</span><select name="lider">${tokens.map(t => `<option value="${t.id}">${t.name}</option>`).join("")}</select></label>
-      <label class="hb-campo"><span>Rasgo</span><select name="rasgo">${rasgos.map(x => `<option value="${x.id}">${x.label}</option>`).join("")}</select></label>
-      <p class="hb-dialogo-nota">Los demás tiran primero: +10% por cada éxito y −10% por cada fallo para el conductor.</p>
+      <label class="hb-campo"><span>${tr("hardboiled.UI.ConductorDelEsfuerzo")}</span><select name="lider">${tokens.map(t => `<option value="${t.id}">${t.name}</option>`).join("")}</select></label>
+      <label class="hb-campo"><span>${tr("hardboiled.UI.Rasgo")}</span><select name="rasgo">${rasgos.map(x => `<option value="${x.id}">${x.label}</option>`).join("")}</select></label>
+      <p class="hb-dialogo-nota">${tr("hardboiled.UI.LosDemasTiranPrimero10Por")}</p>
     </div>`,
-    buttons: [{ action: "ok", label: "Tirar", default: true, callback: (e, b) => new FormDataExtended(b.form).object }, { action: "cancelar", label: "Cancelar" }],
+    buttons: [{ action: "ok", label: tr("hardboiled.UI.Tirar"), default: true, callback: (e, b) => new FormDataExtended(b.form).object }, { action: "cancelar", label: tr("hardboiled.UI.Cancelar") }],
     rejectClose: false
   });
   if (!r?.rasgo) return null;
@@ -472,8 +473,8 @@ export async function controlGrupo() {
   }
   return control(lider.actor, {
     tipo, clave,
-    contexto: `Control de grupo (${tokens.length} participantes)`,
-    mods: mod ? [{ label: "Ayuda del grupo", value: mod }] : [],
+    contexto: tr("hardboiled.UI.ControlDeGrupoLengthParticipantes", { length: tokens.length }),
+    mods: mod ? [{ label: tr("hardboiled.UI.AyudaDelGrupo"), value: mod }] : [],
     notasExito: notas,
     notasFallo: notas
   });

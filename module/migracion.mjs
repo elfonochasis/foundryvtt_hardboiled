@@ -1,5 +1,6 @@
 import { PATH, SYSTEM_ID } from "./config.mjs";
 import { RETRATOS_ANTIGUOS, RETRATO_ACTUAL } from "./documents/actor.mjs";
+import { t as tr } from "./i18n.mjs";
 
 /** Sustituye una ruta de retrato antiguo por la nueva. */
 function rutaNueva(ruta) {
@@ -37,6 +38,6 @@ export async function migrarMundo() {
     if (upds.length) { await escena.updateEmbeddedDocuments("Token", upds); cambios += upds.length; }
   }
 
-  if (cambios) ui.notifications.info(`Hardboiled: ${cambios} retrato(s) actualizados al nuevo diseño.`);
+  if (cambios) ui.notifications.info(tr("hardboiled.UI.HardboiledCambiosRetratoSActualizadosAl", { cambios }));
   await game.settings.set(SYSTEM_ID, "versionMigrada", game.system.version);
 }

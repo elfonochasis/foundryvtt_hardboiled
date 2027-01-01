@@ -5,6 +5,7 @@ import {
   actorDesdeUuid, objetivosActuales, tokenDe, distanciaEntre
 } from "./chat.mjs";
 import { control, dialogo, evaluar, sello, sumaMods, conSigno, resolverOpuesto } from "./control.mjs";
+import { t as tr, registraDatos } from "../i18n.mjs";
 
 /* -------------------------------------------- */
 /*  Utilidades                                   */
@@ -49,9 +50,9 @@ export async function ataqueCuerpo(actor, arma = null) {
   const objetivos = objetivosActuales().filter(o => o.actorUuid !== actor.uuid);
   const rasgo = actor.valorRasgo("habilidad", "pelear");
   const automaticos = actor.modificadoresAutomaticos("habilidad", "pelear");
-  if (arma?.system.penalizador) automaticos.push({ label: "Arma", value: arma.system.penalizador });
+  if (arma?.system.penalizador) automaticos.push({ label: tr("hardboiled.UI.Arma"), value: arma.system.penalizador });
 
-  const r = await dialogo(`${actor.name} — Ataque cuerpo a cuerpo`, `${PATH}/templates/dialog/cuerpo.hbs`, {
+  const r = await dialogo(tr("hardboiled.UI.NameAtaqueCuerpoACuerpo", { name: actor.name }), `${PATH}/templates/dialog/cuerpo.hbs`, {
     rasgo, automaticos, objetivos, conSigno,
     arma: arma ? { nombre: arma.name, danio: arma.system.danio } : null,
     pegada: pegadaDe(actor),
@@ -61,17 +62,17 @@ export async function ataqueCuerpo(actor, arma = null) {
 
   const mods = [];
   automaticos.forEach((m, i) => { if (r[`auto${i}`]) mods.push(m); });
-  if (r.oportunidad) mods.push({ label: "Ataque de oportunidad", value: -20 });
+  if (r.oportunidad) mods.push({ label: tr("hardboiled.UI.AtaqueDeOportunidad"), value: -20 });
   const dif = HB.dificultades[r.dificultad];
   if (dif?.mod) mods.push({ label: dif.label, value: dif.mod });
-  if (Number(r.mod)) mods.push({ label: "Modificador", value: Number(r.mod) });
+  if (Number(r.mod)) mods.push({ label: tr("hardboiled.UI.Modificador"), value: Number(r.mod) });
   mods.push(...(r.modsVirtud ?? []));
 
   let base = rasgo.base;
   const notas = [];
   if (rasgo.sinHabilidad) {
     base = Math.floor(actor.system.atributo("destreza") / 10);
-    notas.push("Sin la Habilidad Pelear: decenas de Destreza como unidades.");
+    notas.push(tr("hardboiled.UI.SinLaHabilidadPelearDecenasDe"));
   }
   const objetivo = base + sumaMods(mods);
   const roll = await new Roll("1d100").evaluate();
@@ -79,16 +80,16 @@ export async function ataqueCuerpo(actor, arma = null) {
   const maniobra = HB.maniobras[r.maniobra] ? r.maniobra : "golpear";
 
   let defensas = [
-    { id: "esquivar", label: "Esquivar", tipo: "atributo", clave: "destreza" },
-    { id: "parar", label: "Parar", tipo: "habilidad", clave: "pelear" }
+    { id: "esquivar", label: tr("hardboiled.UI.Esquivar"), tipo: "atributo", clave: "destreza" },
+    { id: "parar", label: tr("hardboiled.UI.Parar"), tipo: "habilidad", clave: "pelear" }
   ];
   if (maniobra === "arrebatar") defensas = [
-    { id: "vigor", label: "Vigor (+10%)", tipo: "atributo", clave: "vigor", bono: 10, bonoLabel: "Retener el arma" },
-    { id: "destreza", label: "Destreza (+10%)", tipo: "atributo", clave: "destreza", bono: 10, bonoLabel: "Retener el arma" }
+    { id: "vigor", label: tr("hardboiled.UI.Vigor10"), tipo: "atributo", clave: "vigor", bono: 10, bonoLabel: tr("hardboiled.UI.RetenerElArma") },
+    { id: "destreza", label: tr("hardboiled.UI.Destreza10"), tipo: "atributo", clave: "destreza", bono: 10, bonoLabel: tr("hardboiled.UI.RetenerElArma") }
   ];
-  if (maniobra === "liberarse") defensas = [{ id: "pelear", label: "Pelear", tipo: "habilidad", clave: "pelear" }];
+  if (maniobra === "liberarse") defensas = [{ id: "pelear", label: tr("hardboiled.UI.Pelear"), tipo: "habilidad", clave: "pelear" }];
   if (game.settings.get(SYSTEM_ID, "defensaSuerte")) {
-    defensas.push({ id: "suerte", label: "Suerte (sorprendido)", tipo: "atributo", clave: "suerte" });
+    defensas.push({ id: "suerte", label: tr("hardboiled.UI.SuerteSorprendido"), tipo: "atributo", clave: "suerte" });
   }
 
   const datos = {
@@ -96,7 +97,7 @@ export async function ataqueCuerpo(actor, arma = null) {
     clase: "cuerpo",
     actor: { uuid: actor.uuid, nombre: actor.name, img: actor.img },
     titulo: HB.maniobras[maniobra].label,
-    subtitulo: arma ? `Cuerpo a cuerpo · ${arma.name}` : "Cuerpo a cuerpo · Sin armas",
+    subtitulo: arma ? tr("hardboiled.UI.CuerpoACuerpoName", { name: arma.name }) : tr("hardboiled.UI.CuerpoACuerpoSinArmas"),
     rasgo: { tipo: "habilidad", clave: "pelear" },
     base,
     mods: mods.map(m => ({ label: m.label, value: m.value, txt: conSigno(m.value) })),
@@ -120,12 +121,12 @@ export async function ataqueCuerpo(actor, arma = null) {
     };
     if (r.oportunidad) {
       for (const o of datos.opuesto.objetivos) {
-        o.resultado = { etiqueta: "Sin defensa", sinDefensa: true, exito: false, ne: 0, critico: false };
+        o.resultado = { etiqueta: tr("hardboiled.UI.SinDefensa2"), sinDefensa: true, exito: false, ne: 0, critico: false };
         o.desenlace = resolverOpuesto(datos, o);
       }
     }
   } else if (res.exito && hayDanio) {
-    datos.botones.push({ accion: "hb-danio", label: res.critico ? "Daño crítico" : "Tirar daño" });
+    datos.botones.push({ accion: "hb-danio", label: res.critico ? tr("hardboiled.UI.DanoCritico") : tr("hardboiled.UI.TirarDano") });
   }
   datos.hayDanio = hayDanio;
   return crearTarjeta(datos, { actor, rolls: [roll], rollMode: r.rollMode });
@@ -141,7 +142,7 @@ export async function ataqueCuerpo(actor, arma = null) {
 export async function ataqueDistancia(actor, arma) {
   const s = arma.system;
   const arrojadiza = s.esArrojadiza;
-  if (s.encasquillada) return ui.notifications.warn(`${arma.name} está encasquillada. Desencasquíllala primero (acción simple y compleja).`);
+  if (s.encasquillada) return ui.notifications.warn(tr("hardboiled.UI.NameEstaEncasquilladaDesencasquillalaPri", { name: arma.name }));
 
   const objetivos = objetivosActuales().filter(o => o.actorUuid !== actor.uuid);
   const tokenPropio = tokenDe(actor);
@@ -155,7 +156,7 @@ export async function ataqueDistancia(actor, arma) {
   const automaticos = arrojadiza
     ? actor.modificadoresAutomaticos("atributo", "destreza")
     : actor.modificadoresAutomaticos("habilidad", "disparar");
-  if (s.penalizador) automaticos.push({ label: "Arma", value: s.penalizador });
+  if (s.penalizador) automaticos.push({ label: tr("hardboiled.UI.Arma"), value: s.penalizador });
 
   // Alcance de las arrojadizas: (Vigor + Destreza) / 10
   const alcanceEfectivo = arrojadiza ? actor.system.lanzamiento.parabola : s.alcance;
@@ -181,9 +182,9 @@ export async function ataqueDistancia(actor, arma) {
   automaticos.forEach((m, i) => { if (r[`auto${i}`]) mods.push(m); });
   const cuerpoACuerpo = !!r.cuerpo;
   const bandaElegida = BANDAS[r.banda] ?? BANDAS.basico;
-  if (bandaElegida.mod === null) return ui.notifications.warn("El objetivo está fuera de alcance.");
-  if (!(cuerpoACuerpo && r.banda === "bocajarro") && bandaElegida.mod) mods.push({ label: "Distancia", value: bandaElegida.mod });
-  if (cuerpoACuerpo) mods.push({ label: "Disparando en cuerpo a cuerpo", value: -20 });
+  if (bandaElegida.mod === null) return ui.notifications.warn(tr("hardboiled.UI.ElObjetivoEstaFueraDeAlcance"));
+  if (!(cuerpoACuerpo && r.banda === "bocajarro") && bandaElegida.mod) mods.push({ label: tr("hardboiled.UI.Distancia"), value: bandaElegida.mod });
+  if (cuerpoACuerpo) mods.push({ label: tr("hardboiled.UI.DisparandoEnCuerpoACuerpo"), value: -20 });
   const add = (cond, label, value) => { if (cond) mods.push({ label, value }); };
   add(r.apuntar, "Apuntar", 10);
   add(r.mira, "Mira telescópica", 10);
@@ -214,10 +215,10 @@ export async function ataqueDistancia(actor, arma) {
     if (modo === "corta") gasto = s.cdf.corta;
     if (modo === "media") gasto = Math.min(s.cdf.media, disp);
     if (modo === "vaciar") {
-      if (disp < Math.ceil(s.cdf.vaciar / 2)) return ui.notifications.warn("Solo se puede vaciar el cargador si tiene al menos la mitad de los proyectiles.");
+      if (disp < Math.ceil(s.cdf.vaciar / 2)) return ui.notifications.warn(tr("hardboiled.UI.SoloSePuedeVaciarElCargador"));
       gasto = disp;
     }
-    if (disp <= 0) return ui.notifications.warn(`${arma.name}: el cargador está vacío. Recarga (acción simple).`);
+    if (disp <= 0) return ui.notifications.warn(tr("hardboiled.UI.NameElCargadorEstaVacioRecarga", { name: arma.name }));
     if (gasto > disp) gasto = disp;
   }
   if (r.dobleDisparo && s.dobleCanon) add(true, "Ambos cañones", -10);
@@ -226,7 +227,7 @@ export async function ataqueDistancia(actor, arma) {
   const notas = [];
   if (rasgo.sinHabilidad) {
     base = Math.floor(actor.system.atributo("destreza") / 10);
-    notas.push("Sin la Habilidad Disparar: decenas de Destreza como unidades.");
+    notas.push(tr("hardboiled.UI.SinLaHabilidadDispararDecenasDe"));
   }
   const objetivo = base + sumaMods(mods);
   const roll = await new Roll("1d100").evaluate();
@@ -245,16 +246,16 @@ export async function ataqueDistancia(actor, arma) {
   if (modo === "media") extra = gasto * (menosLetal ? 1 : 2);
   if (modo === "vaciar") extra = gasto * (menosLetal ? 2 : 3);
 
-  if (encasquillada) notas.push("El arma se encasquilla: hace falta una acción simple y una compleja para volver a usarla.");
-  if (conMunicion) notas.push(`Gasta ${gasto} proyectil${gasto === 1 ? "" : "es"}; quedan ${Math.max(0, s.municion.value - gasto)}.`);
-  if (!res.exito && !encasquillada) notas.push("Si el objetivo tiene a alguien adyacente, la bala puede alcanzarle (1d10).");
+  if (encasquillada) notas.push(tr("hardboiled.UI.ElArmaSeEncasquillaHaceFalta"));
+  if (conMunicion) notas.push(tr("hardboiled.UI.GastaGastoProyectilPQuedanGasto2", { gasto, p: gasto === 1 ? "" : tr("hardboiled.UI.Es"), gasto2: Math.max(0, s.municion.value - gasto) }));
+  if (!res.exito && !encasquillada) notas.push(tr("hardboiled.UI.SiElObjetivoTieneAAlguien"));
 
   const datos = {
     tarjeta: "control",
     clase: "distancia",
     actor: { uuid: actor.uuid, nombre: actor.name, img: actor.img },
     titulo: arma.name,
-    subtitulo: arrojadiza ? "Lanzamiento" : `${HB.tiro.modo[modo].label.replace(/ \(.*\)/, "")}${distancia != null ? ` · ${distancia} m` : ""}`,
+    subtitulo: arrojadiza ? tr("hardboiled.UI.Lanzamiento") : `${HB.tiro.modo[modo].label.replace(/ \(.*\)/, "")}${distancia != null ? ` · ${distancia} m` : ""}`,
     rasgo: arrojadiza ? { tipo: "atributo", clave: "destreza" } : { tipo: "habilidad", clave: "disparar" },
     base,
     mods: mods.map(m => ({ label: m.label, value: m.value, txt: conSigno(m.value) })),
@@ -269,15 +270,15 @@ export async function ataqueDistancia(actor, arma) {
     opuesto: null
   };
 
-  if (res.exito) datos.botones.push({ accion: "hb-danio", label: res.critico ? "Daño crítico" : "Tirar daño" });
-  else if (!encasquillada) datos.botones.push({ accion: "hb-bala-perdida", label: "Bala perdida (1d10)" });
+  if (res.exito) datos.botones.push({ accion: "hb-danio", label: res.critico ? tr("hardboiled.UI.DanoCritico") : tr("hardboiled.UI.TirarDano") });
+  else if (!encasquillada) datos.botones.push({ accion: "hb-bala-perdida", label: tr("hardboiled.UI.BalaPerdida1d10") });
 
   // Ráfagas contra varios objetivos: pueden intentar evitarlas con Destreza
   if (res.exito && adicionales > 0 && objetivos.length > 1) {
     datos.opuesto = {
       tipo: "generico",
       evitar: true,
-      defensas: [{ id: "oponer", label: "Evitar los disparos" }],
+      defensas: [{ id: "oponer", label: tr("hardboiled.UI.EvitarLosDisparos") }],
       objetivos: objetivos.map(o => ({ ...o, resultado: null, desenlace: null }))
     };
   }
@@ -316,7 +317,7 @@ function rdDe(actor) {
 export async function tirarDanio(message, indice = null) {
   const d = message.flags[SYSTEM_ID];
   const actor = await fromUuid(d.actor.uuid);
-  if (!actor?.isOwner) return ui.notifications.warn("Solo quien ha atacado puede tirar el daño.");
+  if (!actor?.isOwner) return ui.notifications.warn(tr("hardboiled.UI.SoloQuienHaAtacadoPuedeTirar"));
   const arma = d.arma ? (actor.items.get(d.arma.id) ?? await fromUuid(d.arma.uuid)) : null;
   const cuerpo = d.clase === "cuerpo";
 
@@ -342,13 +343,13 @@ export async function tirarDanio(message, indice = null) {
 
   if (esFuego && game.settings.get(SYSTEM_ID, "fuegoReducido") && nDados > 0) {
     nDados -= 1;
-    notas.push("Daño de armas de fuego reducido (−1d10).");
+    notas.push(tr("hardboiled.UI.DanoDeArmasDeFuegoReducido2"));
   }
   if (arma?.system.reduccion && d.disparo?.distancia) {
     const menos = Math.floor(d.disparo.distancia / arma.system.reduccion);
     if (menos > 0) {
       nDados = Math.max(0, nDados - menos);
-      notas.push(`Perdigones dispersos a ${d.disparo.distancia} m: −${menos}d10.`);
+      notas.push(tr("hardboiled.UI.PerdigonesDispersosADistanciaMMenos", { distancia: d.disparo.distancia, menos }));
     }
   }
 
@@ -372,33 +373,33 @@ export async function tirarDanio(message, indice = null) {
     partes.pegada = critico && !arma ? peg * 3 : peg;
     if (game.settings.get(SYSTEM_ID, "letalidadCuerpo") === "ne") {
       partes.extra += Math.floor((d.ne || 0) / 10);
-      if (partes.extra) desglose.push(`+${partes.extra} por Nivel de Éxito`);
+      if (partes.extra) desglose.push(tr("hardboiled.UI.ExtraPorNivelDeExito", { extra: partes.extra }));
     }
     if (d.maniobra === "inconsciente") {
       partes.mitad = true;
-      notas.push("Intento de dejar inconsciente: mitad de daño.");
+      notas.push(tr("hardboiled.UI.IntentoDeDejarInconscienteMitadDe"));
     }
-    desglose.unshift(critico && !arma ? `Pegada ×3 (${partes.pegada})` : `Pegada +${partes.pegada}`);
+    desglose.unshift(critico && !arma ? tr("hardboiled.UI.Pegada3Pegada", { pegada: partes.pegada }) : tr("hardboiled.UI.PegadaPegada2", { pegada: partes.pegada }));
   } else if (d.disparo) {
     partes.extra += d.disparo.extra || 0;
-    if (d.disparo.extra) desglose.push(`+${d.disparo.extra} por la ráfaga`);
+    if (d.disparo.extra) desglose.push(tr("hardboiled.UI.ExtraPorLaRafaga", { extra: d.disparo.extra }));
     if (d.disparo.dividir > 1) {
       partes.dividir = d.disparo.dividir;
-      notas.push(`El daño se reparte entre ${d.disparo.dividir} objetivos.`);
+      notas.push(tr("hardboiled.UI.ElDanoSeReparteEntreDividir", { dividir: d.disparo.dividir }));
     }
     if (d.disparo.dobleDisparo) {
       partes.dosVeces = true;
-      notas.push("Ambos cañones: el daño se aplica dos veces.");
+      notas.push(tr("hardboiled.UI.AmbosCanonesElDanoSeAplica"));
     }
   }
-  if (critico) notas.unshift(arma ? "Impacto crítico: daño máximo del arma, doblado." : "Impacto crítico sin armas: Pegada ×3.");
+  if (critico) notas.unshift(arma ? tr("hardboiled.UI.ImpactoCriticoDanoMaximoDelArma") : tr("hardboiled.UI.ImpactoCriticoSinArmasPegada3"));
 
   const total = calcularDanio(partes, 0);
   const datos = {
     tarjeta: "danio",
     actor: d.actor,
     arma: d.arma,
-    titulo: arma ? arma.name : "Puñetazo",
+    titulo: arma ? arma.name : tr("hardboiled.UI.Punetazo2"),
     formula: [arma?.system.danio, cuerpo ? `Pegada` : null].filter(Boolean).join(" + "),
     partes,
     dadosTexto: dados.length ? dados.join(" · ") : "—",
@@ -422,8 +423,8 @@ export async function balaPerdida(message) {
   return crearTarjeta({
     tarjeta: "nota",
     estilo: "telegrama",
-    titulo: "Bala perdida",
-    cuerpo: `<p>El DJ asigna dos números del 1 al 10 a cada personaje adyacente al objetivo.</p><p class="hb-grande">${roll.total}</p><p>Si el número no está asignado, la bala no alcanza a nadie.</p>`
+    titulo: tr("hardboiled.UI.BalaPerdida"),
+    cuerpo: `<p>${tr("hardboiled.UI.ElDjAsignaDosNumerosDel")}</p><p class="hb-grande">${roll.total}</p><p>${tr("hardboiled.UI.SiElNumeroNoEstaAsignado")}</p>`
   }, { rolls: [roll], speaker: message.speaker });
 }
 
@@ -432,9 +433,9 @@ export async function aplicarDanioTarjeta(message, indice) {
   const d = message.flags[SYSTEM_ID];
   const o = d.objetivos?.[indice];
   if (!o) return;
-  if (o.aplicado) return ui.notifications.info("Ese daño ya se aplicó.");
+  if (o.aplicado) return ui.notifications.info(tr("hardboiled.UI.EseDanoYaSeAplico"));
   const actor = actorDesdeUuid(o.uuid) ?? actorDesdeUuid(o.actorUuid);
-  if (!actor) return ui.notifications.warn("No se encuentra el objetivo.");
+  if (!actor) return ui.notifications.warn(tr("hardboiled.UI.NoSeEncuentraElObjetivo"));
   const payload = { messageId: message.id, indice };
   return ejecutarComoGM("aplicarDanio", payload, actor.isOwner && message.canUserModify(game.user, "update"));
 }
@@ -455,7 +456,7 @@ registrarAccionGM("aplicarDanio", async ({ messageId, indice }) => {
 export async function aplicarASeleccionados(message, factor = 1) {
   const d = message.flags[SYSTEM_ID];
   const tokens = canvas.tokens?.controlled ?? [];
-  if (!tokens.length) return ui.notifications.warn("Selecciona uno o más tokens.");
+  if (!tokens.length) return ui.notifications.warn(tr("hardboiled.UI.SeleccionaUnoOMasTokens"));
   for (const t of tokens) {
     if (!t.actor?.isOwner) continue;
     const cantidad = factor < 0
@@ -481,15 +482,15 @@ export async function detonar(actor, item) {
     img: item.img,
     actor: actor ? { uuid: actor.uuid, nombre: actor.name, img: actor.img } : null,
     cuerpo: `<dl class="hb-dl">
-      <dt>Radio principal</dt><dd>${s.radioPrincipal} m · Suerte ${conSigno(s.suerteMod)} o muerte; si se supera, ${s.danioPrincipal || "sin daño"}</dd>
-      ${s.radioSecundario ? `<dt>Radio secundario</dt><dd>${s.radioSecundario} m más · ${s.suerteSecundario ? `Suerte ${conSigno(s.suerteMod)} o ` : ""}${s.danioSecundario || "—"}${s.suerteSecundario ? ", nada si se supera" : ""}</dd>` : ""}
-      ${s.arrojadizo && actor ? `<dt>Alcance de lanzamiento</dt><dd>${actor.system.lanzamiento.parabola} m</dd>` : ""}
+      <dt>${tr("hardboiled.UI.RadioPrincipal")}</dt><dd>${tr("hardboiled.UI.RadioprincipalMSuerteSuertemodOMuerte", { radioPrincipal: s.radioPrincipal, suerteMod: conSigno(s.suerteMod), p: s.danioPrincipal || tr("hardboiled.UI.SinDano") })}</dd>
+      ${s.radioSecundario ? `<dt>${tr("hardboiled.UI.RadioSecundario")}</dt><dd>${tr("hardboiled.UI.RadiosecundarioMMasPP2P3", { radioSecundario: s.radioSecundario, p: s.suerteSecundario ? tr("hardboiled.UI.SuerteSuertemodO", { suerteMod: conSigno(s.suerteMod) }) : "", p2: s.danioSecundario || "—", p3: s.suerteSecundario ? tr("hardboiled.UI.NadaSiSeSupera") : "" })}</dd>` : ""}
+      ${s.arrojadizo && actor ? `<dt>${tr("hardboiled.UI.AlcanceDeLanzamiento")}</dt><dd>${actor.system.lanzamiento.parabola} m</dd>` : ""}
     </dl>${s.notas ? `<p>${s.notas}</p>` : ""}`,
     botones: [
-      ...(s.arrojadizo && actor ? [{ accion: "hb-control", label: `Lanzar (Destreza, ${actor.system.lanzamiento.parabola} m)`, datos: { tipo: "atributo", clave: "destreza", contexto: `Lanzar ${item.name}: si falla, cae desviado a criterio del DJ` } }] : []),
-      { accion: "hb-explosion-suerte", label: "Suerte (radio principal)", datos: { mod: s.suerteMod } },
-      ...(s.danioPrincipal ? [{ accion: "hb-explosion-danio", label: `Daño ${s.danioPrincipal}`, datos: { formula: s.danioPrincipal } }] : []),
-      ...(s.danioSecundario ? [{ accion: "hb-explosion-danio", label: `Daño secundario ${s.danioSecundario}`, datos: { formula: s.danioSecundario } }] : [])
+      ...(s.arrojadizo && actor ? [{ accion: "hb-control", label: tr("hardboiled.UI.LanzarDestrezaParabolaM", { parabola: actor.system.lanzamiento.parabola }), datos: { tipo: "atributo", clave: "destreza", contexto: tr("hardboiled.UI.LanzarNameSiFallaCaeDesviado", { name: item.name }) } }] : []),
+      { accion: "hb-explosion-suerte", label: tr("hardboiled.UI.SuerteRadioPrincipal"), datos: { mod: s.suerteMod } },
+      ...(s.danioPrincipal ? [{ accion: "hb-explosion-danio", label: tr("hardboiled.UI.DanoDanioprincipal", { danioPrincipal: s.danioPrincipal }), datos: { formula: s.danioPrincipal } }] : []),
+      ...(s.danioSecundario ? [{ accion: "hb-explosion-danio", label: tr("hardboiled.UI.DanoSecundarioDaniosecundario", { danioSecundario: s.danioSecundario }), datos: { formula: s.danioSecundario } }] : [])
     ],
     objetivos
   };
@@ -510,7 +511,7 @@ export async function danioSimple(formula, titulo, speaker) {
     dadosTexto: dados.join(" · ") || "—",
     desglose: [],
     total: roll.total,
-    notas: ["Selecciona los tokens afectados y aplica el daño."],
+    notas: [tr("hardboiled.UI.SeleccionaLosTokensAfectadosYAplica")],
     objetivos: []
   };
   return crearTarjeta(datos, { rolls: [roll], speaker });
@@ -519,17 +520,19 @@ export async function danioSimple(formula, titulo, speaker) {
 /** Control de Vigor contra un veneno. */
 export async function resistirVeneno(actor, veneno) {
   const s = veneno.system;
-  const botonesExito = s.danioSupera ? [{ accion: "hb-danio-simple", label: `Daño ${s.danioSupera}`, datos: { formula: s.danioSupera, titulo: veneno.name } }] : [];
-  const botonesFallo = s.danioFalla ? [{ accion: "hb-danio-simple", label: `Daño ${s.danioFalla}`, datos: { formula: s.danioFalla, titulo: veneno.name } }] : [];
-  if (/suerte/i.test(s.efectoFalla)) botonesFallo.push({ accion: "hb-suerte", label: "Control de Suerte", datos: { mod: Number(s.efectoFalla.match(/([+-−]\s?\d+)\s?%/)?.[1]?.replace("−", "-").replace(/\s/g, "")) || 0, contexto: `Veneno: ${veneno.name}` } });
+  const botonesExito = s.danioSupera ? [{ accion: "hb-danio-simple", label: tr("hardboiled.UI.DanoDaniosupera", { danioSupera: s.danioSupera }), datos: { formula: s.danioSupera, titulo: veneno.name } }] : [];
+  const botonesFallo = s.danioFalla ? [{ accion: "hb-danio-simple", label: tr("hardboiled.UI.DanoDaniofalla", { danioFalla: s.danioFalla }), datos: { formula: s.danioFalla, titulo: veneno.name } }] : [];
+  if (/suerte/i.test(s.efectoFalla)) botonesFallo.push({ accion: "hb-suerte", label: tr("hardboiled.UI.ControlDeSuerte"), datos: { mod: Number(s.efectoFalla.match(/([+-−]\s?\d+)\s?%/)?.[1]?.replace("−", "-").replace(/\s/g, "")) || 0, contexto: tr("hardboiled.UI.VenenoName", { name: veneno.name }) } });
   return control(actor, {
     tipo: "atributo",
     clave: "vigor",
-    contexto: `Resistir ${veneno.name}`,
+    contexto: tr("hardboiled.UI.ResistirName", { name: veneno.name }),
     mods: s.modVigor ? [{ label: veneno.name, value: s.modVigor }] : [],
-    notasExito: [s.efectoSupera || "Sin efectos."],
+    notasExito: [s.efectoSupera || tr("hardboiled.UI.SinEfectos")],
     notasFallo: [s.efectoFalla || "—"],
     botonesExito,
     botonesFallo
   });
 }
+
+registraDatos({ BANDAS });

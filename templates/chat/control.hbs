@@ -14,22 +14,22 @@
       <span class="hb-dado">{{hbDecenas tirada}}</span><span class="hb-dado">{{hbUnidades tirada}}</span>
     </div>
     <div class="hb-t-contra">
-      <span class="hb-t-etiqueta">contra</span>
+      <span class="hb-t-etiqueta">{{localize "hardboiled.UI.Contra"}}</span>
       <span class="hb-t-objetivo">{{objetivo}}</span>
     </div>
     <span class="hb-sello {{sello.clase}}">{{sello.texto}}</span>
   </div>
 
   <div class="hb-t-ne">
-    {{#if exito}}Nivel de Éxito <strong>{{this.ne}}</strong>{{else}}Falla por <strong>{{hbAbs margen}}</strong>{{/if}}
+    {{#if exito}}{{localize "hardboiled.UI.NivelDeExito"}} <strong>{{this.ne}}</strong>{{else}}{{localize "hardboiled.UI.FallaPor"}} <strong>{{hbAbs margen}}</strong>{{/if}}
   </div>
 
   <details class="hb-t-desglose">
-    <summary>Base {{base}}{{#each mods}} · {{label}} {{txt}}{{/each}}</summary>
+    <summary>{{localize "hardboiled.UI.BaseBase" base=base}}{{#each mods}} · {{label}} {{txt}}{{/each}}</summary>
     <ul>
-      <li><span>Valor base</span><span>{{base}}</span></li>
+      <li><span>{{localize "hardboiled.UI.ValorBase"}}</span><span>{{base}}</span></li>
       {{#each mods}}<li><span>{{label}}</span><span>{{txt}}</span></li>{{/each}}
-      <li class="total"><span>Objetivo</span><span>{{objetivo}}</span></li>
+      <li class="total"><span>{{localize "hardboiled.UI.Objetivo"}}</span><span>{{objetivo}}</span></li>
     </ul>
   </details>
 
@@ -39,7 +39,7 @@
 
   {{#if opuesto}}
   <section class="hb-t-opuesto">
-    <h4 class="hb-t-opuesto-titulo">{{#if (hbIgual opuesto.tipo "social")}}Conflicto social{{else if (hbIgual opuesto.tipo "cuerpo")}}Defensa{{else}}Control opuesto{{/if}}</h4>
+    <h4 class="hb-t-opuesto-titulo">{{#if (hbIgual opuesto.tipo "social")}}{{localize "hardboiled.UI.ConflictoSocial"}}{{else if (hbIgual opuesto.tipo "cuerpo")}}{{localize "hardboiled.UI.Defensa"}}{{else}}{{localize "hardboiled.UI.ControlOpuesto"}}{{/if}}</h4>
     {{#each opuesto.objetivos}}
     <div class="hb-t-rival {{#if desenlace}}resuelto gana-{{desenlace.ganador}}{{/if}}">
       <img src="{{img}}" alt="">
@@ -47,13 +47,13 @@
         <span class="hb-t-rival-nombre">{{nombre}}</span>
         {{#if resultado}}
           {{#if resultado.sinDefensa}}
-          <span class="hb-t-rival-tirada">sin defensa</span>
+          <span class="hb-t-rival-tirada">{{localize "hardboiled.UI.SinDefensa"}}</span>
           {{else}}
-          <span class="hb-t-rival-tirada">{{resultado.etiqueta}}: <strong>{{hbDosCifras resultado.tirada}}</strong> contra {{resultado.objetivo}} · {{#if resultado.exito}}NE {{resultado.ne}}{{#if resultado.critico}} · crítico{{/if}}{{else}}falla{{/if}}</span>
+          <span class="hb-t-rival-tirada">{{resultado.etiqueta}}: <strong>{{hbDosCifras resultado.tirada}}</strong> {{localize "hardboiled.UI.ContraObjetivo" objetivo=resultado.objetivo}} {{#if resultado.exito}}{{localize "hardboiled.UI.NeNe" ne=resultado.ne}}{{#if resultado.critico}} {{localize "hardboiled.UI.Critico2"}}{{/if}}{{else}}{{localize "hardboiled.UI.Falla"}}{{/if}}</span>
           {{/if}}
           <span class="hb-t-desenlace">{{desenlace.texto}}</span>
         {{else}}
-          <span class="hb-t-espera">Esperando respuesta…</span>
+          <span class="hb-t-espera">{{localize "hardboiled.UI.EsperandoRespuesta"}}</span>
         {{/if}}
       </div>
       <div class="hb-acciones hb-acciones-rival">
@@ -62,14 +62,14 @@
           <button type="button" class="hb-boton-chat" data-action="hb-defender" data-indice="{{@../index}}" data-defensa="{{id}}">{{label}}</button>
           {{/each}}
           {{#if (hbIgual ../opuesto.tipo "cuerpo")}}
-          <button type="button" class="hb-boton-chat secundario" data-action="hb-defender" data-indice="{{@index}}" data-defensa="ninguna">Sin defensa</button>
+          <button type="button" class="hb-boton-chat secundario" data-action="hb-defender" data-indice="{{@index}}" data-defensa="ninguna">{{localize "hardboiled.UI.SinDefensa2"}}</button>
           {{/if}}
         {{else}}
           {{#if (hbIgual ../opuesto.tipo "cuerpo")}}{{#if (hbIgual desenlace.ganador "atacante")}}{{#if ../hayDanio}}
-          <button type="button" class="hb-boton-chat rojo" data-action="hb-danio" data-indice="{{@index}}">{{#if desenlace.critico}}Daño crítico{{else}}Daño{{/if}}</button>
+          <button type="button" class="hb-boton-chat rojo" data-action="hb-danio" data-indice="{{@index}}">{{#if desenlace.critico}}{{localize "hardboiled.UI.DanoCritico"}}{{else}}{{localize "hardboiled.UI.Dano"}}{{/if}}</button>
           {{/if}}{{/if}}{{/if}}
           {{#if (hbIgual ../opuesto.tipo "social")}}{{#if (hbIgual desenlace.ganador "defensor")}}
-          <button type="button" class="hb-boton-chat secundario" data-action="hb-invertir" data-indice="{{@index}}">Invertir el conflicto</button>
+          <button type="button" class="hb-boton-chat secundario" data-action="hb-invertir" data-indice="{{@index}}">{{localize "hardboiled.UI.InvertirElConflicto"}}</button>
           {{/if}}{{/if}}
         {{/unless}}
       </div>

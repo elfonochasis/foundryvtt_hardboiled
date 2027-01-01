@@ -20,8 +20,9 @@ import { activarSocket } from "./module/dice/chat.mjs";
 import { prepararMensaje } from "./module/dice/listeners.mjs";
 import { control, controlGrupo, conSigno } from "./module/dice/control.mjs";
 import { registrarSoporte } from "./module/soporte.mjs";
+import { t, D } from "./module/i18n.mjs";
 
-registrarSoporte({ id: "hardboiled", tipo: "system", titulo: "Hardboiled", repo: "https://github.com/elfonochasis/foundryvtt_hardboiled", oficial: true });
+registrarSoporte({ id: "hardboiled", tipo: "system", titulo: D("hardboiled.Datos._.Hardboiled", "Hardboiled"), repo: "https://github.com/elfonochasis/foundryvtt_hardboiled", oficial: true });
 
 /* -------------------------------------------- */
 /*  Inicialización                               */
@@ -73,9 +74,9 @@ Hooks.once("init", () => {
 
   // Hojas
   const DC = foundry.documents.collections;
-  DC.Actors.registerSheet(SYSTEM_ID, HBInvestigadorSheet, { types: ["investigador"], makeDefault: true, label: "Expediente del investigador" });
-  DC.Actors.registerSheet(SYSTEM_ID, HBPnjSheet, { types: ["pnj"], makeDefault: true, label: "Ficha policial (PNJ)" });
-  DC.Items.registerSheet(SYSTEM_ID, HBItemSheet, { makeDefault: true, label: "Ficha de prueba" });
+  DC.Actors.registerSheet(SYSTEM_ID, HBInvestigadorSheet, { types: ["investigador"], makeDefault: true, label: t("hardboiled.UI.ExpedienteDelInvestigador") });
+  DC.Actors.registerSheet(SYSTEM_ID, HBPnjSheet, { types: ["pnj"], makeDefault: true, label: t("hardboiled.UI.FichaPolicialPnj") });
+  DC.Items.registerSheet(SYSTEM_ID, HBItemSheet, { makeDefault: true, label: t("hardboiled.UI.FichaDePrueba") });
 
   registrarAjustes();
   registrarHelpers();
@@ -104,7 +105,7 @@ Hooks.on("getSceneControlButtons", controls => {
   if (!tokens?.tools) return;
   tokens.tools.hbPersecucion = {
     name: "hbPersecucion",
-    title: "Carreras y persecuciones",
+    title: t("hardboiled.UI.CarrerasYPersecuciones"),
     icon: "fa-solid fa-car-side",
     order: 90,
     button: true,
@@ -113,7 +114,7 @@ Hooks.on("getSceneControlButtons", controls => {
   };
   tokens.tools.hbGrupo = {
     name: "hbGrupo",
-    title: "Control de grupo (tokens seleccionados)",
+    title: t("hardboiled.UI.ControlDeGrupoTokensSeleccionados"),
     icon: "fa-solid fa-people-group",
     order: 92,
     button: true,
@@ -123,7 +124,7 @@ Hooks.on("getSceneControlButtons", controls => {
   if (game.settings.get(SYSTEM_ID, "atencionPolicial")) {
     tokens.tools.hbAtencion = {
       name: "hbAtencion",
-      title: "Atención policial",
+      title: t("hardboiled.UI.AtencionPolicial"),
       icon: "fa-solid fa-building-shield",
       order: 91,
       button: true,
@@ -145,7 +146,7 @@ Hooks.on("hotbarDrop", (bar, data, slot) => {
 
 async function crearMacroObjeto(data, slot) {
   const item = await fromUuid(data.uuid);
-  if (!item?.actor) return ui.notifications.warn("Arrastra el objeto desde la hoja de un personaje.");
+  if (!item?.actor) return ui.notifications.warn(t("hardboiled.UI.ArrastraElObjetoDesdeLaHoja"));
   const command = `game.hardboiled.usarObjeto("${item.uuid}");`;
   let macro = game.macros.find(m => m.command === command && m.isOwner);
   macro ??= await Macro.create({ name: item.name, type: "script", img: item.img, command, flags: { [SYSTEM_ID]: { objeto: true } } });
@@ -154,7 +155,7 @@ async function crearMacroObjeto(data, slot) {
 
 async function usarObjeto(uuid) {
   const item = await fromUuid(uuid);
-  if (!item) return ui.notifications.warn("El objeto ya no existe.");
+  if (!item) return ui.notifications.warn(t("hardboiled.UI.ElObjetoYaNoExiste"));
   return item.usar();
 }
 
