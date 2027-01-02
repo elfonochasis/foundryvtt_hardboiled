@@ -30,12 +30,12 @@ export function modoActual() {
   try {
     if (modosNuevos()) return normalizarModo(game.settings.get("core", "messageMode"));
   } catch (err) { /* ajuste ausente */ }
-  return normalizarModo(game.settings.get("core", "rollMode"));
+  return normalizarModo(game.settings.get("core", "rollMode")); // v13:
 }
 
 /** Opciones para un <select>: {clave nueva: etiqueta}. */
 export function opcionesDeModo() {
-  const fuente = modosNuevos() ? CONFIG.ChatMessage.modes : CONFIG.Dice.rollModes;
+  const fuente = modosNuevos() ? CONFIG.ChatMessage.modes : CONFIG.Dice.rollModes; // v13:
   return Object.fromEntries(Object.entries(fuente).map(([k, v]) =>
     [normalizarModo(k), game.i18n.localize(typeof v === "string" ? v : v.label)]));
 }
@@ -44,7 +44,7 @@ export function opcionesDeModo() {
 export function aplicarModo(datosMensaje, modo) {
   const clave = nativo(modo ?? modoActual());
   if (modosNuevos()) ChatMessage.applyMode(datosMensaje, clave);
-  else ChatMessage.applyRollMode(datosMensaje, clave);
+  else ChatMessage.applyRollMode(datosMensaje, clave); // v13:
   return datosMensaje;
 }
 
